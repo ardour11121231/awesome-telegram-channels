@@ -116,26 +116,22 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
         "",
         "**简体中文** · [English](README.en.md)",
         "",
-        f"[![在线搜索](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%90%9C%E7%B4%A2-{total_indexed:,}+%20%E9%A2%91%E9%81%93-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)]({SITE_URL}/)",
         f"[![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-{len(channels)}%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)",
         f"[![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-{len(categories)}%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)",
         f"[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
         "",
-        f"### 👉 [打开网页版：免登录直看频道内容 · 搜索 {total_indexed:,}+ 中文频道与 7 天消息正文]({SITE_URL}/) 👈",
+        f"网页版搜索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（免登录浏览与全文检索 {total_indexed:,}+ 中文频道）",
         "",
         "</div>",
         "",
-        "> **这份清单有什么不同？**",
-        "> - **点开即看，免装客户端**：下方每一个频道名都直连 [Telegram 中文频道站](https://channels.closetg.cc/) 对应页面，浏览器里直接看图文与历史消息，无需登录 Telegram。",
-        f"> - **不止这 {len(channels)} 个**：这里只列人工核验、干净无广告的精选频道；想找更小众的频道或按关键词搜消息正文，直接到 [网页版搜索]({SITE_URL}/) 检索全部 **{total_indexed:,}+** 中文频道。",
-        "> - **每日自动保活**：GitHub Actions 每天同步真实订阅数与活跃状态，已封禁、注销或违规的频道自动下架。",
+        "> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。",
         "",
         "---",
         "",
         '<a id="主题目录"></a>',
         "## 🗂 主题目录",
         "",
-        f"共 **{len(categories)}** 个主题分类 · **{len(channels)}** 个干净精选频道（近 7 天活跃 **{active_count}** 个）",
+        f"共 **{len(categories)}** 个主题分类 · **{len(channels)}** 个精选频道（近 7 天活跃 **{active_count}** 个）",
         "",
         "| 分类 | 数量 | 涵盖方向 |",
         "| :--- | :---: | :--- |",
@@ -156,16 +152,16 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
             "",
             "## 🔥 热门精选 Top 15",
             "",
-            "| 频道（点开直接看） | 分类 | 订阅 | 简介 |",
-            "| :--- | :--- | ---: | :--- |",
+            "| 频道 | Username | 分类 | 订阅 | 简介 |",
+            "| :--- | :--- | :--- | ---: | :--- |",
         ]
     )
 
     cat_names = {c["id"]: f'{c["icon"]} {c["name"]}' for c in categories}
     for ch in top_all:
-        url = f'{SITE_URL}/#{ch["channel_id"]}'
+        tg_url = f'https://t.me/{ch["username"]}'
         lines.append(
-            f'| **[{esc(ch["name"])}]({url})** | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(ch["desc"])} |'
+            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(ch["desc"])} |'
         )
 
     for cat in categories:
@@ -180,17 +176,17 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
                 f'<a id="cat-{cat["id"]}"></a>',
                 f'## {cat["icon"]} {cat["name"]}（{len(items)}）',
                 "",
-                f'> {cat["summary"]} · [🔍 在全站搜索更多「{cat["name"]}」频道与消息]({SITE_URL}/)',
+                f'> {cat["summary"]}',
                 "",
-                "| 频道（点开直接看） | 订阅 | 状态 | 简介 |",
-                "| :--- | ---: | :---: | :--- |",
+                "| 频道 | Username | 订阅 | 状态 | 简介 |",
+                "| :--- | :--- | ---: | :---: | :--- |",
             ]
         )
         for ch in items:
-            url = f'{SITE_URL}/#{ch["channel_id"]}'
+            tg_url = f'https://t.me/{ch["username"]}'
             badge = "🟢 活跃" if ch.get("active", True) else "⚪ 存档"
             lines.append(
-                f'| **[{esc(ch["name"])}]({url})** | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
+                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
             )
 
     lines.extend(
@@ -201,8 +197,7 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
             "## 📮 收录标准与推荐",
             "",
             "- **收录原则**：只收公开、内容干净、有持续信息增量的中文频道；拒绝色情、赌博、灰产、引流广告与搬运垃圾号。",
-            "- **推荐新频道 / 反馈失效**：欢迎直接 [提交 Issue](../../issues/new?template=submit-channel.md)，核验通过后并入白名单。",
-            f"- **搜索全量频道**：本页仅保留人工精选；需要按关键词搜全部 **{total_indexed:,}+** 中文频道与消息正文，请直接访问 [channels.closetg.cc]({SITE_URL}/)。",
+            "- **推荐新频道 / 反馈失效**：欢迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核验通过后并入白名单。",
             "",
             "## 📄 License",
             "",
@@ -232,19 +227,15 @@ def render_en(payload: dict[str, Any], today: str) -> str:
         "",
         "[简体中文](README.md) · **English**",
         "",
-        f"[![Search Online](https://img.shields.io/badge/Search%20Online-{total_indexed:,}+%20Channels-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)]({SITE_URL}/)",
         f"[![Curated](https://img.shields.io/badge/Curated-{len(channels)}%20Channels-16a34a?style=for-the-badge)](#categories)",
+        f"[![Categories](https://img.shields.io/badge/Categories-{len(categories)}-6366f1?style=for-the-badge)](#categories)",
         f"[![Updated](https://img.shields.io/badge/Updated-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
         "",
-        f"### 👉 [Open Web Reader & Full-Text Search across {total_indexed:,}+ Chinese Telegram Channels]({SITE_URL}/) 👈",
+        f"Web search: [{SITE_URL.removeprefix('https://')}]({SITE_URL}/) (browse & full-text search {total_indexed:,}+ Chinese channels without login)",
         "",
         "</div>",
         "",
-        f"A clean, human-curated, daily-verified directory of **{len(channels)}** high-signal Chinese Telegram channels across **{len(categories)}** categories.",
-        "",
-        "- **Read in browser without Telegram**: Every channel link opens directly on [channels.closetg.cc](https://channels.closetg.cc/) — browse posts, images, and search message history without logging in.",
-        "- **Daily auto-verification**: GitHub Actions refreshes live subscriber counts and removes dead, banned, or NSFW channels automatically.",
-        f"- **Full index**: Looking beyond this curated list? Search all **{total_indexed:,}+** Chinese channels and 7-day post text on [channels.closetg.cc]({SITE_URL}/).",
+        f"A clean, human-curated, daily-verified directory of **{len(channels)}** high-signal Chinese Telegram channels across **{len(categories)}** categories. Subscriber counts and availability are refreshed daily via GitHub Actions.",
         "",
         '<a id="categories"></a>',
         "## Categories",
@@ -258,7 +249,7 @@ def render_en(payload: dict[str, Any], today: str) -> str:
         if cnt == 0:
             continue
         top3 = " · ".join(
-            f'[{esc(ch["name"])}]({SITE_URL}/#{ch["channel_id"]})'
+            f'[{esc(ch["name"])}](https://t.me/{ch["username"]})'
             for ch in by_cat[cat["id"]][:3]
         )
         lines.append(
@@ -275,14 +266,14 @@ def render_en(payload: dict[str, Any], today: str) -> str:
                 f'<a id="cat-{cat["id"]}"></a>',
                 f'### {cat["icon"]} {cat["name_en"]} ({len(items)})',
                 "",
-                "| Channel (Read Online) | Subscribers | Description |",
-                "| :--- | ---: | :--- |",
+                "| Channel | Username | Subscribers | Description |",
+                "| :--- | :--- | ---: | :--- |",
             ]
         )
         for ch in items:
-            url = f'{SITE_URL}/#{ch["channel_id"]}'
+            tg_url = f'https://t.me/{ch["username"]}'
             lines.append(
-                f'| **[{esc(ch["name"])}]({url})** | {fmt_subs_en(ch["subscribers"])} | {esc(ch["desc"])} |'
+                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs_en(ch["subscribers"])} | {esc(ch["desc"])} |'
             )
 
     lines.extend(
@@ -290,7 +281,7 @@ def render_en(payload: dict[str, Any], today: str) -> str:
             "",
             "---",
             "",
-            f"Want to search full post text or discover more channels? Visit **[channels.closetg.cc]({SITE_URL}/)**.",
+            "Licensed under [CC BY-NC-SA 4.0](LICENSE). Suggestions and dead-link reports are welcome via [Issues](../../issues/new?template=submit-channel.md).",
             "",
         ]
     )
