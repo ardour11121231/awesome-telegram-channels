@@ -1,0 +1,2334 @@
+{
+  "total_indexed": 98249,
+  "updated_at": "2026-12-28",
+  "categories": [
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "name": "AI 与大模型",
+      "name_en": "AI & LLMs",
+      "summary": "AI 前沿动态、Agent 智能体、大模型工具、论文与实战分享"
+    },
+    {
+      "id": "dev",
+      "icon": "💻",
+      "name": "开发编程与开源",
+      "name_en": "Development & Open Source",
+      "summary": "GitHub 开源项目精选、Linux 社区、编程语言与开发者日报"
+    },
+    {
+      "id": "tech",
+      "icon": "📰",
+      "name": "科技资讯与极客观察",
+      "name_en": "Tech News & Geek Blogs",
+      "summary": "科技媒体、消费电子观察、互联网周刊与高质量独立博客"
+    },
+    {
+      "id": "news",
+      "icon": "🌍",
+      "name": "国内外新闻与深度阅读",
+      "name_en": "World News & Journalism",
+      "summary": "即时新闻编译、公共广播媒体、热点追踪与维基百科动态"
+    },
+    {
+      "id": "apple",
+      "icon": "🍎",
+      "name": "Apple 与移动数码",
+      "name_en": "Apple & Mobile",
+      "summary": "iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态"
+    },
+    {
+      "id": "software",
+      "icon": "🛠",
+      "name": "效率工具与软件推荐",
+      "name_en": "Productivity & Software",
+      "summary": "跨平台实用软件、小众效率工具、自动化脚本与更新日志"
+    },
+    {
+      "id": "cloud",
+      "icon": "☁️",
+      "name": "云服务、VPS 与网络硬件",
+      "name_en": "Cloud, VPS & Networking",
+      "summary": "VPS 测评与补货监控、开源路由固件、NAS 与网络测速"
+    },
+    {
+      "id": "security",
+      "icon": "🔐",
+      "name": "信息安全与技术研究",
+      "name_en": "Security & Privacy",
+      "summary": "网络安全笔记、GitHub 安全开源项目与隐私通信工具"
+    },
+    {
+      "id": "finance",
+      "icon": "📈",
+      "name": "财经投资与商业分析",
+      "name_en": "Finance & Markets",
+      "summary": "7×24 财经快讯、美股/港股/A股、宏观经济与商业媒体"
+    },
+    {
+      "id": "web3",
+      "icon": "⛓",
+      "name": "Web3 与区块链资讯",
+      "name_en": "Web3 & Crypto",
+      "summary": "区块链一线媒体、链上数据分析、交易所官方公告与行业招聘"
+    },
+    {
+      "id": "reading",
+      "icon": "📚",
+      "name": "电子书、期刊与知识学习",
+      "name_en": "Books, Podcasts & Learning",
+      "summary": "电子书与外刊杂志、中文播客、学术科普、书单与语言学习"
+    },
+    {
+      "id": "design",
+      "icon": "🎨",
+      "name": "设计、摄影与高清壁纸",
+      "name_en": "Design, Photography & Wallpapers",
+      "summary": "高清壁纸与插画美学、摄影观察、创意灵感与 Telegram 主题"
+    },
+    {
+      "id": "media",
+      "icon": "🎬",
+      "name": "影视、纪录片与网盘精选",
+      "name_en": "Movies, Documentaries & Cloud Drives",
+      "summary": "4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享"
+    },
+    {
+      "id": "gaming",
+      "icon": "🎮",
+      "name": "游戏资讯与主机限免",
+      "name_en": "Gaming & Freebies",
+      "summary": "Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态"
+    },
+    {
+      "id": "acg",
+      "icon": "✨",
+      "name": "动漫、二次元与无损音乐",
+      "name_en": "ACG & Lossless Music",
+      "summary": "高画质动画、轻小说与插画、无损音乐与古典乐鉴赏"
+    },
+    {
+      "id": "lifestyle",
+      "icon": "🧭",
+      "name": "远程工作、生活与实用",
+      "name_en": "Remote Work & Lifestyle",
+      "summary": "远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具"
+    }
+  ],
+  "channels": [
+    {
+      "channel_id": 1875984557,
+      "category": "ai",
+      "name": "AI 中文社区",
+      "username": "LptTech",
+      "subscribers": 41247,
+      "active": false,
+      "desc": "追踪 AI 领域前沿产品、模型发布与社区讨论"
+    },
+    {
+      "channel_id": 1872719322,
+      "category": "ai",
+      "name": "AI 探索指南",
+      "username": "aigc1024",
+      "subscribers": 34818,
+      "active": true,
+      "desc": "分享 AIGC 最新工具、开源项目与行业大事件"
+    },
+    {
+      "channel_id": 1967944554,
+      "category": "ai",
+      "name": "ChatGPT 精选",
+      "username": "AwesomeChatGPT",
+      "subscribers": 13379,
+      "active": false,
+      "desc": "精选 ChatGPT 及大模型实用工具与提示词资源"
+    },
+    {
+      "channel_id": 1809784088,
+      "category": "ai",
+      "name": "ChatGPT / AI 新闻聚合",
+      "username": "AI_News_CN",
+      "subscribers": 13240,
+      "active": true,
+      "desc": "汇集全网 AI 与主流大模型动态及服务状态通知"
+    },
+    {
+      "channel_id": 1852030881,
+      "category": "ai",
+      "name": "AI Copilot",
+      "username": "AI_Copilot_Channel",
+      "subscribers": 10538,
+      "active": true,
+      "desc": "非营利中文 AI 资讯与开源模型动态频道"
+    },
+    {
+      "channel_id": 3853389174,
+      "category": "ai",
+      "name": "Personal Agent & Harness",
+      "username": "openclaw1024",
+      "subscribers": 6697,
+      "active": true,
+      "desc": "分享自主智能体 Agent 框架玩法、工作流与实践经验"
+    },
+    {
+      "channel_id": 1928222538,
+      "category": "ai",
+      "name": "Python + AI 潮流周刊",
+      "username": "pythontrendingweekly",
+      "subscribers": 4800,
+      "active": true,
+      "desc": "精选 Python 与 AI 生态热门开源项目、文章与教程"
+    },
+    {
+      "channel_id": 1259975466,
+      "category": "ai",
+      "name": "TeslaShare｜特斯拉 FSD 与 AI",
+      "username": "Tesla_share",
+      "subscribers": 3477,
+      "active": true,
+      "desc": "追踪特斯拉 FSD、Robotaxi、Optimus 与 xAI 动态"
+    },
+    {
+      "channel_id": 1692917966,
+      "category": "ai",
+      "name": "数字牧民 LC",
+      "username": "digitalnomadlc",
+      "subscribers": 54564,
+      "active": false,
+      "desc": "AI 工具评测、数字游民与自动化效率内容同步"
+    },
+    {
+      "channel_id": 2486734886,
+      "category": "ai",
+      "name": "硬核开源智库",
+      "username": "HardcoreOpenAI",
+      "subscribers": 1001,
+      "active": true,
+      "desc": "聚焦开源 AI 模型、论文与工程实践"
+    },
+    {
+      "channel_id": 3501776109,
+      "category": "ai",
+      "name": "开源模型",
+      "username": "xsont",
+      "subscribers": 1258,
+      "active": true,
+      "desc": "关注开源大语言模型发布与本地部署动态"
+    },
+    {
+      "channel_id": 2035446470,
+      "category": "dev",
+      "name": "LINUX DO Channel",
+      "username": "linux_do_channel",
+      "subscribers": 30551,
+      "active": false,
+      "desc": "LINUX DO 技术社区精选话题更新通知频道"
+    },
+    {
+      "channel_id": 2329614234,
+      "category": "dev",
+      "name": "linux.do 热议",
+      "username": "linuxdoit",
+      "subscribers": 21162,
+      "active": false,
+      "desc": "同步 linux.do 社区最新热门技术讨论"
+    },
+    {
+      "channel_id": 1248042100,
+      "category": "dev",
+      "name": "折腾啥",
+      "username": "zhetengsha",
+      "subscribers": 36687,
+      "active": false,
+      "desc": "Power Users 与开发者分享开源工具、脚本与自动化工作流"
+    },
+    {
+      "channel_id": 2603167029,
+      "category": "dev",
+      "name": "利器｜软件工具与开源项目",
+      "username": "edgebyte",
+      "subscribers": 18853,
+      "active": true,
+      "desc": "推荐能直接解决问题的优质软件、工具与开源项目"
+    },
+    {
+      "channel_id": 1408690055,
+      "category": "dev",
+      "name": "Project X Channel",
+      "username": "projectXtls",
+      "subscribers": 23477,
+      "active": false,
+      "desc": "开源网络协议项目 Project X 官方发布频道"
+    },
+    {
+      "channel_id": 1628493435,
+      "category": "dev",
+      "name": "Github_2dust",
+      "username": "github_2dust",
+      "subscribers": 90340,
+      "active": false,
+      "desc": "开源跨平台客户端项目更新与发布通知"
+    },
+    {
+      "channel_id": 1794002942,
+      "category": "dev",
+      "name": "Matsuridayo GitHub",
+      "username": "MatsuriDayo",
+      "subscribers": 41542,
+      "active": false,
+      "desc": "开源项目构建与版本发布动态频道"
+    },
+    {
+      "channel_id": 1171123781,
+      "category": "dev",
+      "name": "Arch Linux 中文消息",
+      "username": "archlinuxcn",
+      "subscribers": 10679,
+      "active": false,
+      "desc": "跟进 Arch Linux 中文社区新闻、滚挂预警与维护提示"
+    },
+    {
+      "channel_id": 1145038069,
+      "category": "dev",
+      "name": "Arch Linux Updates",
+      "username": "archlinuxcn_updates",
+      "subscribers": 680,
+      "active": true,
+      "desc": "Arch Linux 官方与中文社区仓库软件包更新推送"
+    },
+    {
+      "channel_id": 1397545269,
+      "category": "dev",
+      "name": "Scriptable 教学",
+      "username": "scriptableJS",
+      "subscribers": 11108,
+      "active": true,
+      "desc": "分享 iOS JavaScript 自动化组件 Scriptable 教程"
+    },
+    {
+      "channel_id": 1378594303,
+      "category": "dev",
+      "name": "层叠 - The Cascading",
+      "username": "outvivid",
+      "subscribers": 8212,
+      "active": true,
+      "desc": "聚焦开源业界新闻与技术社区深度观察"
+    },
+    {
+      "channel_id": 2104677188,
+      "category": "dev",
+      "name": "顶级开源项目分享",
+      "username": "top_opensource_project",
+      "subscribers": 6137,
+      "active": false,
+      "desc": "每日精选值得关注的编程语言、框架与创新开源项目"
+    },
+    {
+      "channel_id": 1955728261,
+      "category": "dev",
+      "name": "iGitHub",
+      "username": "iGitHub",
+      "subscribers": 4284,
+      "active": false,
+      "desc": "筛选并推荐实用的 GitHub 开源工具与仓库"
+    },
+    {
+      "channel_id": 1646497750,
+      "category": "dev",
+      "name": "趣猫｜挖掘有趣 GitHub",
+      "username": "qumao",
+      "subscribers": 4193,
+      "active": false,
+      "desc": "持续发掘 GitHub 上好玩、实用的小众开源项目"
+    },
+    {
+      "channel_id": 1365329238,
+      "category": "dev",
+      "name": "开发者日报",
+      "username": "cndevdaily",
+      "subscribers": 2141,
+      "active": true,
+      "desc": "面向开发者的热门技术文章与工程博客聚合"
+    },
+    {
+      "channel_id": 1139852797,
+      "category": "dev",
+      "name": "DBin_K｜嵌入式与 LLM",
+      "username": "DBinKBB",
+      "subscribers": 2012,
+      "active": true,
+      "desc": "嵌入式开发、机器人工程与大模型技术笔记"
+    },
+    {
+      "channel_id": 1354687554,
+      "category": "dev",
+      "name": "Hexo 博客交流",
+      "username": "hexozh",
+      "subscribers": 1438,
+      "active": false,
+      "desc": "分享优质独立博客文章与 Hexo 建站技巧"
+    },
+    {
+      "channel_id": 1767566952,
+      "category": "dev",
+      "name": "NextTrace 公告板",
+      "username": "nexttrace",
+      "subscribers": 896,
+      "active": true,
+      "desc": "开源路由追踪工具 NextTrace 官方更新频道"
+    },
+    {
+      "channel_id": 4470531577,
+      "category": "dev",
+      "name": "GitHub 每日分享开源项目",
+      "username": "github1024",
+      "subscribers": 770,
+      "active": true,
+      "desc": "每日精选并解读 GitHub 热门开源仓库"
+    },
+    {
+      "channel_id": 1472283197,
+      "category": "tech",
+      "name": "风向旗参考快讯",
+      "username": "xhqcankao",
+      "subscribers": 143746,
+      "active": false,
+      "desc": "互联网科技新闻快讯，涵盖云服务、网盘等业界动态"
+    },
+    {
+      "channel_id": 1117953321,
+      "category": "tech",
+      "name": "每日消费电子观察",
+      "username": "CE_Observe",
+      "subscribers": 74791,
+      "active": true,
+      "desc": "聚焦手机、PC、芯片与消费电子硬件行业观察"
+    },
+    {
+      "channel_id": 1320622866,
+      "category": "tech",
+      "name": "LoopDNS 资讯播报",
+      "username": "DNSPODT",
+      "subscribers": 68554,
+      "active": true,
+      "desc": "简洁及时的科技与互联网综合资讯快报"
+    },
+    {
+      "channel_id": 1104204833,
+      "category": "tech",
+      "name": "Solidot",
+      "username": "solidot",
+      "subscribers": 42928,
+      "active": false,
+      "desc": "奇客的资讯推送，覆盖开源、科学与科技新闻"
+    },
+    {
+      "channel_id": 1008993262,
+      "category": "tech",
+      "name": "少数派 sspai",
+      "username": "sspai",
+      "subscribers": 40772,
+      "active": true,
+      "desc": "少数派官方频道，数字生活、效率工具与深度评测"
+    },
+    {
+      "channel_id": 1632084170,
+      "category": "tech",
+      "name": "科技&趣闻&杂记",
+      "username": "kejiqu",
+      "subscribers": 34071,
+      "active": false,
+      "desc": "分享有价值的科技新闻、知识科普与趣闻"
+    },
+    {
+      "channel_id": 1319457263,
+      "category": "tech",
+      "name": "cnBeta 中文业界资讯站",
+      "username": "cnbeta_com",
+      "subscribers": 26785,
+      "active": true,
+      "desc": "老牌 IT 业界新闻与科技资讯实时推送"
+    },
+    {
+      "channel_id": 1077529324,
+      "category": "tech",
+      "name": "科技圈的日常",
+      "username": "misakatech",
+      "subscribers": 18805,
+      "active": false,
+      "desc": "关注科技圈大事件与互联网产品动态"
+    },
+    {
+      "channel_id": 1191802783,
+      "category": "tech",
+      "name": "科技爱好者周刊",
+      "username": "scitech_fans",
+      "subscribers": 14292,
+      "active": false,
+      "desc": "阮一峰授权同步，每周五分享值得关注的科技内容"
+    },
+    {
+      "channel_id": 1297499852,
+      "category": "tech",
+      "name": "小道消息",
+      "username": "WebNoteslah",
+      "subscribers": 16704,
+      "active": false,
+      "desc": "互联网行业观察、产品思考与科技动态"
+    },
+    {
+      "channel_id": 1162491055,
+      "category": "tech",
+      "name": "caoz 的梦呓",
+      "username": "caozsay",
+      "subscribers": 14210,
+      "active": false,
+      "desc": "互联网创业、技术成长与商业逻辑思考随笔"
+    },
+    {
+      "channel_id": 1097926420,
+      "category": "tech",
+      "name": "Readhub",
+      "username": "readhub_cn",
+      "subscribers": 8216,
+      "active": true,
+      "desc": "每天三分钟聚合科技资讯与商业热点早报"
+    },
+    {
+      "channel_id": 1076480148,
+      "category": "tech",
+      "name": "LetITFly News",
+      "username": "LetITFlyW",
+      "subscribers": 9525,
+      "active": true,
+      "desc": "关注 Android、Windows、Web 与消费电子动态"
+    },
+    {
+      "channel_id": 1326947239,
+      "category": "tech",
+      "name": "TechNews 科技新報",
+      "username": "technews_tw",
+      "subscribers": 5365,
+      "active": false,
+      "desc": "台湾科技产业新闻，涵盖半导体、AI 与自然科学"
+    },
+    {
+      "channel_id": 1120166141,
+      "category": "tech",
+      "name": "一起偷偷观察 DIYgod",
+      "username": "awesomeDIYgod",
+      "subscribers": 4256,
+      "active": false,
+      "desc": "RSSHub 作者动态与开源极客日常更新"
+    },
+    {
+      "channel_id": 1458493933,
+      "category": "tech",
+      "name": "三嘻行動哇 Yipee!",
+      "username": "yipee88",
+      "subscribers": 2822,
+      "active": true,
+      "desc": "综合 3C 科技、软件应用与数码新知"
+    },
+    {
+      "channel_id": 1317151537,
+      "category": "tech",
+      "name": "灵车漂移",
+      "username": "Hearse_Drifting",
+      "subscribers": 10344,
+      "active": true,
+      "desc": "消费电子捡漏与数码硬件避坑观察"
+    },
+    {
+      "channel_id": 1402988503,
+      "category": "tech",
+      "name": "悦读｜优质 RSS 聚合",
+      "username": "dailyrss",
+      "subscribers": 1624,
+      "active": false,
+      "desc": "精选 IT 与科技类长文、播客的轻量 RSS 聚合"
+    },
+    {
+      "channel_id": 1120515412,
+      "category": "tech",
+      "name": "时间的切片",
+      "username": "mactalk",
+      "subscribers": 6793,
+      "active": false,
+      "desc": "科技、产品与个人思考记录频道"
+    },
+    {
+      "channel_id": 1247836792,
+      "category": "tech",
+      "name": "Justf News",
+      "username": "justfNew",
+      "subscribers": 1637,
+      "active": true,
+      "desc": "主打一手原创整理的科技与互联网消息"
+    },
+    {
+      "channel_id": 1353105961,
+      "category": "news",
+      "name": "竹新社",
+      "username": "tnews365",
+      "subscribers": 153936,
+      "active": false,
+      "desc": "7×24 编译国内外主流媒体即时新闻快讯"
+    },
+    {
+      "channel_id": 1370810328,
+      "category": "news",
+      "name": "RTHK 即時新聞",
+      "username": "rthk_new_c",
+      "subscribers": 54423,
+      "active": true,
+      "desc": "香港电台中文即时新闻播报"
+    },
+    {
+      "channel_id": 1570215033,
+      "category": "news",
+      "name": "FREE 中文",
+      "username": "freechinese",
+      "subscribers": 26390,
+      "active": true,
+      "desc": "国际新闻与全球要闻中文实时同步"
+    },
+    {
+      "channel_id": 1152951141,
+      "category": "news",
+      "name": "60 秒早间阅读",
+      "username": "NEWSPJAPK",
+      "subscribers": 19711,
+      "active": true,
+      "desc": "每日晨间新闻摘要，一分钟速览当日要闻"
+    },
+    {
+      "channel_id": 1173197704,
+      "category": "news",
+      "name": "知乎日报 全文实时推送",
+      "username": "zhihuribao_rss",
+      "subscribers": 17293,
+      "active": false,
+      "desc": "RSS 实时全文推送知乎日报精选问答与专栏"
+    },
+    {
+      "channel_id": 1059996472,
+      "category": "news",
+      "name": "中文維基新聞廣播",
+      "username": "wikinews_zh_broadcast",
+      "subscribers": 5143,
+      "active": false,
+      "desc": "中文维基新闻社区中立新闻广播"
+    },
+    {
+      "channel_id": 1199964394,
+      "category": "news",
+      "name": "韩国中央日报/朝鲜日报 RSS",
+      "username": "korea_rss",
+      "subscribers": 5115,
+      "active": true,
+      "desc": "韩国主流媒体中文版 RSS 全文订阅更新"
+    },
+    {
+      "channel_id": 1153921179,
+      "category": "news",
+      "name": "后续 APP｜热点事件追踪",
+      "username": "HouXuApp",
+      "subscribers": 4984,
+      "active": false,
+      "desc": "持续追踪社会热点事件的后续进展与时间线"
+    },
+    {
+      "channel_id": 1748423104,
+      "category": "news",
+      "name": "RFI 华语",
+      "username": "RFI_Cn",
+      "subscribers": 7483,
+      "active": true,
+      "desc": "法国国际广播电台华语新闻、专题与播客推送"
+    },
+    {
+      "channel_id": 1121139227,
+      "category": "news",
+      "name": "中國地震速报（≥4.5级）",
+      "username": "dizhen",
+      "subscribers": 1093,
+      "active": true,
+      "desc": "基于 USGS 与地震台网的近实时地震速报"
+    },
+    {
+      "channel_id": 1040049402,
+      "category": "news",
+      "name": "中文维基百科巡查",
+      "username": "wikipedia_zh_patrol",
+      "subscribers": 874,
+      "active": true,
+      "desc": "推送中文维基百科首页精选栏目与社群动态"
+    },
+    {
+      "channel_id": 1588723737,
+      "category": "news",
+      "name": "微博热搜",
+      "username": "weiboresou",
+      "subscribers": 1768,
+      "active": true,
+      "desc": "实时同步微博热搜榜单动态"
+    },
+    {
+      "channel_id": 1125120249,
+      "category": "news",
+      "name": "全港交通消息",
+      "username": "HK_Traffic_News",
+      "subscribers": 43562,
+      "active": true,
+      "desc": "香港即时公共交通与路况信息推送"
+    },
+    {
+      "channel_id": 1363951322,
+      "category": "apple",
+      "name": "TestFlightX",
+      "username": "TestFlightX",
+      "subscribers": 50972,
+      "active": false,
+      "desc": "实时分享可加入的 iOS TestFlight 公开测试链接"
+    },
+    {
+      "channel_id": 1148820620,
+      "category": "apple",
+      "name": "Shadowrocket News",
+      "username": "ShadowrocketNews",
+      "subscribers": 45014,
+      "active": false,
+      "desc": "Shadowrocket iOS/iPadOS 版本更新与功能说明"
+    },
+    {
+      "channel_id": 1361573877,
+      "category": "apple",
+      "name": "Quantumult X News",
+      "username": "QuanXNews",
+      "subscribers": 39903,
+      "active": false,
+      "desc": "Quantumult X 版本迭代与配置资讯官方发布"
+    },
+    {
+      "channel_id": 2132447253,
+      "category": "apple",
+      "name": "小声逼逼｜Apple 生态挖宝",
+      "username": "me888888888888",
+      "subscribers": 40280,
+      "active": false,
+      "desc": "发掘 Apple TV / iOS / macOS 实用好软与影音玩法"
+    },
+    {
+      "channel_id": 1079757039,
+      "category": "apple",
+      "name": "Apple Nuts",
+      "username": "AppleNuts",
+      "subscribers": 36057,
+      "active": true,
+      "desc": "专注 Apple 生态资讯、系统动态与使用技巧"
+    },
+    {
+      "channel_id": 1487287740,
+      "category": "apple",
+      "name": "iBeta 尝鲜派",
+      "username": "ibeta_channel",
+      "subscribers": 13353,
+      "active": true,
+      "desc": "追踪 iOS / macOS / iPadOS 测试版更新与尝鲜资讯"
+    },
+    {
+      "channel_id": 1155947469,
+      "category": "apple",
+      "name": "NewMobileLife",
+      "username": "newmobilelife",
+      "subscribers": 12666,
+      "active": true,
+      "desc": "限时免费情报、Apple 资讯与实用数码技巧"
+    },
+    {
+      "channel_id": 2329194796,
+      "category": "apple",
+      "name": "折腾 App 探索｜iOS 限免与 TF",
+      "username": "TossTF",
+      "subscribers": 11951,
+      "active": true,
+      "desc": "每日挖掘 iOS 限免应用与 TestFlight 测试名额"
+    },
+    {
+      "channel_id": 1086128068,
+      "category": "apple",
+      "name": "TestFlight News",
+      "username": "testflights",
+      "subscribers": 10031,
+      "active": false,
+      "desc": "收集分享 iOS TestFlight 公开测试地址与注意事项"
+    },
+    {
+      "channel_id": 2657250966,
+      "category": "apple",
+      "name": "App Store 限免应用",
+      "username": "ooapps",
+      "subscribers": 13140,
+      "active": true,
+      "desc": "推送 App Store 优质限时免费与冰点降价应用"
+    },
+    {
+      "channel_id": 1292763175,
+      "category": "apple",
+      "name": "纯粹的 App Store 应用推荐",
+      "username": "app_store",
+      "subscribers": 5185,
+      "active": true,
+      "desc": "专注推荐苹果全平台精选免费与限免正版应用"
+    },
+    {
+      "channel_id": 1330973808,
+      "category": "apple",
+      "name": "AppPie｜Apple 应用精选",
+      "username": "AppPie",
+      "subscribers": 3532,
+      "active": true,
+      "desc": "探索 Apple 生态变化并筛选高品质实用应用"
+    },
+    {
+      "channel_id": 1540020738,
+      "category": "apple",
+      "name": "Stash Channel",
+      "username": "StashFeed",
+      "subscribers": 25307,
+      "active": true,
+      "desc": "iOS / macOS 网络调试工具 Stash 官方发布频道"
+    },
+    {
+      "channel_id": 1119568899,
+      "category": "apple",
+      "name": "烤苹果｜Apple Bug 收集",
+      "username": "AppleCooked",
+      "subscribers": 911,
+      "active": true,
+      "desc": "记录 Apple 软硬件趣味 Bug 与系统吐槽"
+    },
+    {
+      "channel_id": 2033372846,
+      "category": "apple",
+      "name": "eSIM 情报分享",
+      "username": "eSIMhelp",
+      "subscribers": 14170,
+      "active": false,
+      "desc": "跨境 eSIM 套餐情报与海外手机卡实测体验"
+    },
+    {
+      "channel_id": 1248406598,
+      "category": "software",
+      "name": "APP喵 - 软件资源共享",
+      "username": "appmew",
+      "subscribers": 165413,
+      "active": true,
+      "desc": "发现并分享实用 APP、网站工具、限免与效率教程"
+    },
+    {
+      "channel_id": 1457203992,
+      "category": "software",
+      "name": "Widget 软件工具资源分享",
+      "username": "WidgetChannel",
+      "subscribers": 100006,
+      "active": true,
+      "desc": "每日推送实用软件、在线工具、效率网站与科技资讯"
+    },
+    {
+      "channel_id": 1689123047,
+      "category": "software",
+      "name": "资源分享｜软件/网站/工具",
+      "username": "LCGFX",
+      "subscribers": 81000,
+      "active": true,
+      "desc": "分享免费实用软件、开源工具与在线效率网站"
+    },
+    {
+      "channel_id": 1359883942,
+      "category": "software",
+      "name": "好软分享",
+      "username": "haoruanfenxiang",
+      "subscribers": 64191,
+      "active": true,
+      "desc": "持续整理口碑实用的多平台软件与效率工具"
+    },
+    {
+      "channel_id": 1517529669,
+      "category": "software",
+      "name": "极客分享",
+      "username": "geekshare",
+      "subscribers": 62968,
+      "active": true,
+      "desc": "专注分享高质量网站、效率 APP 与有趣开源项目"
+    },
+    {
+      "channel_id": 1979887319,
+      "category": "software",
+      "name": "PPbuzz｜PP分享",
+      "username": "ppbuzz_pro",
+      "subscribers": 38144,
+      "active": true,
+      "desc": "收集分享实用工具、高效站点与数码技巧"
+    },
+    {
+      "channel_id": 1073712343,
+      "category": "software",
+      "name": "Appinn Feed｜小众软件",
+      "username": "appinnfeed",
+      "subscribers": 27960,
+      "active": false,
+      "desc": "小众软件官方内容更新，发掘免费小巧的实用工具"
+    },
+    {
+      "channel_id": 3235112082,
+      "category": "software",
+      "name": "APP喵 - 精选",
+      "username": "miaoaaaaa",
+      "subscribers": 20418,
+      "active": true,
+      "desc": "每日精选 AI、软件、开源项目与极客效率资源"
+    },
+    {
+      "channel_id": 1537708370,
+      "category": "software",
+      "name": "飞鱼资源分享｜冲浪指南",
+      "username": "catlucky3",
+      "subscribers": 63746,
+      "active": false,
+      "desc": "分享浏览器插件脚本、软件工具与效率网站"
+    },
+    {
+      "channel_id": 1415196369,
+      "category": "software",
+      "name": "软件/网站/开源分享",
+      "username": "txwl666",
+      "subscribers": 41946,
+      "active": false,
+      "desc": "整理跨平台实用软件、便捷在线工具与开源项目"
+    },
+    {
+      "channel_id": 1133274353,
+      "category": "software",
+      "name": "Price Tag｜App 限免与好物",
+      "username": "appfans",
+      "subscribers": 16871,
+      "active": false,
+      "desc": "推荐正版 App 限免降价与数字消费好物"
+    },
+    {
+      "channel_id": 1240656267,
+      "category": "software",
+      "name": "Cool Scripts｜效率脚本分享",
+      "username": "cool_scripts",
+      "subscribers": 16678,
+      "active": false,
+      "desc": "收集 Scriptable、Shortcuts、JsBox 等实用自动化脚本"
+    },
+    {
+      "channel_id": 1324890214,
+      "category": "software",
+      "name": "Sliverkiss｜效率与自动化",
+      "username": "sliverkiss_blog",
+      "subscribers": 13480,
+      "active": true,
+      "desc": "实用主义技术极客的 AI 工具、签到与自动化脚本合集"
+    },
+    {
+      "channel_id": 1196414147,
+      "category": "software",
+      "name": "Office Tool Plus 官方频道",
+      "username": "otp_channel",
+      "subscribers": 7171,
+      "active": false,
+      "desc": "Windows Office 部署管理工具 Office Tool Plus 官方更新"
+    },
+    {
+      "channel_id": 1308599930,
+      "category": "software",
+      "name": "theBlock｜Notion 技巧",
+      "username": "theBlockClub",
+      "subscribers": 2613,
+      "active": false,
+      "desc": "专注 Notion 模板、工作流与知识管理技巧"
+    },
+    {
+      "channel_id": 1082071452,
+      "category": "software",
+      "name": "Google Play 限免信息",
+      "username": "playsales",
+      "subscribers": 7146,
+      "active": false,
+      "desc": "推送 Google Play 商店限时免费应用与游戏"
+    },
+    {
+      "channel_id": 1216399002,
+      "category": "software",
+      "name": "Hell Cell 实用软件教学",
+      "username": "HellCellZC123",
+      "subscribers": 11118,
+      "active": true,
+      "desc": "通过短视频演示讲解实用软件与效率功能"
+    },
+    {
+      "channel_id": 2003426322,
+      "category": "software",
+      "name": "AdClose Official",
+      "username": "AdClose",
+      "subscribers": 10626,
+      "active": false,
+      "desc": "Android 开源去广告模块更新发布频道"
+    },
+    {
+      "channel_id": 1708635305,
+      "category": "software",
+      "name": "QQ/TIM Update Log",
+      "username": "qq_updatelog",
+      "subscribers": 6934,
+      "active": true,
+      "desc": "非官方 QQ/TIM 多端详细版本更新日志追踪"
+    },
+    {
+      "channel_id": 1736499380,
+      "category": "software",
+      "name": "WeChat Update Log",
+      "username": "wechat_updatelog",
+      "subscribers": 6125,
+      "active": false,
+      "desc": "非官方微信各平台测试版与正式版更新日志记录"
+    },
+    {
+      "channel_id": 1302242053,
+      "category": "software",
+      "name": "Nekogram APKs",
+      "username": "NekogramAPKs",
+      "subscribers": 44361,
+      "active": false,
+      "desc": "开源第三方 Telegram 客户端 Nekogram 官方 APK 发布"
+    },
+    {
+      "channel_id": 1204373243,
+      "category": "cloud",
+      "name": "Duyao｜SpeedTest 网络测速",
+      "username": "DuyaoSS",
+      "subscribers": 67786,
+      "active": false,
+      "desc": "长期网络线路测速观察与科技生活资讯转发"
+    },
+    {
+      "channel_id": 1167646908,
+      "category": "cloud",
+      "name": "Surge & Loon & QX 脚本收集",
+      "username": "NobyDa",
+      "subscribers": 62470,
+      "active": true,
+      "desc": "知名开源作者维护的网络调试工具脚本与规则更新"
+    },
+    {
+      "channel_id": 1641488543,
+      "category": "cloud",
+      "name": "可莉日常｜Loon 资源",
+      "username": "ibilibili",
+      "subscribers": 43067,
+      "active": true,
+      "desc": "整理分享 iOS Loon 插件、模块与配置资源"
+    },
+    {
+      "channel_id": 1154242261,
+      "category": "cloud",
+      "name": "VPS 信号旗播报",
+      "username": "vps_xhq",
+      "subscribers": 39452,
+      "active": false,
+      "desc": "关注全球 VPS 商家动态、线路变动与业界热点"
+    },
+    {
+      "channel_id": 1131166212,
+      "category": "cloud",
+      "name": "老毛子 Padavan 固件发布",
+      "username": "pdcn1",
+      "subscribers": 31743,
+      "active": false,
+      "desc": "路由器第三方开源固件 Padavan 编译发布频道"
+    },
+    {
+      "channel_id": 1432424315,
+      "category": "cloud",
+      "name": "Flippy OpenWrt/Armbian 固件",
+      "username": "openwrt_flippy",
+      "subscribers": 17047,
+      "active": false,
+      "desc": "软路由与 ARM 盒子 OpenWrt/Armbian 固件更新"
+    },
+    {
+      "channel_id": 1470834583,
+      "category": "cloud",
+      "name": "ShellCrash 发布",
+      "username": "ShellClash",
+      "subscribers": 17395,
+      "active": false,
+      "desc": "支持 Linux 与 OpenWrt 环境的轻量网络工具发布"
+    },
+    {
+      "channel_id": 1132076843,
+      "category": "cloud",
+      "name": "Leonn 的博客｜VPS 与主机",
+      "username": "liyuans",
+      "subscribers": 13907,
+      "active": true,
+      "desc": "分享性价比主机、VPS 优惠与折腾笔记"
+    },
+    {
+      "channel_id": 1323533365,
+      "category": "cloud",
+      "name": "主机资讯 & 特价 VPS 补货",
+      "username": "GCPCN",
+      "subscribers": 11878,
+      "active": true,
+      "desc": "主机行业资讯与热门特价 VPS 补货监控提醒"
+    },
+    {
+      "channel_id": 1519823827,
+      "category": "cloud",
+      "name": "CloudNAS 发布频道",
+      "username": "cloud_nas",
+      "subscribers": 11838,
+      "active": false,
+      "desc": "云盘挂载与本地 NAS 工具 CloudNAS 版本更新"
+    },
+    {
+      "channel_id": 1482339148,
+      "category": "cloud",
+      "name": "1024 社区｜VPS 与 Linux",
+      "username": "Hello_1024",
+      "subscribers": 11684,
+      "active": false,
+      "desc": "分享 VPS 运维资讯与 Linux 实用学习笔记"
+    },
+    {
+      "channel_id": 1582162833,
+      "category": "cloud",
+      "name": "NS 严选｜NodeSelect",
+      "username": "nodeselect",
+      "subscribers": 9836,
+      "active": true,
+      "desc": "精选 NodeSeek 社区优质主机测评与行业资讯"
+    },
+    {
+      "channel_id": 1624809744,
+      "category": "cloud",
+      "name": "VPS 主机补货通知",
+      "username": "vpszj",
+      "subscribers": 8717,
+      "active": true,
+      "desc": "实时监控 DMIT、搬瓦工等热门 VPS 商家库存补货"
+    },
+    {
+      "channel_id": 1474554890,
+      "category": "cloud",
+      "name": "全球 VPS 余量监控",
+      "username": "vps_spiders",
+      "subscribers": 6854,
+      "active": true,
+      "desc": "自动化监控多家海外 IDC 余量并附带客观评注"
+    },
+    {
+      "channel_id": 1939395793,
+      "category": "cloud",
+      "name": "VPS 主机补货监控",
+      "username": "vps_track_share",
+      "subscribers": 4408,
+      "active": false,
+      "desc": "自动检测全球主流 VPS 库存变化并即时推送"
+    },
+    {
+      "channel_id": 1241657301,
+      "category": "cloud",
+      "name": "MrKevin 博客｜服务器测评",
+      "username": "hilinuxcn",
+      "subscribers": 1383,
+      "active": false,
+      "desc": "第三方独立服务器测评报告与主机优惠动态"
+    },
+    {
+      "channel_id": 1376299523,
+      "category": "cloud",
+      "name": "PT 风向旗",
+      "username": "Ptfxq",
+      "subscribers": 16716,
+      "active": false,
+      "desc": "追踪国内外 PT 站动态、开注消息与存储折腾"
+    },
+    {
+      "channel_id": 1254627680,
+      "category": "security",
+      "name": "GitHub 红队安全项目聚合",
+      "username": "GithubRedTeam",
+      "subscribers": 14860,
+      "active": true,
+      "desc": "定时推送 GitHub Trending 安全领域开源工具与研究"
+    },
+    {
+      "channel_id": 1476547783,
+      "category": "security",
+      "name": "网络安全笔记",
+      "username": "tsecrecord",
+      "subscribers": 7159,
+      "active": false,
+      "desc": "持续积累网络安全、漏洞原理与 AI 安全学习笔记"
+    },
+    {
+      "channel_id": 1492257395,
+      "category": "security",
+      "name": "Geph 迷雾通官方通知",
+      "username": "gephannounce",
+      "subscribers": 22858,
+      "active": false,
+      "desc": "开源抗审查网络工具 Geph 官方更新与公告"
+    },
+    {
+      "channel_id": 1796453976,
+      "category": "security",
+      "name": "R 探长｜云服务脚本",
+      "username": "agentONE_R",
+      "subscribers": 10684,
+      "active": false,
+      "desc": "分享云服务运维自动化程序与实用技术脚本"
+    },
+    {
+      "channel_id": 1132332373,
+      "category": "finance",
+      "name": "华尔街见闻｜财经时讯",
+      "username": "FinanceNewsDaily",
+      "subscribers": 49136,
+      "active": true,
+      "desc": "7×24 覆盖全球股市、外汇、债券与大宗商品动态"
+    },
+    {
+      "channel_id": 2058843966,
+      "category": "finance",
+      "name": "金十数据 闪电资讯",
+      "username": "jin10light",
+      "subscribers": 39525,
+      "active": true,
+      "desc": "24 小时极速推送宏观经济、金融与市场快讯"
+    },
+    {
+      "channel_id": 1375475051,
+      "category": "finance",
+      "name": "财经慢报",
+      "username": "Financial_Express",
+      "subscribers": 36012,
+      "active": true,
+      "desc": "中立客观覆盖全球股市、外汇与大宗商品泛财经快讯"
+    },
+    {
+      "channel_id": 1776226650,
+      "category": "finance",
+      "name": "Time 经济观察",
+      "username": "TimeHorizonX",
+      "subscribers": 20795,
+      "active": true,
+      "desc": "聚焦宏观经济、公共政策与全球金融市场分析"
+    },
+    {
+      "channel_id": 1603109807,
+      "category": "finance",
+      "name": "彭博中文 股票财经新闻",
+      "username": "BloombergZh",
+      "subscribers": 12782,
+      "active": false,
+      "desc": "同步彭博中文全球商业与金融市场深度报道"
+    },
+    {
+      "channel_id": 1466760776,
+      "category": "finance",
+      "name": "经济信息联播",
+      "username": "eco_cn",
+      "subscribers": 10713,
+      "active": true,
+      "desc": "独立财经早报，汇总美股、A股收市信息与重点研报"
+    },
+    {
+      "channel_id": 1635306108,
+      "category": "finance",
+      "name": "华尔街日报 财经新闻",
+      "username": "hejrb233",
+      "subscribers": 8668,
+      "active": false,
+      "desc": "推送华尔街日报全球财经与商业重磅报道"
+    },
+    {
+      "channel_id": 1189441118,
+      "category": "finance",
+      "name": "财经快讯 24H",
+      "username": "fnnew",
+      "subscribers": 8225,
+      "active": false,
+      "desc": "全天候滚动推送 A 股、美股与宏观金融快讯"
+    },
+    {
+      "channel_id": 1314408600,
+      "category": "finance",
+      "name": "美股频道 Stock USA",
+      "username": "mgstock",
+      "subscribers": 7100,
+      "active": false,
+      "desc": "美股市场动态、财报观察与交易研究分享"
+    },
+    {
+      "channel_id": 1725573417,
+      "category": "finance",
+      "name": "加美财经",
+      "username": "causmoney",
+      "subscribers": 6706,
+      "active": true,
+      "desc": "面向华语读者的全球政经、财富与科技商业报道"
+    },
+    {
+      "channel_id": 1176496987,
+      "category": "finance",
+      "name": "大河马中文财经新闻",
+      "username": "chinesecaixin",
+      "subscribers": 5859,
+      "active": true,
+      "desc": "精选搬运财新、FT 中文网、WSJ 中文网财经文章"
+    },
+    {
+      "channel_id": 1205725232,
+      "category": "finance",
+      "name": "今周刊",
+      "username": "btoday_tw",
+      "subscribers": 4760,
+      "active": true,
+      "desc": "台湾知名财经周刊官方频道，聚焦产业与投资深度"
+    },
+    {
+      "channel_id": 1151333257,
+      "category": "finance",
+      "name": "7×24 投资快讯",
+      "username": "golden_wind_news",
+      "subscribers": 4623,
+      "active": false,
+      "desc": "24 小时不间断推送资本市场与投资相关快讯"
+    },
+    {
+      "channel_id": 1173615196,
+      "category": "finance",
+      "name": "财新网 RSS",
+      "username": "caixin_web",
+      "subscribers": 4265,
+      "active": false,
+      "desc": "财新网原创财经与商业深度报道 RSS 同步"
+    },
+    {
+      "channel_id": 1191694066,
+      "category": "finance",
+      "name": "財新網",
+      "username": "caixin_news",
+      "subscribers": 2374,
+      "active": true,
+      "desc": "第三方维护的财新财经资讯实时更新频道"
+    },
+    {
+      "channel_id": 3992550145,
+      "category": "finance",
+      "name": "A股/港股/美股投研纪要",
+      "username": "stock_research_cn",
+      "subscribers": 1456,
+      "active": true,
+      "desc": "整理 AI 算力、半导体、新能源等产业链投研线索"
+    },
+    {
+      "channel_id": 1283168745,
+      "category": "finance",
+      "name": "Alien 外星人｜财经观察",
+      "username": "SteamVents",
+      "subscribers": 2396,
+      "active": true,
+      "desc": "以财经视角为主、兼顾公共议题的个人评论频道"
+    },
+    {
+      "channel_id": 1525379130,
+      "category": "web3",
+      "name": "Telo News 简体中文",
+      "username": "telonews_cn",
+      "subscribers": 119578,
+      "active": false,
+      "desc": "覆盖加密货币、DeFi 与 Web3 行业新闻与数据分析"
+    },
+    {
+      "channel_id": 1570628112,
+      "category": "web3",
+      "name": "DeJob｜Web3 招聘求职",
+      "username": "DeJob_official",
+      "subscribers": 43941,
+      "active": true,
+      "desc": "专注 Web3 与 AI 领域的中英文远程与全职岗位发布"
+    },
+    {
+      "channel_id": 1075793644,
+      "category": "web3",
+      "name": "币安中文公告",
+      "username": "binance_cn",
+      "subscribers": 39322,
+      "active": true,
+      "desc": "币安官方中文公告，实时同步上币与平台动态"
+    },
+    {
+      "channel_id": 1387109317,
+      "category": "web3",
+      "name": "BlockBeats 律动",
+      "username": "theblockbeats",
+      "subscribers": 37672,
+      "active": false,
+      "desc": "专业区块链研究机构与 Web3 一线快讯媒体"
+    },
+    {
+      "channel_id": 1456088978,
+      "category": "web3",
+      "name": "PANews Web3 资讯",
+      "username": "ChannelPANews",
+      "subscribers": 24945,
+      "active": true,
+      "desc": "提供加密货币与 Web3 行业一线快讯及深度研报"
+    },
+    {
+      "channel_id": 1526765830,
+      "category": "web3",
+      "name": "Foresight News",
+      "username": "foresightnews",
+      "subscribers": 19226,
+      "active": true,
+      "desc": "专注加密与 Web3 领域的全天候新闻与深度研究"
+    },
+    {
+      "channel_id": 1735732363,
+      "category": "web3",
+      "name": "TechFlow 深潮",
+      "username": "TechFlowDaily",
+      "subscribers": 17965,
+      "active": true,
+      "desc": "深潮 TechFlow 官方频道，覆盖 Crypto 与 AI 行业动态"
+    },
+    {
+      "channel_id": 1317044897,
+      "category": "web3",
+      "name": "吴说区块链 新闻与深度",
+      "username": "wublock",
+      "subscribers": 15575,
+      "active": true,
+      "desc": "知名华语区块链媒体，提供一线调查新闻与深度分析"
+    },
+    {
+      "channel_id": 2276973739,
+      "category": "web3",
+      "name": "加密货币知识库",
+      "username": "jmhbzsk",
+      "subscribers": 13274,
+      "active": true,
+      "desc": "整理加密货币常用工具站点与入门进阶知识"
+    },
+    {
+      "channel_id": 1983738390,
+      "category": "web3",
+      "name": "链求君精选分享",
+      "username": "lianqiujun",
+      "subscribers": 13072,
+      "active": true,
+      "desc": "聚焦 Crypto 与 AI 交叉赛道的投研信息整理"
+    },
+    {
+      "channel_id": 1552243512,
+      "category": "web3",
+      "name": "提阿非羅 TIABTC",
+      "username": "tiaalert",
+      "subscribers": 21543,
+      "active": false,
+      "desc": "日更加密市场技术分析与交易心得分享"
+    },
+    {
+      "channel_id": 1281546554,
+      "category": "web3",
+      "name": "币圈快讯",
+      "username": "btcnewsdaily",
+      "subscribers": 5004,
+      "active": true,
+      "desc": "实时汇总加密市场重要新闻与行情动态"
+    },
+    {
+      "channel_id": 2167986012,
+      "category": "web3",
+      "name": "币圈日报",
+      "username": "bidaily",
+      "subscribers": 4920,
+      "active": true,
+      "desc": "每日精选汇总 Web3 与加密行业前沿要闻"
+    },
+    {
+      "channel_id": 2213502701,
+      "category": "web3",
+      "name": "Ai 姨｜链上数据分析",
+      "username": "ai_9684xtpa",
+      "subscribers": 3606,
+      "active": true,
+      "desc": "追踪大额链上异动、巨鲸地址与 DeFi 热点事件"
+    },
+    {
+      "channel_id": 1883676756,
+      "category": "web3",
+      "name": "Bitget 官方公告",
+      "username": "bitgetcn_announcement",
+      "subscribers": 3489,
+      "active": true,
+      "desc": "Bitget 交易所华语官方公告与活动同步"
+    },
+    {
+      "channel_id": 2223126066,
+      "category": "web3",
+      "name": "DeJob 求职频道",
+      "username": "DeJob_Talent",
+      "subscribers": 2750,
+      "active": true,
+      "desc": "汇总 Web3 × AI 赛道精选职位与人才招聘信息"
+    },
+    {
+      "channel_id": 2230030317,
+      "category": "web3",
+      "name": "Fragment Monitor",
+      "username": "Fragment_Monitor",
+      "subscribers": 4901,
+      "active": true,
+      "desc": "实时监控 Telegram Fragment 用户名与匿名号拍卖动态"
+    },
+    {
+      "channel_id": 1701676174,
+      "category": "reading",
+      "name": "电子书/听书/期刊/课程资源",
+      "username": "sharebooks4you",
+      "subscribers": 126162,
+      "active": true,
+      "desc": "涵盖电子书、有声书、期刊与学习课程的综合阅读频道"
+    },
+    {
+      "channel_id": 1408233101,
+      "category": "reading",
+      "name": "Legado 开源阅读频道",
+      "username": "Legado_Channels",
+      "subscribers": 92904,
+      "active": false,
+      "desc": "开源阅读软件 Legado 版本更新、书源与排版主题分享"
+    },
+    {
+      "channel_id": 1248532673,
+      "category": "reading",
+      "name": "TGeBook 电子书屋",
+      "username": "TGeBook",
+      "subscribers": 49212,
+      "active": false,
+      "desc": "不定时更新优质电子书、杂志与期刊读物"
+    },
+    {
+      "channel_id": 1557917904,
+      "category": "reading",
+      "name": "电子书库｜PDF 图书联盟",
+      "username": "ebookcool",
+      "subscribers": 41386,
+      "active": false,
+      "desc": "分享 EPUB 与 PDF 格式的高清电子书资源"
+    },
+    {
+      "channel_id": 1134924499,
+      "category": "reading",
+      "name": "小声读书",
+      "username": "weekly_books",
+      "subscribers": 38209,
+      "active": true,
+      "desc": "精选深度好书推荐、书摘与长文阅读笔记"
+    },
+    {
+      "channel_id": 1947341344,
+      "category": "reading",
+      "name": "电子书图书馆",
+      "username": "epubtsg",
+      "subscribers": 36729,
+      "active": false,
+      "desc": "提供 epub、mobi、pdf、azw3 等多格式综合图书分享"
+    },
+    {
+      "channel_id": 1385343209,
+      "category": "reading",
+      "name": "外滩读书会｜外刊与报告",
+      "username": "readingclubus",
+      "subscribers": 31747,
+      "active": false,
+      "desc": "分享经济学人、金融时报、哈佛商业评论等英文报刊"
+    },
+    {
+      "channel_id": 1534116236,
+      "category": "reading",
+      "name": "PDF 图书联盟",
+      "username": "PDFtushuguan",
+      "subscribers": 27908,
+      "active": false,
+      "desc": "持续分享精选书目与高质量 PDF 电子文档"
+    },
+    {
+      "channel_id": 1450608674,
+      "category": "reading",
+      "name": "电子书/有声书/杂志分享",
+      "username": "EbookPDF_Library",
+      "subscribers": 21136,
+      "active": false,
+      "desc": "免费整理分享电子书、有声读物与期刊杂志"
+    },
+    {
+      "channel_id": 1909012173,
+      "category": "reading",
+      "name": "知乎大巴扎",
+      "username": "zhihu_bazaar",
+      "subscribers": 20729,
+      "active": false,
+      "desc": "归档备份知乎高赞长文与优质回答"
+    },
+    {
+      "channel_id": 1645198262,
+      "category": "reading",
+      "name": "EnglishVault｜英语学习宝库",
+      "username": "wuwuwuEnglish",
+      "subscribers": 18511,
+      "active": false,
+      "desc": "推荐精致实用的英语阅读、听力与学习资源"
+    },
+    {
+      "channel_id": 2450204572,
+      "category": "reading",
+      "name": "电子书资源分享",
+      "username": "KaiPanshare",
+      "subscribers": 18196,
+      "active": true,
+      "desc": "每日更新全格式中文电子书与热门书单"
+    },
+    {
+      "channel_id": 1146783417,
+      "category": "reading",
+      "name": "你不知道的冷知识",
+      "username": "knowledge1024",
+      "subscribers": 16814,
+      "active": true,
+      "desc": "每天几条有趣、涨见识的百科冷知识科普"
+    },
+    {
+      "channel_id": 1741867732,
+      "category": "reading",
+      "name": "云上报刊亭｜报刊杂志 PDF",
+      "username": "magazinesclubnew",
+      "subscribers": 15986,
+      "active": false,
+      "desc": "定期分享国内外报纸、杂志、电子书与资料 PDF"
+    },
+    {
+      "channel_id": 2344769611,
+      "category": "reading",
+      "name": "医学科学前沿",
+      "username": "CNSmydream",
+      "subscribers": 15118,
+      "active": true,
+      "desc": "解读 Nature / Science / Cell 等顶刊生物医学进展"
+    },
+    {
+      "channel_id": 1196894279,
+      "category": "reading",
+      "name": "精选中文播客",
+      "username": "chinapodcast",
+      "subscribers": 14968,
+      "active": true,
+      "desc": "实时推送优质中文播客节目单集更新提醒"
+    },
+    {
+      "channel_id": 1656462851,
+      "category": "reading",
+      "name": "大虾好书屋｜严肃人文书单",
+      "username": "daxiabook",
+      "subscribers": 12172,
+      "active": false,
+      "desc": "专注哲学、历史、社科、经济等严肃主题阅读与书单"
+    },
+    {
+      "channel_id": 1594699565,
+      "category": "reading",
+      "name": "杂志分享",
+      "username": "caixinsharing",
+      "subscribers": 10369,
+      "active": false,
+      "desc": "整理分享财经、商业与人文类中文精选期刊"
+    },
+    {
+      "channel_id": 1470399341,
+      "category": "reading",
+      "name": "zread｜什么书值得读",
+      "username": "zreadpush",
+      "subscribers": 9267,
+      "active": false,
+      "desc": "发现口碑好书与精选阅读推荐推送"
+    },
+    {
+      "channel_id": 1368381659,
+      "category": "reading",
+      "name": "Books Lover 愛書看書",
+      "username": "librojamanto",
+      "subscribers": 8808,
+      "active": false,
+      "desc": "繁体中文爱书人频道，分享好书书评与阅读资源"
+    },
+    {
+      "channel_id": 1357893784,
+      "category": "reading",
+      "name": "维生素E｜经哲知识播客",
+      "username": "vitamineEpodcast",
+      "subscribers": 8771,
+      "active": false,
+      "desc": "免费分享经济学、哲学与人文社科知识播客"
+    },
+    {
+      "channel_id": 1002993583,
+      "category": "reading",
+      "name": "《一天世界》博客",
+      "username": "yitianshijie",
+      "subscribers": 6547,
+      "active": false,
+      "desc": "知名中文播客与独立博客《一天世界》更新提醒"
+    },
+    {
+      "channel_id": 1458774381,
+      "category": "reading",
+      "name": "NASA 每日天文图片 APOD",
+      "username": "APOD_hans",
+      "subscribers": 4854,
+      "active": false,
+      "desc": "每日同步 NASA 天文摄影作品与中文科普解读"
+    },
+    {
+      "channel_id": 1680762643,
+      "category": "reading",
+      "name": "三联生活周刊分享",
+      "username": "lifeweeksharing",
+      "subscribers": 4841,
+      "active": false,
+      "desc": "定期更新《三联生活周刊》等文化生活杂志"
+    },
+    {
+      "channel_id": 1435289225,
+      "category": "reading",
+      "name": "电书摊",
+      "username": "telebookstall",
+      "subscribers": 4425,
+      "active": true,
+      "desc": "严肃社科、思想史与人文电子书精选分享"
+    },
+    {
+      "channel_id": 1226153897,
+      "category": "reading",
+      "name": "今日诗词",
+      "username": "jinrishici",
+      "subscribers": 1258,
+      "active": true,
+      "desc": "每日推送一首中国古典诗词赏析"
+    },
+    {
+      "channel_id": 2275392346,
+      "category": "reading",
+      "name": "Oilbeater 的自习室",
+      "username": "oilbeater_studyroom",
+      "subscribers": 1275,
+      "active": false,
+      "desc": "读书笔记、计算机技术、冷知识与随笔分享"
+    },
+    {
+      "channel_id": 1527418219,
+      "category": "design",
+      "name": "精选壁纸美图",
+      "username": "qing_01",
+      "subscribers": 33203,
+      "active": true,
+      "desc": "整理分享高分辨率桌面与手机风景插画壁纸"
+    },
+    {
+      "channel_id": 1361810473,
+      "category": "design",
+      "name": "壁纸｜Wallpaper",
+      "username": "bizhi123",
+      "subscribers": 25483,
+      "active": false,
+      "desc": "精选简约、自然与摄影类高清壁纸"
+    },
+    {
+      "channel_id": 1452383886,
+      "category": "design",
+      "name": "mini 图标整理计划",
+      "username": "Orzmini",
+      "subscribers": 15789,
+      "active": false,
+      "desc": "整理与制作适配效率工具及软件的高清统一风格图标"
+    },
+    {
+      "channel_id": 1737753526,
+      "category": "design",
+      "name": "Pixiv 高质量插画壁纸",
+      "username": "pixivshare",
+      "subscribers": 14629,
+      "active": false,
+      "desc": "精选 Pixiv 高画质原图插画与桌面壁纸"
+    },
+    {
+      "channel_id": 1792849859,
+      "category": "design",
+      "name": "高分动漫壁纸推荐",
+      "username": "acgzhenghe",
+      "subscribers": 10368,
+      "active": false,
+      "desc": "每张配推荐语与评分的精品 ACG 壁纸频道"
+    },
+    {
+      "channel_id": 1386669638,
+      "category": "design",
+      "name": "每日摄影观察",
+      "username": "cnphotog_collect",
+      "subscribers": 7056,
+      "active": false,
+      "desc": "轻松有趣的摄影作品欣赏与器材观察频道"
+    },
+    {
+      "channel_id": 1169729536,
+      "category": "design",
+      "name": "瘦瘦的绘画世界",
+      "username": "drawing1024",
+      "subscribers": 3633,
+      "active": false,
+      "desc": "分享原创素描写生、水彩、插画与彩铅手绘作品"
+    },
+    {
+      "channel_id": 1246300139,
+      "category": "design",
+      "name": "南国微雪｜视觉与摄影",
+      "username": "TinySnow4Yi",
+      "subscribers": 2772,
+      "active": true,
+      "desc": "记录美好瞬间的高质量摄影与视觉美学频道"
+    },
+    {
+      "channel_id": 1407676031,
+      "category": "design",
+      "name": "Useless Ideas｜清晨灵感库",
+      "username": "uselessideas",
+      "subscribers": 1864,
+      "active": true,
+      "desc": "灵感买家俱乐部旗下每日创意与产品灵感推送"
+    },
+    {
+      "channel_id": 1375019780,
+      "category": "design",
+      "name": "那些好看的 Telegram 主题",
+      "username": "beautifultgtheme",
+      "subscribers": 12896,
+      "active": false,
+      "desc": "分享高颜值 Telegram Android / iOS / 桌面端配色主题"
+    },
+    {
+      "channel_id": 1596816255,
+      "category": "design",
+      "name": "Yiove Theme｜TG 主题美化",
+      "username": "YioveTheme",
+      "subscribers": 4599,
+      "active": true,
+      "desc": "精选电脑端与手机端 Telegram 界面美化皮肤"
+    },
+    {
+      "channel_id": 1674292882,
+      "category": "media",
+      "name": "阿里/夸克/百度网盘 4K 影视",
+      "username": "Aliyun_4K_Movies",
+      "subscribers": 222213,
+      "active": true,
+      "desc": "专注 4K 画质电影、剧集、纪录片与动画网盘资源"
+    },
+    {
+      "channel_id": 1469109660,
+      "category": "media",
+      "name": "阿里云盘发布频道",
+      "username": "shareAliyun",
+      "subscribers": 205302,
+      "active": true,
+      "desc": "大型中文阿里云盘精选影视与学习资源分享频道"
+    },
+    {
+      "channel_id": 1959723113,
+      "category": "media",
+      "name": "夸克云盘影视资源",
+      "username": "Quark_Movies",
+      "subscribers": 104857,
+      "active": true,
+      "desc": "每日整理高分电影、剧集与纪录片夸克网盘链接"
+    },
+    {
+      "channel_id": 1579771600,
+      "category": "media",
+      "name": "4K 影视屋｜蓝光无损电影",
+      "username": "dianying4K",
+      "subscribers": 89050,
+      "active": true,
+      "desc": "分享高码率 4K 蓝光原盘与无损电影资源"
+    },
+    {
+      "channel_id": 1532559704,
+      "category": "media",
+      "name": "TVBox 影视接口",
+      "username": "TVbox888",
+      "subscribers": 33030,
+      "active": false,
+      "desc": "电视端开源播放器 TVBox 配置与播放源分享"
+    },
+    {
+      "channel_id": 1340684391,
+      "category": "media",
+      "name": "电影爱好者",
+      "username": "MovieAnywhere",
+      "subscribers": 31469,
+      "active": false,
+      "desc": "影迷向高分冷门与热门电影推荐及资讯"
+    },
+    {
+      "channel_id": 1339739613,
+      "category": "media",
+      "name": "Alist 网盘资源频道",
+      "username": "alistshare",
+      "subscribers": 23444,
+      "active": false,
+      "desc": "收集整理公开 Alist 与各类实用网盘站点"
+    },
+    {
+      "channel_id": 1723949888,
+      "category": "media",
+      "name": "纪录片资源频道",
+      "username": "xvth5",
+      "subscribers": 21629,
+      "active": false,
+      "desc": "精选 4K / 1080P HDR 高清稀缺纪录片资源"
+    },
+    {
+      "channel_id": 1653356341,
+      "category": "media",
+      "name": "纪录片爱好者",
+      "username": "jlpahz",
+      "subscribers": 19355,
+      "active": false,
+      "desc": "分享 BBC、国家地理、Discovery、NHK 等高分纪录片"
+    },
+    {
+      "channel_id": 2450961388,
+      "category": "media",
+      "name": "百度网盘 4K 资源频道",
+      "username": "Baidu_Netdisk",
+      "subscribers": 15335,
+      "active": true,
+      "desc": "每日更新 4K 电影、剧集、纪录片与无损音乐"
+    },
+    {
+      "channel_id": 1298741362,
+      "category": "media",
+      "name": "國家地理雜誌中文版",
+      "username": "natgeomedia",
+      "subscribers": 15051,
+      "active": true,
+      "desc": "国家地理杂志中文官方精选自然、科学与人文报道"
+    },
+    {
+      "channel_id": 1131521179,
+      "category": "media",
+      "name": "人人影视字幕文件",
+      "username": "yyets_subtitles",
+      "subscribers": 7573,
+      "active": false,
+      "desc": "归档分享经典美剧、电影中英双语字幕文件"
+    },
+    {
+      "channel_id": 1322447440,
+      "category": "media",
+      "name": "中国纪录片分享",
+      "username": "chinesedocumentary",
+      "subscribers": 5490,
+      "active": false,
+      "desc": "专注分享国产人文、历史与自然类优质纪录片"
+    },
+    {
+      "channel_id": 1439746444,
+      "category": "media",
+      "name": "纪录片自留地",
+      "username": "litterpanda",
+      "subscribers": 1244,
+      "active": false,
+      "desc": "精选口碑纪录片推荐与影单收藏"
+    },
+    {
+      "channel_id": 1288872278,
+      "category": "media",
+      "name": "hayami's blog｜影像与人文",
+      "username": "hayami_kiraa",
+      "subscribers": 17435,
+      "active": false,
+      "desc": "关注电影、纪录片、书籍与城市人文观察的独立博客"
+    },
+    {
+      "channel_id": 1139929570,
+      "category": "gaming",
+      "name": "免费资源｜Steam 限免情报",
+      "username": "freeresource",
+      "subscribers": 31470,
+      "active": false,
+      "desc": "及时推送 Steam 等平台限时免费领取游戏情报"
+    },
+    {
+      "channel_id": 1123347924,
+      "category": "gaming",
+      "name": "Steam 快讯",
+      "username": "steamsteam",
+      "subscribers": 16626,
+      "active": true,
+      "desc": "追踪 Steam、Epic 等 PC 游戏平台大促与限免动态"
+    },
+    {
+      "channel_id": 1219241828,
+      "category": "gaming",
+      "name": "你有一个打折需要了解",
+      "username": "SteamNy",
+      "subscribers": 16242,
+      "active": true,
+      "desc": "每日整理 Steam 史低特惠与值得入手的游戏折扣"
+    },
+    {
+      "channel_id": 1174453949,
+      "category": "gaming",
+      "name": "瞎玩菌｜PC 与主机游戏",
+      "username": "blindgamer",
+      "subscribers": 10907,
+      "active": true,
+      "desc": "聚焦 PC 与主机游戏见闻、评测趣图与玩家资讯"
+    },
+    {
+      "channel_id": 1140748122,
+      "category": "gaming",
+      "name": "NS 新闻转报｜Nintendo Switch",
+      "username": "SwitchNewCN",
+      "subscribers": 7512,
+      "active": true,
+      "desc": "任天堂 Switch 中文游戏新闻、港服资讯与网络状态"
+    },
+    {
+      "channel_id": 1326206584,
+      "category": "gaming",
+      "name": "PlayStation 新闻转发",
+      "username": "PlayStationNewssss",
+      "subscribers": 3120,
+      "active": true,
+      "desc": "同步 PlayStation 主机游戏资讯、会免与发售动态"
+    },
+    {
+      "channel_id": 1698211254,
+      "category": "gaming",
+      "name": "Epic 每周免费游戏提醒",
+      "username": "WeeklyFreeEpicGames",
+      "subscribers": 2173,
+      "active": true,
+      "desc": "每周准时提醒领取 Epic Games 免费喜加一游戏"
+    },
+    {
+      "channel_id": 1137962192,
+      "category": "gaming",
+      "name": "Ingress 中文",
+      "username": "IngressChinese",
+      "subscribers": 3717,
+      "active": false,
+      "desc": "AR 实景游戏 Ingress 中文资讯与活动通知"
+    },
+    {
+      "channel_id": 1160659931,
+      "category": "gaming",
+      "name": "音游沙雕频道",
+      "username": "yingyoushadiao",
+      "subscribers": 3485,
+      "active": true,
+      "desc": "音乐游戏玩家社区梗图、资讯与日常分享"
+    },
+    {
+      "channel_id": 1140043836,
+      "category": "acg",
+      "name": "Galgame 频道",
+      "username": "Galgamer_channel",
+      "subscribers": 54047,
+      "active": false,
+      "desc": "视觉小说与 Galgame 业界资讯、评测及汉化动态"
+    },
+    {
+      "channel_id": 2071134943,
+      "category": "acg",
+      "name": "无损音乐分享频道",
+      "username": "D_wusun",
+      "subscribers": 36418,
+      "active": true,
+      "desc": "每日更新国内外经典与流行无损音质音乐"
+    },
+    {
+      "channel_id": 3398741995,
+      "category": "acg",
+      "name": "Lemaned 轻小说书屋",
+      "username": "Lemaned1314",
+      "subscribers": 21809,
+      "active": true,
+      "desc": "整理分享日系与中文高口碑轻小说电子书"
+    },
+    {
+      "channel_id": 1463185112,
+      "category": "acg",
+      "name": "爷青回动画分享",
+      "username": "yeqingjie_GJG666",
+      "subscribers": 21294,
+      "active": false,
+      "desc": "重温经典童年与高分怀旧动画作品"
+    },
+    {
+      "channel_id": 1702674582,
+      "category": "acg",
+      "name": "高画质动漫分享 Anime Share",
+      "username": "YXHMd",
+      "subscribers": 20514,
+      "active": true,
+      "desc": "分享高质量 BDrip 高画质动画资源"
+    },
+    {
+      "channel_id": 1404299449,
+      "category": "acg",
+      "name": "椒盐音乐更新公告",
+      "username": "saltplayerupdate",
+      "subscribers": 16667,
+      "active": false,
+      "desc": "口碑本地音乐播放器「椒盐音乐」官方更新与动态"
+    },
+    {
+      "channel_id": 1314868367,
+      "category": "acg",
+      "name": "无损音乐｜LosslessMusic",
+      "username": "SuperLosslessMusic",
+      "subscribers": 16315,
+      "active": false,
+      "desc": "专注收集鉴赏 FLAC 等格式高音质无损音乐"
+    },
+    {
+      "channel_id": 1164118362,
+      "category": "acg",
+      "name": "每日东方同人插画推荐",
+      "username": "DailyTouhouDoujinPic",
+      "subscribers": 12972,
+      "active": true,
+      "desc": "每日精选高质量东方 Project 同人插画作品"
+    },
+    {
+      "channel_id": 1850080957,
+      "category": "acg",
+      "name": "无损音乐收藏",
+      "username": "flac_file",
+      "subscribers": 8136,
+      "active": false,
+      "desc": "不定时更新华语与欧美经典无损音乐专辑"
+    },
+    {
+      "channel_id": 2093383604,
+      "category": "acg",
+      "name": "未响 FutureEcho｜无损音乐",
+      "username": "FutureEcho_Notice",
+      "subscribers": 6671,
+      "active": true,
+      "desc": "无损音乐点播与曲库更新官方公告频道"
+    },
+    {
+      "channel_id": 1175962474,
+      "category": "acg",
+      "name": "XV520 免费音乐频道",
+      "username": "XV520",
+      "subscribers": 4859,
+      "active": false,
+      "desc": "分享高品质与无损音乐下载及实用听歌软件"
+    },
+    {
+      "channel_id": 1113916032,
+      "category": "acg",
+      "name": "骚音世界｜音乐与音响",
+      "username": "listentotheworld",
+      "subscribers": 3286,
+      "active": true,
+      "desc": "分享独立音乐、Hi-Fi 音响器材与听音随笔"
+    },
+    {
+      "channel_id": 2794017204,
+      "category": "acg",
+      "name": "DuLaDuLa 二次元插画库",
+      "username": "Anime_Manga_Beautiful_Pictures",
+      "subscribers": 2165,
+      "active": false,
+      "desc": "每日精选 Pixiv 唯美、日常与幻想风格动漫插画"
+    },
+    {
+      "channel_id": 1167646691,
+      "category": "acg",
+      "name": "Classical Music 古典音乐",
+      "username": "exploreclassical",
+      "subscribers": 1820,
+      "active": false,
+      "desc": "面向古典乐爱好者的曲目推荐与赏析频道"
+    },
+    {
+      "channel_id": 1222386833,
+      "category": "acg",
+      "name": "音乐小本本｜古典乐笔记",
+      "username": "PaulsNote",
+      "subscribers": 559,
+      "active": false,
+      "desc": "古典音乐、音乐学与乐理知识个人随笔"
+    },
+    {
+      "channel_id": 1351552963,
+      "category": "lifestyle",
+      "name": "LIHAI 分享｜好物与资源",
+      "username": "lihaiba",
+      "subscribers": 38714,
+      "active": true,
+      "desc": "精选实用数字好物、优惠线报与收藏资源"
+    },
+    {
+      "channel_id": 1107448561,
+      "category": "lifestyle",
+      "name": "远程工作者｜国内远程岗位",
+      "username": "remote_cn",
+      "subscribers": 24266,
+      "active": true,
+      "desc": "分享国内远程工作机会、求职经验与团队实践"
+    },
+    {
+      "channel_id": 1394398195,
+      "category": "lifestyle",
+      "name": "合租通知｜流媒体合租",
+      "username": "hezu2",
+      "subscribers": 105423,
+      "active": true,
+      "desc": "Netflix / YouTube / Spotify 等正版流媒体合租信息"
+    },
+    {
+      "channel_id": 1021086777,
+      "category": "lifestyle",
+      "name": "每日无数猫",
+      "username": "miaowu",
+      "subscribers": 19923,
+      "active": true,
+      "desc": "治愈系云吸猫频道，每日精选网友投稿猫咪照片"
+    },
+    {
+      "channel_id": 1382715325,
+      "category": "lifestyle",
+      "name": "拾趣｜有趣有用的事",
+      "username": "peekfun",
+      "subscribers": 15230,
+      "active": false,
+      "desc": "分享互联网上有意思的小发现与实用生活好物"
+    },
+    {
+      "channel_id": 1489753190,
+      "category": "lifestyle",
+      "name": "ALL About RSS",
+      "username": "aboutrss",
+      "subscribers": 9527,
+      "active": true,
+      "desc": "聚焦 RSS 阅读器、自建方案、优质订阅源与使用指南"
+    },
+    {
+      "channel_id": 1376769741,
+      "category": "lifestyle",
+      "name": "RSS 频道收集",
+      "username": "rss_channels",
+      "subscribers": 7095,
+      "active": false,
+      "desc": "专门收录高质量 RSS 推送频道，把 Telegram 变成阅读器"
+    },
+    {
+      "channel_id": 1153607708,
+      "category": "lifestyle",
+      "name": "浮生东京｜城市美食人文",
+      "username": "LifeJapan",
+      "subscribers": 7431,
+      "active": true,
+      "desc": "分享东京城市生活、美食探店、风景与日本人文见闻"
+    },
+    {
+      "channel_id": 1211968196,
+      "category": "lifestyle",
+      "name": "撸猫社",
+      "username": "lumaoshe",
+      "subscribers": 5529,
+      "active": true,
+      "desc": "爱猫人士专属云吸猫美图分享频道"
+    },
+    {
+      "channel_id": 1229183942,
+      "category": "lifestyle",
+      "name": "背包客棧｜中文旅游社群",
+      "username": "backpackerscomtw",
+      "subscribers": 4668,
+      "active": true,
+      "desc": "知名中文自助旅行社区，分享全球旅行攻略与见闻"
+    },
+    {
+      "channel_id": 1808040075,
+      "category": "lifestyle",
+      "name": "萌物基地｜可爱小狗",
+      "username": "keaixiaogou",
+      "subscribers": 2434,
+      "active": true,
+      "desc": "不定时更新治愈系可爱小狗日常美图"
+    },
+    {
+      "channel_id": 1353088134,
+      "category": "lifestyle",
+      "name": "每日無數汪",
+      "username": "wushuwang",
+      "subscribers": 2156,
+      "active": true,
+      "desc": "治愈系狗狗图片社区频道"
+    },
+    {
+      "channel_id": 1681341595,
+      "category": "lifestyle",
+      "name": "nmBot 群管机器人官方",
+      "username": "nmbotchannel",
+      "subscribers": 30835,
+      "active": false,
+      "desc": "知名中文 Telegram 群组管理机器人 nmBot 官方更新"
+    },
+    {
+      "channel_id": 1151558823,
+      "category": "lifestyle",
+      "name": "江湖中文包官方发布",
+      "username": "xiake",
+      "subscribers": 13380,
+      "active": false,
+      "desc": "维护发布完整度 90%+ 的 Telegram 简体/繁体语言包"
+    },
+    {
+      "channel_id": 1077688074,
+      "category": "lifestyle",
+      "name": "Karen 医生の日常｜医学科普",
+      "username": "KarenMoeMoe",
+      "subscribers": 9274,
+      "active": true,
+      "desc": "一线医生的日常医学科普与健康知识分享"
+    }
+  ]
+}
