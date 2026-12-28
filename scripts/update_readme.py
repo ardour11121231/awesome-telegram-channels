@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Refresh live subscriber counts and active status from channels.closetg.cc
-for the curated whitelist in data/channels.json, then regenerate README.md
-and README.en.md. Zero third-party dependencies (Python 3.11+ stdlib only).
+for the curated whitelist in data/channels.json, then regenerate README.md,
+README.zh-Hant.md, and README.en.md. Zero third-party dependencies (stdlib only).
 """
 
 from __future__ import annotations
@@ -94,6 +94,33 @@ def esc(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ").strip()
 
 
+_S2T_TABLE = str.maketrans(
+    "与专世业东严个么义乐习书买了于云互产享仓价众优会体余储像关兴决况冷准几划则创制剧务动助区医华协单卖历参双发变叠台号听吴吸告呓响哲售商哑团固国图圈场址块城域报境声备夺夹奋妇媒学实宠审客室密导尝层屋展属岗峰嵌币带广库应店庙建开异张归当录态总息悦惠态战户扑打执扩扫扬扭抑扰抓投抗折护报担拉拍择挂指挖损捡换据捷授排掘探接控推描提插搜搬摄摊摘播撸攻数断无旧时明易星映暂术机杂权材条极构析果架查标栏核格框案桌档检栈榜槽欧欢毕汇汉江汪沙沟没沧沪河治沿浅法泛注洁洞活派流测济浏浪浮海消涨涵深清温港游湖湾源滚滩漂漏演漫潮灵点烤热焦爱爷牌独猫环现球瓦电画畅界留略盐监盒盖盘目直相看瞬知短码研硬碑确社票私积移稀程稿究立站竞笔简算管籍类粹精系素索累维网繁红约级纪纯纸线组细经绘络统续维综编缺置署罗美群老考者职联聘聚闻肃脑脚腾致节芯苹荐营蓝藏融补覆见观规视览觉解言警计订讨议讯记讲论设评识词译试诗话详语说读课调财货质费资赏赛赞趣跨践踪车转软轻载辑辨过运近进远迭迷追送适选通速逻逼道避配醒里鉴钟铅链长门闪问间闻阅队阶附际降限随隐集雕杂雾需震韩音页顶项顾预领频题颜额风飞食餐馆马验骚鱼鲜鲸",
+    "與專世業東嚴個麼義樂習書買了於雲互產享倉價眾優會體餘儲像關興決況冷準幾劃則創製劇務動助區醫華協單賣歷參雙發變疊台號聽吳吸告囈響哲售商啞團固國圖圈場址塊城域報境聲備奪夾奮婦媒學實寵審客室密導嘗層屋展屬崗峰嵌幣帶廣庫應店廟建開異張歸當錄態總息悅惠態戰戶撲打執擴掃揚扭抑擾抓投抗折護報擔拉拍擇掛指挖損撿換據捷授排掘探接控推描提插搜搬攝攤摘播擼攻數斷無舊時明易星映暫術機雜權材條極構析果架查標欄核格框案桌檔檢棧榜槽歐歡畢匯漢江汪沙溝沒滄滬河治沿淺法泛注潔洞活派流測濟瀏浪浮海消漲涵深清溫港游湖灣源滾灘漂漏演漫潮靈點烤熱焦愛爺牌獨貓環現球瓦電畫暢界留略鹽監盒蓋盤目直相看瞬知短碼研硬碑確社票私積移稀程稿究立站競筆簡算管籍類粹精系素索累維網繁紅約級紀純紙線組細經繪絡統續維綜編缺置署羅美群老考者職聯聘聚聞肅腦腳騰致節芯蘋薦營藍藏融補覆見觀規視覽覺解言警計訂討議訊記講論設評識詞譯試詩話詳語說讀課調財貨質費資賞賽讚趣跨踐蹤車轉軟輕載輯辨過運近進遠迭迷追送適選通速邏逼道避配醒裡鑑鐘鉛鏈長門閃問間聞閱隊階附際降限隨隱集雕雜霧需震韓音頁頂項顧預領頻題顏額風飛食餐館馬驗騷魚鮮鯨",
+)
+
+
+def to_hant(text: str) -> str:
+    return (
+        text.replace("软件", "軟體")
+        .replace("硬件", "硬體")
+        .replace("网络", "網路")
+        .replace("信息", "資訊")
+        .replace("视频", "影片")
+        .replace("博客", "部落格")
+        .replace("社区", "社群")
+        .replace("服务器", "伺服器")
+        .replace("壁纸", "桌布")
+        .replace("网盘", "雲端硬碟")
+        .replace("智能体", "智慧體")
+        .replace("质量", "品質")
+        .replace("项目", "專案")
+        .replace("内外", "內外")
+        .replace("日志", "日誌")
+        .translate(_S2T_TABLE)
+    )
+
+
 def render_zh(payload: dict[str, Any], today: str) -> str:
     categories = payload["categories"]
     channels = payload["channels"]
@@ -114,17 +141,17 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
         "",
         "# 精选中文 Telegram 频道大全",
         "",
-        "**简体中文** · [English](README.en.md)",
+        "**简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)",
         "",
         f"[![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-{len(channels)}%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)",
         f"[![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-{len(categories)}%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)",
         f"[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
         "",
-        f"网页版搜索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（免登录浏览与全文检索 {total_indexed:,}+ 中文频道）",
+        f"Telegram 搜索 / 电报频道免登录网页检索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（覆盖 {total_indexed:,}+ 中文公开频道与近 7 天全文搜索）",
         "",
         "</div>",
         "",
-        "> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。",
+        "> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理，附每个频道 `@username` 直连。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。",
         "",
         "---",
         "",
@@ -208,6 +235,120 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
     return "\n".join(lines)
 
 
+def render_zh_hant(payload: dict[str, Any], today: str) -> str:
+    categories = payload["categories"]
+    channels = payload["channels"]
+    total_indexed = payload.get("total_indexed", 98000)
+
+    by_cat: dict[str, list[dict[str, Any]]] = {c["id"]: [] for c in categories}
+    for ch in channels:
+        if ch["category"] in by_cat:
+            by_cat[ch["category"]].append(ch)
+    for items in by_cat.values():
+        items.sort(key=lambda x: (-int(x.get("subscribers", 0)), x["name"]))
+
+    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:15]
+    active_count = sum(1 for c in channels if c.get("active", True))
+
+    lines: list[str] = [
+        '<div align="center">',
+        "",
+        "# 精選中文 Telegram 頻道大全",
+        "",
+        "[简体中文](README.md) · **繁體中文** · [English](README.en.md)",
+        "",
+        f"[![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-{len(channels)}%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)",
+        f"[![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-{len(categories)}%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)",
+        f"[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
+        "",
+        f"Telegram 頻道搜尋 / 免登入網頁版檢索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（收錄 {total_indexed:,}+ 中文公開頻道與近 7 天全文搜尋）",
+        "",
+        "</div>",
+        "",
+        "> 收錄人工核驗、內容乾淨的中文 Telegram 公開頻道，按 16 個主題整理，每條直連 `@username`。GitHub Actions 每日同步訂閱數與活躍狀態，失效或違規頻道自動下架。",
+        "",
+        "---",
+        "",
+        '<a id="主題目錄"></a>',
+        "## 🗂 主題目錄",
+        "",
+        f"共 **{len(categories)}** 個主題分類 · **{len(channels)}** 個精選頻道（近 7 天活躍 **{active_count}** 個）",
+        "",
+        "| 分類 | 數量 | 涵蓋方向 |",
+        "| :--- | :---: | :--- |",
+    ]
+
+    for cat in categories:
+        cnt = len(by_cat[cat["id"]])
+        if cnt == 0:
+            continue
+        lines.append(
+            f'| [{cat["icon"]} {to_hant(cat["name"])}](#cat-{cat["id"]}) | {cnt} | {esc(to_hant(cat["summary"]))} |'
+        )
+
+    lines.extend(
+        [
+            "",
+            "---",
+            "",
+            "## 🔥 熱門精選 Top 15",
+            "",
+            "| 頻道 | Username | 分類 | 訂閱 | 簡介 |",
+            "| :--- | :--- | :--- | ---: | :--- |",
+        ]
+    )
+
+    cat_names = {c["id"]: f'{c["icon"]} {to_hant(c["name"])}' for c in categories}
+    for ch in top_all:
+        tg_url = f'https://t.me/{ch["username"]}'
+        lines.append(
+            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(to_hant(ch["desc"]))} |'
+        )
+
+    for cat in categories:
+        items = by_cat[cat["id"]]
+        if not items:
+            continue
+        lines.extend(
+            [
+                "",
+                "---",
+                "",
+                f'<a id="cat-{cat["id"]}"></a>',
+                f'## {cat["icon"]} {to_hant(cat["name"])}（{len(items)}）',
+                "",
+                f'> {to_hant(cat["summary"])}',
+                "",
+                "| 頻道 | Username | 訂閱 | 狀態 | 簡介 |",
+                "| :--- | :--- | ---: | :---: | :--- |",
+            ]
+        )
+        for ch in items:
+            tg_url = f'https://t.me/{ch["username"]}'
+            badge = "🟢 活躍" if ch.get("active", True) else "⚪ 存檔"
+            lines.append(
+                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(to_hant(ch["desc"]))} |'
+            )
+
+    lines.extend(
+        [
+            "",
+            "---",
+            "",
+            "## 📮 收錄標準與推薦",
+            "",
+            "- **收錄原則**：只收公開、內容乾淨、有持續資訊增量的中文頻道；拒絕色情、賭博、灰產、引流廣告與搬運垃圾號。",
+            "- **推薦新頻道 / 回報失效**：歡迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核驗通過後併入白名單。",
+            "",
+            "## 📄 License",
+            "",
+            "本倉庫文件與目錄清單採用 [CC BY-NC-SA 4.0](LICENSE) 授權發布。",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
 def render_en(payload: dict[str, Any], today: str) -> str:
     categories = payload["categories"]
     channels = payload["channels"]
@@ -225,13 +366,13 @@ def render_en(payload: dict[str, Any], today: str) -> str:
         "",
         "# Awesome Chinese Telegram Channels",
         "",
-        "[简体中文](README.md) · **English**",
+        "[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**",
         "",
         f"[![Curated](https://img.shields.io/badge/Curated-{len(channels)}%20Channels-16a34a?style=for-the-badge)](#categories)",
         f"[![Categories](https://img.shields.io/badge/Categories-{len(categories)}-6366f1?style=for-the-badge)](#categories)",
         f"[![Updated](https://img.shields.io/badge/Updated-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
         "",
-        f"Web search: [{SITE_URL.removeprefix('https://')}]({SITE_URL}/) (browse & full-text search {total_indexed:,}+ Chinese channels without login)",
+        f"Telegram channel search & no-login web directory: [{SITE_URL.removeprefix('https://')}]({SITE_URL}/) (browse & full-text search {total_indexed:,}+ public Chinese channels)",
         "",
         "</div>",
         "",
@@ -319,8 +460,13 @@ def main() -> int:
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     (ROOT / "README.md").write_text(render_zh(payload, today), encoding="utf-8")
+    (ROOT / "README.zh-Hant.md").write_text(
+        render_zh_hant(payload, today), encoding="utf-8"
+    )
     (ROOT / "README.en.md").write_text(render_en(payload, today), encoding="utf-8")
-    print(f"Generated README.md & README.en.md ({len(payload['channels'])} channels)")
+    print(
+        f"Generated README.md, README.zh-Hant.md & README.en.md ({len(payload['channels'])} channels)"
+    )
     return 0
 
 
