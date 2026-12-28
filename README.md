@@ -2,17 +2,17 @@
 
 # 精选中文 Telegram 频道大全
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
 [![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-246%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
 [![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--28-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-网页版搜索：[channels.closetg.cc](https://channels.closetg.cc/)（免登录浏览与全文检索 98,249+ 中文频道）
+Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,249+ 中文公开频道与近 7 天全文搜索）
 
 </div>
 
-> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。
+> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理，附每个频道 `@username` 直连。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。
 
 ---
 

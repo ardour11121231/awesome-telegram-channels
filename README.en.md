@@ -2,13 +2,13 @@
 
 # Awesome Chinese Telegram Channels
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**
 
 [![Curated](https://img.shields.io/badge/Curated-246%20Channels-16a34a?style=for-the-badge)](#categories)
 [![Categories](https://img.shields.io/badge/Categories-16-6366f1?style=for-the-badge)](#categories)
 [![Updated](https://img.shields.io/badge/Updated-2026--12--28-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Web search: [channels.closetg.cc](https://channels.closetg.cc/) (browse & full-text search 98,249+ Chinese channels without login)
+Telegram channel search & no-login web directory: [channels.closetg.cc](https://channels.closetg.cc/) (browse & full-text search 98,249+ public Chinese channels)
 
 </div>
 
