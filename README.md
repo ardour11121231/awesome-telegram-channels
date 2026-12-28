@@ -4,18 +4,18 @@
 
 **简体中文** · [English](README.en.md)
 
-[![在线搜索](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%90%9C%E7%B4%A2-98,249+%20%E9%A2%91%E9%81%93-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://channels.closetg.cc/)
+[![在线搜索](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%90%9C%E7%B4%A2-98,276+%20%E9%A2%91%E9%81%93-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://channels.closetg.cc/)
 [![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-246%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
 [![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--28-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-### 👉 [打开网页版：免登录直看频道内容 · 搜索 98,249+ 中文频道与 7 天消息正文](https://channels.closetg.cc/) 👈
+### 👉 [打开网页版：免登录直看频道内容 · 搜索 98,276+ 中文频道与 7 天消息正文](https://channels.closetg.cc/) 👈
 
 </div>
 
 > **这份清单有什么不同？**
 > - **点开即看，免装客户端**：下方每一个频道名都直连 [Telegram 中文频道站](https://channels.closetg.cc/) 对应页面，浏览器里直接看图文与历史消息，无需登录 Telegram。
-> - **不止这 246 个**：这里只列人工核验、干净无广告的精选频道；想找更小众的频道或按关键词搜消息正文，直接到 [网页版搜索](https://channels.closetg.cc/) 检索全部 **98,249+** 中文频道。
+> - **不止这 246 个**：这里只列人工核验、干净无广告的精选频道；想找更小众的频道或按关键词搜消息正文，直接到 [网页版搜索](https://channels.closetg.cc/) 检索全部 **98,276+** 中文频道。
 > - **每日自动保活**：GitHub Actions 每天同步真实订阅数与活跃状态，已封禁、注销或违规的频道自动下架。
 
 ---
@@ -23,7 +23,7 @@
 <a id="主题目录"></a>
 ## 🗂 主题目录
 
-共 **16** 个主题分类 · **246** 个干净精选频道（近 7 天活跃 **128** 个）
+共 **16** 个主题分类 · **246** 个干净精选频道（近 7 天活跃 **129** 个）
 
 | 分类 | 数量 | 涵盖方向 |
 | :--- | :---: | :--- |
@@ -162,7 +162,7 @@
 | **[60 秒早间阅读](https://channels.closetg.cc/#1152951141)** | 2.0w | 🟢 活跃 | 每日晨间新闻摘要，一分钟速览当日要闻 |
 | **[知乎日报 全文实时推送](https://channels.closetg.cc/#1173197704)** | 1.7w | ⚪ 存档 | RSS 实时全文推送知乎日报精选问答与专栏 |
 | **[RFI 华语](https://channels.closetg.cc/#1748423104)** | 7,483 | 🟢 活跃 | 法国国际广播电台华语新闻、专题与播客推送 |
-| **[中文維基新聞廣播](https://channels.closetg.cc/#1059996472)** | 5,143 | ⚪ 存档 | 中文维基新闻社区中立新闻广播 |
+| **[中文維基新聞廣播](https://channels.closetg.cc/#1059996472)** | 5,143 | 🟢 活跃 | 中文维基新闻社区中立新闻广播 |
 | **[韩国中央日报/朝鲜日报 RSS](https://channels.closetg.cc/#1199964394)** | 5,115 | 🟢 活跃 | 韩国主流媒体中文版 RSS 全文订阅更新 |
 | **[后续 APP｜热点事件追踪](https://channels.closetg.cc/#1153921179)** | 4,984 | ⚪ 存档 | 持续追踪社会热点事件的后续进展与时间线 |
 | **[微博热搜](https://channels.closetg.cc/#1588723737)** | 1,768 | 🟢 活跃 | 实时同步微博热搜榜单动态 |
@@ -478,7 +478,7 @@
 
 - **收录原则**：只收公开、内容干净、有持续信息增量的中文频道；拒绝色情、赌博、灰产、引流广告与搬运垃圾号。
 - **推荐新频道 / 反馈失效**：欢迎直接 [提交 Issue](../../issues/new?template=submit-channel.md)，核验通过后并入白名单。
-- **搜索全量频道**：本页仅保留人工精选；需要按关键词搜全部 **98,249+** 中文频道与消息正文，请直接访问 [channels.closetg.cc](https://channels.closetg.cc/)。
+- **搜索全量频道**：本页仅保留人工精选；需要按关键词搜全部 **98,276+** 中文频道与消息正文，请直接访问 [channels.closetg.cc](https://channels.closetg.cc/)。
 
 ## 📄 License
 

@@ -4,11 +4,11 @@
 
 [简体中文](README.md) · **English**
 
-[![Search Online](https://img.shields.io/badge/Search%20Online-98,249+%20Channels-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://channels.closetg.cc/)
+[![Search Online](https://img.shields.io/badge/Search%20Online-98,276+%20Channels-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://channels.closetg.cc/)
 [![Curated](https://img.shields.io/badge/Curated-246%20Channels-16a34a?style=for-the-badge)](#categories)
 [![Updated](https://img.shields.io/badge/Updated-2026--12--28-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-### 👉 [Open Web Reader & Full-Text Search across 98,249+ Chinese Telegram Channels](https://channels.closetg.cc/) 👈
+### 👉 [Open Web Reader & Full-Text Search across 98,276+ Chinese Telegram Channels](https://channels.closetg.cc/) 👈
 
 </div>
 
@@ -16,7 +16,7 @@ A clean, human-curated, daily-verified directory of **246** high-signal Chinese 
 
 - **Read in browser without Telegram**: Every channel link opens directly on [channels.closetg.cc](https://channels.closetg.cc/) — browse posts, images, and search message history without logging in.
 - **Daily auto-verification**: GitHub Actions refreshes live subscriber counts and removes dead, banned, or NSFW channels automatically.
-- **Full index**: Looking beyond this curated list? Search all **98,249+** Chinese channels and 7-day post text on [channels.closetg.cc](https://channels.closetg.cc/).
+- **Full index**: Looking beyond this curated list? Search all **98,276+** Chinese channels and 7-day post text on [channels.closetg.cc](https://channels.closetg.cc/).
 
 <a id="categories"></a>
 ## Categories
