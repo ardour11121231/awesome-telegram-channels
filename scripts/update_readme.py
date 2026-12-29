@@ -169,7 +169,7 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
         if cnt == 0:
             continue
         lines.append(
-            f'| [{cat["icon"]} {cat["name"]}](#cat-{cat["id"]}) | {cnt} | {esc(cat["summary"])} |'
+            f'| [{cat["icon"]} {cat["name"]}](#cat-{cat["id"]}) | {cnt} | {esc(cat["summary"])} · [独立页](categories/{cat["id"]}.md) |'
         )
 
     lines.extend(
@@ -429,6 +429,40 @@ def render_en(payload: dict[str, Any], today: str) -> str:
     return "\n".join(lines)
 
 
+def render_category_page(
+    cat: dict[str, Any], items: list[dict[str, Any]], total_indexed: int, today: str
+) -> str:
+    active_count = sum(1 for c in items if c.get("active", True))
+    lines: list[str] = [
+        f'# {cat["icon"]} {cat["name"]} — 精选中文 Telegram 频道（{len(items)}）',
+        "",
+        f'[← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)',
+        "",
+        f'> {cat["summary"]} · 共收录 **{len(items)}** 个干净频道（近 7 天活跃 **{active_count}** 个）· 更新于 `{today}`',
+        "",
+        f"免登录搜索全部 {total_indexed:,}+ 中文频道：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)",
+        "",
+        "| 频道 | Username | 订阅 | 状态 | 简介 |",
+        "| :--- | :--- | ---: | :---: | :--- |",
+    ]
+    for ch in items:
+        tg_url = f'https://t.me/{ch["username"]}'
+        badge = "🟢 活跃" if ch.get("active", True) else "⚪ 存档"
+        lines.append(
+            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
+        )
+    lines.extend(
+        [
+            "",
+            "---",
+            "",
+            "[← 返回全部 16 个主题目录](../README.md) · [推荐新频道 / 反馈失效](../../../issues/new?template=submit-channel.md)",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
 def main() -> int:
     skip_live = "--no-fetch" in sys.argv
     payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
@@ -464,8 +498,26 @@ def main() -> int:
         render_zh_hant(payload, today), encoding="utf-8"
     )
     (ROOT / "README.en.md").write_text(render_en(payload, today), encoding="utf-8")
+
+    cat_dir = ROOT / "categories"
+    cat_dir.mkdir(exist_ok=True)
+    by_cat: dict[str, list[dict[str, Any]]] = {c["id"]: [] for c in payload["categories"]}
+    for ch in payload["channels"]:
+        if ch["category"] in by_cat:
+            by_cat[ch["category"]].append(ch)
+    for items in by_cat.values():
+        items.sort(key=lambda x: (-int(x.get("subscribers", 0)), x["name"]))
+    total_indexed = payload.get("total_indexed", 98000)
+    for cat in payload["categories"]:
+        items = by_cat[cat["id"]]
+        if items:
+            (cat_dir / f'{cat["id"]}.md').write_text(
+                render_category_page(cat, items, total_indexed, today),
+                encoding="utf-8",
+            )
+
     print(
-        f"Generated README.md, README.zh-Hant.md & README.en.md ({len(payload['channels'])} channels)"
+        f"Generated README.md, README.zh-Hant.md, README.en.md & {len(by_cat)} category pages ({len(payload['channels'])} channels)"
     )
     return 0
 
