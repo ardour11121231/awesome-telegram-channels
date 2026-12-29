@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ardour11121231.github.io/awesome-telegram-channels/sitemap.xml
