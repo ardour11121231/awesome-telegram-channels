@@ -12,6 +12,7 @@ import json
 import subprocess
 import sys
 from datetime import datetime, timezone
+from html import escape as html_esc
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "channels.json"
 API_BASE = "https://channels.closetg.cc/api/channels"
 SITE_URL = "https://channels.closetg.cc"
+REPO_URL = "https://github.com/ardour11121231/awesome-telegram-channels"
+PAGES_URL = "https://ardour11121231.github.io/awesome-telegram-channels"
 USER_AGENT = "Mozilla/5.0 (compatible; AwesomeTelegramChannelsBot/1.0)"
 
 
@@ -234,6 +237,15 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
             "",
             "- **收录原则**：只收公开、内容干净、有持续信息增量的中文频道；拒绝色情、赌博、灰产、引流广告与搬运垃圾号。",
             "- **推荐新频道 / 反馈失效**：欢迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核验通过后并入白名单。",
+            f"- **网页版静态目录**：[{PAGES_URL.removeprefix('https://')}]({PAGES_URL}/)",
+            "",
+            "## 🏅 已收录频道徽章",
+            "",
+            "如果你的频道已被收录，欢迎在网站、博客或 GitHub README 中挂上徽章：",
+            "",
+            "```markdown",
+            f"[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)]({REPO_URL})",
+            "```",
             "",
             "## 📄 License",
             "",
@@ -354,6 +366,13 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
             "",
             "- **收錄原則**：只收公開、內容乾淨、有持續資訊增量的中文頻道；拒絕色情、賭博、灰產、引流廣告與搬運垃圾號。",
             "- **推薦新頻道 / 回報失效**：歡迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核驗通過後併入白名單。",
+            f"- **網頁版靜態目錄**：[{PAGES_URL.removeprefix('https://')}]({PAGES_URL}/)",
+            "",
+            "## 🏅 已收錄頻道徽章",
+            "",
+            "```markdown",
+            f"[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)]({REPO_URL})",
+            "```",
             "",
             "## 📄 License",
             "",
@@ -443,6 +462,12 @@ def render_en(payload: dict[str, Any], today: str) -> str:
             "",
             "---",
             "",
+            "## Featured Badge",
+            "",
+            "```markdown",
+            f"[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)]({REPO_URL})",
+            "```",
+            "",
             "Licensed under [CC BY-NC-SA 4.0](LICENSE). Suggestions and dead-link reports are welcome via [Issues](../../issues/new?template=submit-channel.md).",
             "",
         ]
@@ -482,6 +507,185 @@ def render_category_page(
         ]
     )
     return "\n".join(lines)
+
+
+_PAGES_CSS = """
+:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#0284c7;--pill:#e0f2fe}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 64px}
+header{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:24px}
+h1{margin:0 0 8px;font-size:28px;line-height:1.25}
+.sub{color:var(--muted);margin:0 0 16px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{display:inline-block;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;font-size:14px;font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:16px 0 28px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0 0 4px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}
+.badge{display:inline-block;background:var(--pill);color:var(--accent);font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-left:6px}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;margin-bottom:16px;background:var(--card)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+th{background:#f1f5f9;font-weight:600}.num{text-align:right;white-space:nowrap}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+footer{margin-top:32px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:720px){th:nth-child(4),td:nth-child(4){display:none}}
+""".strip()
+
+
+def render_pages_site(
+    payload: dict[str, Any],
+    by_cat: dict[str, list[dict[str, Any]]],
+    today: str,
+) -> None:
+    docs_dir = ROOT / "docs"
+    cats_dir = docs_dir / "categories"
+    cats_dir.mkdir(parents=True, exist_ok=True)
+    (docs_dir / ".nojekyll").write_text("", encoding="utf-8")
+
+    categories = payload["categories"]
+    channels = payload["channels"]
+    total_indexed = payload.get("total_indexed", 98000)
+    active_count = sum(1 for c in channels if c.get("active", True))
+
+    cards_html = "\n".join(
+        f'<a class="card" href="categories/{cat["id"]}.html">'
+        f'<h3>{html_esc(cat["icon"])} {html_esc(cat["name"])}'
+        f'<span class="badge">{len(by_cat[cat["id"]])}</span></h3>'
+        f'<p>{html_esc(cat["summary"])}</p></a>'
+        for cat in categories
+        if by_cat[cat["id"]]
+    )
+
+    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:30]
+    cat_map = {c["id"]: f'{c["icon"]} {c["name"]}' for c in categories}
+    rows_html = "\n".join(
+        f'<tr><td><strong>{html_esc(ch["name"])}</strong></td>'
+        f'<td><a href="https://t.me/{html_esc(ch["username"])}" rel="noopener">@{html_esc(ch["username"])}</a></td>'
+        f'<td><a href="categories/{ch["category"]}.html">{html_esc(cat_map[ch["category"]])}</a></td>'
+        f'<td class="num">{fmt_subs(ch["subscribers"])}</td>'
+        f'<td>{html_esc(ch["desc"])}</td></tr>'
+        for ch in top_all
+    )
+
+    index_html = f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>精选中文 Telegram 频道大全（{len(channels)} 个干净频道 · 16 主题日更）| Awesome Telegram Channels</title>
+<meta name="description" content="人工与语义核验的 {len(channels)} 个干净中文 Telegram 公开频道目录，覆盖 AI、开发开源、科技、Apple、软件、VPS、安全、财经、电子书、影视、游戏、动漫等 16 个主题，每条直连 @username，每日自动保活。">
+<link rel="canonical" href="{PAGES_URL}/">
+<meta property="og:title" content="精选中文 Telegram 频道大全（{len(channels)} 个干净频道）">
+<meta property="og:description" content="16 大主题 {len(channels)} 个干净中文 Telegram 公开频道清单，直连 @username，每日自动保活。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{PAGES_URL}/">
+<style>{_PAGES_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>精选中文 Telegram 频道大全</h1>
+<p class="sub">共 <strong>{len(categories)}</strong> 个主题分类 · <strong>{len(channels)}</strong> 个干净公开频道（近 7 天活跃 {active_count} 个）· 更新于 {today} · 零成人/零灰产/零广告位</p>
+<div class="nav">
+<a class="btn primary" href="{SITE_URL}/" rel="noopener">免登录搜 {total_indexed:,}+ 中文频道（CloseTG）</a>
+<a class="btn" href="{REPO_URL}" rel="noopener">GitHub 开源仓库</a>
+<a class="btn" href="{REPO_URL}/blob/main/README.zh-Hant.md" rel="noopener">繁體中文</a>
+<a class="btn" href="{REPO_URL}/blob/main/README.en.md" rel="noopener">English</a>
+</div>
+</header>
+
+<h2>🗂 16 个主题分类（点击查看该分类全部频道）</h2>
+<div class="grid">
+{cards_html}
+</div>
+
+<h2>🔥 热门精选 Top 30</h2>
+<table>
+<thead><tr><th>频道</th><th>Username</th><th>分类</th><th class="num">订阅</th><th>简介</th></tr></thead>
+<tbody>
+{rows_html}
+</tbody>
+</table>
+
+<footer>
+<p>数据源自 <a href="{REPO_URL}" rel="noopener">ardour11121231/awesome-telegram-channels</a> · CC BY-NC-SA 4.0 · GitHub Actions 每日自动同步保活</p>
+</footer>
+</div>
+</body>
+</html>
+"""
+    (docs_dir / "index.html").write_text(index_html, encoding="utf-8")
+
+    sitemap_urls = [
+        f"  <url><loc>{PAGES_URL}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"
+    ]
+
+    for cat in categories:
+        items = by_cat[cat["id"]]
+        if not items:
+            continue
+        c_active = sum(1 for c in items if c.get("active", True))
+        c_rows = "\n".join(
+            f'<tr><td><strong>{html_esc(ch["name"])}</strong></td>'
+            f'<td><a href="https://t.me/{html_esc(ch["username"])}" rel="noopener">@{html_esc(ch["username"])}</a></td>'
+            f'<td class="num">{fmt_subs(ch["subscribers"])}</td>'
+            f'<td>{"🟢 活跃" if ch.get("active", True) else "⚪ 存档"}</td>'
+            f'<td>{html_esc(ch["desc"])}</td></tr>'
+            for ch in items
+        )
+        cat_html = f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html_esc(cat["name"])} — 精选中文 Telegram 频道（{len(items)} 个）| Awesome Telegram Channels</title>
+<meta name="description" content="{html_esc(cat["summary"])}。收录 {len(items)} 个干净公开中文 Telegram 频道，附 @username 直连与每日自动保活。">
+<link rel="canonical" href="{PAGES_URL}/categories/{cat["id"]}.html">
+<style>{_PAGES_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>{html_esc(cat["icon"])} {html_esc(cat["name"])}（{len(items)} 个精选频道）</h1>
+<p class="sub">{html_esc(cat["summary"])} · 近 7 天活跃 {c_active} 个 · 更新于 {today}</p>
+<div class="nav">
+<a class="btn" href="../index.html">← 返回全部 16 个主题</a>
+<a class="btn primary" href="{SITE_URL}/" rel="noopener">免登录搜 {total_indexed:,}+ 频道</a>
+<a class="btn" href="{REPO_URL}/blob/main/categories/{cat["id"]}.md" rel="noopener">在 GitHub 查看 Markdown</a>
+</div>
+</header>
+<input class="search" id="q" type="search" placeholder="在当前分类 {len(items)} 个频道中筛选名称、@username 或简介..." oninput="const v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(v)?'':'none')">
+<table>
+<thead><tr><th>频道</th><th>Username</th><th class="num">订阅</th><th>状态</th><th>简介</th></tr></thead>
+<tbody>
+{c_rows}
+</tbody>
+</table>
+<footer>
+<p><a href="../index.html">返回首页</a> · <a href="{REPO_URL}" rel="noopener">GitHub 仓库</a> · <a href="{REPO_URL}/issues/new?template=submit-channel.md" rel="noopener">推荐新频道 / 反馈失效</a></p>
+</footer>
+</div>
+</body>
+</html>
+"""
+        (cats_dir / f'{cat["id"]}.html').write_text(cat_html, encoding="utf-8")
+        sitemap_urls.append(
+            f'  <url><loc>{PAGES_URL}/categories/{cat["id"]}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+        )
+
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(sitemap_urls)
+        + "\n</urlset>\n"
+    )
+    (docs_dir / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    (docs_dir / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {PAGES_URL}/sitemap.xml\n",
+        encoding="utf-8",
+    )
 
 
 def main() -> int:
@@ -537,8 +741,10 @@ def main() -> int:
                 encoding="utf-8",
             )
 
+    render_pages_site(payload, by_cat, today)
+
     print(
-        f"Generated README.md, README.zh-Hant.md, README.en.md & {len(by_cat)} category pages ({len(payload['channels'])} channels)"
+        f"Generated README.md, README.zh-Hant.md, README.en.md, {len(by_cat)} category pages & docs/ GitHub Pages ({len(payload['channels'])} channels)"
     )
     return 0
 
