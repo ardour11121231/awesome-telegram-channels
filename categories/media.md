@@ -1,8 +1,8 @@
-# 🎬 影视、纪录片与网盘精选 — 精选中文 Telegram 频道（80）
+# 🎬 影视、纪录片与网盘精选 — 精选中文 Telegram 频道（102）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享 · 共收录 **80** 个干净频道（近 7 天活跃 **20** 个）· 更新于 `2026-12-29`
+> 4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享 · 共收录 **102** 个干净频道（近 7 天活跃 **26** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -47,13 +47,17 @@
 | **一个普通的Lofi频道** | [@ALofiChannel](https://t.me/ALofiChannel) | 6,455 | 🟢 活跃 | 不定期在晚间分享轻松治愈Lo-fi纯音乐的频道 |
 | **Blu-ray Project / 蓝光视频工程** | [@beyondHD](https://t.me/beyondHD) | 5,628 | ⚪ 存档 | 专注无门槛共享高码率带字幕蓝光1080P及以上影视 |
 | **中国纪录片分享** | [@chinesedocumentary](https://t.me/chinesedocumentary) | 5,490 | ⚪ 存档 | 专注分享国产人文、历史与自然类优质纪录片 |
+| **江峰官方頻道** | [@jiangfengtime](https://t.me/jiangfengtime) | 5,266 | ⚪ 存档 | 历史与时政评论自媒体江峰时刻官方频道，发布节目与资讯 |
 | **双语视频合集** | [@english_bilingual](https://t.me/english_bilingual) | 4,972 | ⚪ 存档 | 收集整理中英双语优质视频，助力外语学习与视野拓展 |
+| **💙張敬軒軒粉資訊頻道🦸‍♂️🎹** | [@hinscheunginformation](https://t.me/hinscheunginformation) | 4,909 | ⚪ 存档 | 整理发布歌手张敬轩公开活动、演出行程与媒体报道资讯 |
 | **影视推荐&PT资讯频道** | [@doubanchannel](https://t.me/doubanchannel) | 4,883 | ⚪ 存档 | 豆瓣资源下载大师官方出品的影视推荐与PT资讯频道 |
 | **电影 新闻 影评** | [@Filmnewsontg](https://t.me/Filmnewsontg) | 4,585 | ⚪ 存档 | 汇总最新国内外电影行业资讯、上映动态与影评内容 |
 | **网盘资源分享频道** | [@gotopan](https://t.me/gotopan) | 4,390 | ⚪ 存档 | 分享精选电影、电视剧、纪录片、动画与学习教程资源 |
 | **影视资源发布频道(百度)** | [@djya5](https://t.me/djya5) | 4,196 | 🟢 活跃 | 定期发布适合网盘挂载观看的高画质电影与剧集资源 |
 | **人人视频网盘资源** | [@tvpans](https://t.me/tvpans) | 4,168 | ⚪ 存档 | 聚合整理美剧、日剧、韩剧及热门电影网盘观看资源 |
+| **香港藝人telegram fans group 一覽** | [@hkartists](https://t.me/hkartists) | 4,070 | ⚪ 存档 | 整理汇总香港各艺人及组合的官方与粉丝群组资讯索引 |
 | **第二现场** | [@ABmallc](https://t.me/ABmallc) | 3,999 | ⚪ 存档 | 分享电影观后感、电视剧追剧随记与个人精选片单 |
+| **台灣最新電影預告片** | [@twtrailers](https://t.me/twtrailers) | 3,585 | 🟢 活跃 | 分享台湾院线最新电影预告片、主创信息及上映日期 |
 | **ZUOLUOTV** | [@zuoluotvofficial](https://t.me/zuoluotvofficial) | 3,055 | ⚪ 存档 | 影像创作与数码科技博主 ZUOLUOTV 官方动态频道 |
 | **原盘4k电影** | [@dyahzpd](https://t.me/dyahzpd) | 2,569 | ⚪ 存档 | 精选高画质原盘电影推荐，在评论区分享高清片源 |
 | **Day HKFC official channel** | [@daysinformation](https://t.me/daysinformation) | 2,427 | 🟢 活跃 | 香港女团成员许轶 Day 官方后援会资讯与行程频道 |
@@ -67,27 +71,45 @@
 | **Misty 媒体推送部** | [@FreeEmbyUpdate](https://t.me/FreeEmbyUpdate) | 1,716 | ⚪ 存档 | Misty免费Emby影视库每日新增片源更新推送 |
 | **Pop Music History Trip** | [@popmusichistory](https://t.me/popmusichistory) | 1,710 | ⚪ 存档 | 系统性梳理与挖掘中外流行音乐史及经典艺人专题频道 |
 | **基本操作非官方频道** | [@papercliphub](https://t.me/papercliphub) | 1,642 | ⚪ 存档 | 基本操作与回形针科普视频及文稿的非官方归档频道 |
+| **推特翻译图片版** | [@translate_img](https://t.me/translate_img) | 1,639 | ⚪ 存档 | 将推特译文转为图片格式发布，方便阅读与保存转发 |
 | **大愛網路電台** | [@daairadio](https://t.me/daairadio) | 1,505 | 🟢 活跃 | 大爱网路电台官方频道，推送最新音频广播与节目 |
+| **炎明熹 Gi訊台📺Yiminghay channel** | [@giginews](https://t.me/giginews) | 1,477 | 🟢 活跃 | 整合香港歌手炎明熹相关媒体报道与演艺动态资讯 |
 | **网盘资源学习小组** | [@kuakenetpan](https://t.me/kuakenetpan) | 1,381 | ⚪ 存档 | 整理分享学习资料、影视影音、实用工具与电子书资源 |
 | **纪录片自留地** | [@litterpanda](https://t.me/litterpanda) | 1,244 | ⚪ 存档 | 精选口碑纪录片推荐与影单收藏 |
 | **YesBoss** | [@yesbossasia](https://t.me/yesbossasia) | 1,206 | ⚪ 存档 | 马来西亚中文娱乐潮流媒体，涵盖影视音乐科技美食资讯 |
+| **游大東影視筆記** | [@yautaitung](https://t.me/yautaitung) | 1,189 | ⚪ 存档 | 香港影评人游大东官方频道，分享影视剧评与行业资讯 |
 | **NF.網飛-台灣 Netflix-TW** | [@NFLXtw](https://t.me/NFLXtw) | 1,173 | ⚪ 存档 | 分享台湾Netflix新片上线动态、影剧情报与平台资讯 |
+| **老照片** | [@record_history](https://t.me/record_history) | 1,107 | ⚪ 存档 | 搬运微博老照片bot账号的历史影像与老照片分享频道 |
 | **《莽莽》杂志** | [@mangmang_editorial](https://t.me/mangmang_editorial) | 1,014 | ⚪ 存档 | 独立中文非虚构杂志，发布深度报道与评论文章 |
+| **未解之謎·扶搖** | [@wjzmchannel](https://t.me/wjzmchannel) | 937 | 🟢 活跃 | 分享世界未解之谜、历史谜团与超自然现象的影音频道。 |
+| **LT國際後援會Channel** | [@lollytalkinternational](https://t.me/lollytalkinternational) | 808 | 🟢 活跃 | 香港女团Lolly Talk资讯公告与节目访谈归档频道。 |
 | **不客观 Not Objective** | [@notobjective](https://t.me/notobjective) | 797 | ⚪ 存档 | 原生发布于电报平台的中文独立播客与个人观点分享 |
 | **五分钟电影解说（含新片）** | [@wuminmovie](https://t.me/wuminmovie) | 739 | ⚪ 存档 | 专注科幻、悬疑与推理类电影剧集的影评与观影指南 |
+| **小木談天 公告頻道** | [@xiaomupublic](https://t.me/xiaomupublic) | 732 | ⚪ 存档 | 时事评论自媒体小木谈天公告频道，发布最新节目视频与动态。 |
+| **創新拿鐵** | [@startuplatte](https://t.me/startuplatte) | 691 | ⚪ 存档 | 王文华创办的商业网络媒体，深入解析国际创新与创业案例。 |
 | **特效字幕联盟** | [@subleague](https://t.me/subleague) | 679 | ⚪ 存档 | 专注影视特效字幕制作与观影视觉体验的交流频道 |
 | **Spotify News** | [@spotifynews](https://t.me/spotifynews) | 496 | ⚪ 存档 | Spotify 音乐流媒体产品动态与使用资讯频道 |
 | **随机波动 StochasticVolatility** | [@StochasticVolatilityPodcast](https://t.me/StochasticVolatilityPodcast) | 479 | ⚪ 存档 | 泛文化中文播客随机波动节目音频更新搬运频道 |
 | **津津乐道播客** | [@jinjinledao](https://t.me/jinjinledao) | 454 | ⚪ 存档 | 中文科技与生活文化播客频道，发布节目更新与话题资讯。 |
 | **文昭谈古论今** | [@duhaoshu](https://t.me/duhaoshu) | 452 | 🟢 活跃 | 时事评论与历史文化视频节目文昭谈古论今发布频道 |
+| **柑橘与百合** | [@CitrusAndLilium](https://t.me/CitrusAndLilium) | 440 | 🟢 活跃 | YouTube频道柑橘与百合官方电报，分享文化社会评论。 |
 | **世界音乐** | [@enjoy_today_music](https://t.me/enjoy_today_music) | 417 | ⚪ 存档 | 分享全球多元风格与民族特色音乐作品的音乐推荐频道 |
 | **我的學習筆記/我的学习笔记** | [@ROCmynotebooks](https://t.me/ROCmynotebooks) | 414 | ⚪ 存档 | 台湾历史、政普与法普视频节目及直播精华更新频道 |
+| **友善迷因群** | [@a948794879487](https://t.me/a948794879487) | 406 | ⚪ 存档 | 分享搞笑梗图与趣味迷因的非政治向娱乐频道 |
+| **张三botの烂梗研究所** | [@zhang3meme](https://t.me/zhang3meme) | 402 | ⚪ 存档 | 收集、翻译并考据国内外网络热梗与迷因文化的中文研究频道。 |
 | **翻转电台FlipRadio** | [@flipradio](https://t.me/flipradio) | 328 | ⚪ 存档 | 中文播客翻转电台频道，同步节目更新与观点动态。 |
+| **David’s YouTube 频道推荐** | [@davidsyoutube](https://t.me/davidsyoutube) | 327 | ⚪ 存档 | 精选并推荐各类优质有趣的国内外油管视频创作者频道。 |
 | **Women Overseas 她乡** | [@womenoverseas](https://t.me/womenoverseas) | 277 | ⚪ 存档 | 海外华人女性社区她乡播客频道，分享多元生活与对谈。 |
 | **耳目** | [@earsandeyes](https://t.me/earsandeyes) | 262 | ⚪ 存档 | 长期分享西洋古典音乐、艺术影像与多元视听作品。 |
 | **酷儿影视前哨站** | [@queercinema](https://t.me/queercinema) | 183 | 🟢 活跃 | 发布酷儿题材影视新片预告、流媒体上新与国际影展资讯。 |
+| **戲劇工房電視劇粉絲團** | [@teleplaytw](https://t.me/teleplaytw) | 181 | ⚪ 存档 | 分享台湾、香港与内地最新电视剧资讯及追剧动态的频道。 |
 | **音乐欢乐海岸** | [@musicpqa](https://t.me/musicpqa) | 172 | ⚪ 存档 | 中文音乐分享与曲目投稿频道，推荐多元风格好听单曲。 |
 | **華通娛樂 Orientouch Entertainment** | [@orientouch](https://t.me/orientouch) | 118 | ⚪ 存档 | 欧洲华语演唱会与演艺活动主办方官方平台，发布巡演资讯。 |
+| **TingTalk FM** | [@tingtalk_fm](https://t.me/tingtalk_fm) | 99 | ⚪ 存档 | 精选优质音乐与播客节目分享推荐频道 |
+| **庭说 Rick and Morty** | [@tingtalk_rm](https://t.me/tingtalk_rm) | 92 | ⚪ 存档 | 动画剧集瑞克和莫蒂爱好者频道，分享剧集资讯与讨论内容。 |
+| **Study compatible music** | [@study_compatible_music](https://t.me/study_compatible_music) | 89 | ⚪ 存档 | 适合学习专注时收听的无歌词纯音乐共建频道 |
+| **Ya资源分享** | [@guanya_tg](https://t.me/guanya_tg) | 68 | ⚪ 存档 | 分享影视库订阅与电影剧集资源的交流求片频道。 |
+| **迷你影视（MiniYingShi）· 每日精选** | [@miniyingshi](https://t.me/miniyingshi) | 65 | 🟢 活跃 | 每日精选热门新片与高分佳作的影视推介官方频道。 |
 
 ---
 

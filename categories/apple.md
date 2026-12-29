@@ -1,8 +1,8 @@
-# 🍎 Apple 与移动数码 — 精选中文 Telegram 频道（44）
+# 🍎 Apple 与移动数码 — 精选中文 Telegram 频道（48）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **44** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-29`
+> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **20** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -46,12 +46,16 @@
 | **烤苹果｜Apple Bug 收集** | [@AppleCooked](https://t.me/AppleCooked) | 911 | 🟢 活跃 | 记录 Apple 软硬件趣味 Bug 与系统吐槽 |
 | **Jailbreak News** | [@Jailbreak_CN](https://t.me/Jailbreak_CN) | 672 | ⚪ 存档 | 苹果设备越狱进展与系统安全动态资讯广播频道 |
 | **tanghulu** | [@tanghulutvos](https://t.me/tanghulutvos) | 612 | ⚪ 存档 | 苹果电视端视频浏览播放应用开发动态与问题追踪 |
+| **仓/元书输入法皮肤** | [@hamster_skins](https://t.me/hamster_skins) | 477 | 🟢 活跃 | 分享仓输入法与元书输入法自用及移植皮肤资源。 |
+| **上岛记通知频道** | [@PinToIsland_notify](https://t.me/PinToIsland_notify) | 374 | ⚪ 存档 | 苹果灵动岛效率应用上岛记官方频道，发布更新日志与技巧。 |
 | **台灣蘋果同好群 - 最新蘋果新聞** | [@TWAppleFansNews](https://t.me/TWAppleFansNews) | 346 | 🟢 活跃 | 台湾苹果同好群自动推送每日最新苹果产品与生态新闻。 |
 | **iOS 越狱讯息** | [@Jailbreak_Channel](https://t.me/Jailbreak_Channel) | 260 | ⚪ 存档 | 实时推送iOS越狱工具发布、系统安全与苹果生态动态。 |
 | **9to5Mac苹果设备生态新闻** | [@Space_Stationm](https://t.me/Space_Stationm) | 198 | ⚪ 存档 | 自动推送苹果设备与生态新闻，追踪软硬件最新动态。 |
 | **LifeAnalysis Lab 更新** | [@lalab](https://t.me/lalab) | 184 | ⚪ 存档 | 独立iOS应用更新频道，发布日常工具软件版本动态。 |
 | **果铺知道** | [@guopuzd](https://t.me/guopuzd) | 166 | 🟢 活跃 | 追踪全球苹果零售店新店开业、翻新动态与活动信息。 |
 | **轻哩 Lilite 通知群** | [@lilitePRO](https://t.me/lilitePRO) | 160 | ⚪ 存档 | 苹果端原生第三方哔哩哔哩客户端测试与更新通知。 |
+| **Apple 用户频道** | [@appleuserchannel](https://t.me/appleuserchannel) | 76 | ⚪ 存档 | 苹果用户频道，推荐iOS与Mac应用商店实用软件。 |
+| **Pavue 官方频道** | [@PavuePlayer](https://t.me/PavuePlayer) | 60 | 🟢 活跃 | 苹果全平台媒体播放器Pavue的版本更新与公告频道。 |
 
 ---
 

@@ -1,8 +1,8 @@
-# 📈 财经投资与商业分析 — 精选中文 Telegram 频道（58）
+# 📈 财经投资与商业分析 — 精选中文 Telegram 频道（74）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 7×24 财经快讯、美股/港股/A股、宏观经济与商业媒体 · 共收录 **58** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-29`
+> 7×24 财经快讯、美股/港股/A股、宏观经济与商业媒体 · 共收录 **74** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -35,17 +35,22 @@
 | **Amber’s Weekly 安柏週報** | [@ambersweekly](https://t.me/ambersweekly) | 5,928 | ⚪ 存档 | 每周六更新美股热门板块复盘、财经日程与市场焦点 |
 | **MacroMicro 財經M平方** | [@MacroMicro_tw](https://t.me/MacroMicro_tw) | 5,888 | 🟢 活跃 | 财经M平方官方频道，整合全球宏观经济数据与研究 |
 | **大河马中文财经新闻** | [@chinesecaixin](https://t.me/chinesecaixin) | 5,859 | 🟢 活跃 | 精选搬运财新、FT 中文网、WSJ 中文网财经文章 |
+| **江國中分析師 - 官方頻道** | [@win58899](https://t.me/win58899) | 5,419 | ⚪ 存档 | 台湾持牌投顾江国中分析师官方频道，分享台股盘势与分析 |
 | **Global Marco View** | [@Marcoview666](https://t.me/Marcoview666) | 5,153 | ⚪ 存档 | 国内外宏观策略、固收与大宗商品研报及财经资讯频道 |
 | **股市新紀元** | [@money17168](https://t.me/money17168) | 5,082 | ⚪ 存档 | 结合宏观经济、产业分析与统计逻辑分享台股投资观察 |
 | **期货大宗财经新闻阅读 A股票黄金原油** | [@ywcqdz](https://t.me/ywcqdz) | 5,024 | ⚪ 存档 | 筛选推送金属、煤炭、黄金与原油等大宗商品期货快讯 |
+| **【獅公傳奇】李永年 - 官方頻道** | [@lion188](https://t.me/lion188) | 4,901 | ⚪ 存档 | 台湾持牌投顾李永年分析师官方频道，提供台股大盘与个股解析 |
 | **今周刊** | [@btoday_tw](https://t.me/btoday_tw) | 4,760 | 🟢 活跃 | 台湾知名财经周刊官方频道，聚焦产业与投资深度 |
 | **WikiFX 外汇天眼官方频道 (中文)** | [@wikifxzhcn](https://t.me/wikifxzhcn) | 4,628 | ⚪ 存档 | 外汇天眼中文官方频道，分享外汇资讯与平台监管信息 |
 | **7×24 投资快讯** | [@golden_wind_news](https://t.me/golden_wind_news) | 4,623 | ⚪ 存档 | 24 小时不间断推送资本市场与投资相关快讯 |
 | **全球股市热股榜 港股 美股 A股票** | [@qqgsrgb](https://t.me/qqgsrgb) | 4,339 | 🟢 活跃 | 追踪美股、港股与A股热门板块及每日市场焦点动态 |
 | **财新网 RSS** | [@caixin_web](https://t.me/caixin_web) | 4,265 | ⚪ 存档 | 财新网原创财经与商业深度报道 RSS 同步 |
 | **美股夢想家** | [@usastockdreamer](https://t.me/usastockdreamer) | 4,178 | 🟢 活跃 | 分享美股基本面研究、股息现金流策略与长期投资理念 |
+| **工商時報** | [@ctee_telegram](https://t.me/ctee_telegram) | 3,931 | ⚪ 存档 | 台湾工商时报官方频道，提供两岸三地财经资讯与趋势 |
+| **陳昆仁分析師 仁者無敵** | [@daren888](https://t.me/daren888) | 3,889 | 🟢 活跃 | 台湾持牌投顾陈昆仁分析师官方频道，分享台股趋势与研究 |
 | **十方财经 Sharesinfo4u.com** | [@sharesinfo4u](https://t.me/sharesinfo4u) | 3,800 | 🟢 活跃 | 紧贴环球经济动态，专注马来西亚股市与财经深度报导 |
 | **韭菜重生之旅** | [@CaiRebirth](https://t.me/CaiRebirth) | 3,730 | ⚪ 存档 | 程序员兼美股投资者分享投资复盘、商业观察与阅读思考 |
+| **李蜀芳股市全芳位** | [@queen88598](https://t.me/queen88598) | 3,429 | ⚪ 存档 | 台湾资深股市分析师李蜀芳官方频道，分享盘势与选股教学 |
 | **寶可孟的Telegram公佈欄** | [@cardtopia](https://t.me/cardtopia) | 3,352 | 🟢 活跃 | 宝可孟的理财记事本官方公告，分享信用卡与理财资讯 |
 | **股市行业经济前瞻 A股票** | [@qzjjxr](https://t.me/qzjjxr) | 3,218 | 🟢 活跃 | 聚焦全球细分产业趋势的商业评论与深度行业研究资讯 |
 | **无卡不欢订阅频道** | [@cardfans](https://t.me/cardfans) | 2,605 | ⚪ 存档 | 无卡不欢博客官方订阅频道，分享信用卡与金融玩卡资讯 |
@@ -55,12 +60,23 @@
 | **股市小课堂** | [@gsxt233](https://t.me/gsxt233) | 2,316 | 🟢 活跃 | 整理分享股票投资基础知识、交易技法与实用学习教程 |
 | **折腾搞机-科技频道** | [@TossiPhoneX](https://t.me/TossiPhoneX) | 2,307 | 🟢 活跃 | 分享境外银行卡避坑指南、跨境金融与数字游民玩卡攻略 |
 | **商業周刊** | [@businessweeklytw](https://t.me/businessweeklytw) | 2,238 | ⚪ 存档 | 台湾知名财经杂志官方频道，推送商业趋势与深度财经报道 |
+| **經濟日報** | [@EdnTGChannel](https://t.me/EdnTGChannel) | 2,057 | ⚪ 存档 | 台湾经济日报官方频道，推送全球财经、产业与股市资讯。 |
 | **财联社** | [@cailianshe](https://t.me/cailianshe) | 2,023 | ⚪ 存档 | 全天候推送证券电报、市场快讯、早报与深度财经资讯 |
 | **美股币圈经济投资笔记** | [@Showmoney119](https://t.me/Showmoney119) | 1,801 | 🟢 活跃 | 实时分享全球宏观经济、美股市场与加密领域投资观察笔记 |
 | **A股/港股/美股投研纪要** | [@stock_research_cn](https://t.me/stock_research_cn) | 1,456 | 🟢 活跃 | 整理 AI 算力、半导体、新能源等产业链投研线索 |
+| **陳唯泰-跟著我擇機入市（頻道）** | [@eaglewealth](https://t.me/eaglewealth) | 1,347 | ⚪ 存档 | 台湾合格证券分析师与专栏作家频道，分享股市投资分析 |
 | **金融时报中文** | [@jrsbzw](https://t.me/jrsbzw) | 1,217 | ⚪ 存档 | 推送英国金融时报中文网商业财经新闻与深度分析 |
+| **鼎極操盤手-何基鼎 分析師** | [@gd1788](https://t.me/gd1788) | 1,054 | ⚪ 存档 | 台湾持牌投顾分析师何基鼎频道，分享总经与股市解析 |
+| **元大期貨** | [@yfrd888](https://t.me/yfrd888) | 1,033 | ⚪ 存档 | 台湾持牌期货商元大期货股份有限公司官方资讯频道 |
+| **阿霞就是要你賺大錢** | [@LiangRichers](https://t.me/LiangRichers) | 868 | ⚪ 存档 | 台湾君安投顾梁碧霞财经频道，分享最新财经解读与股市动态。 |
+| **郭憲政 - 官方頻道** | [@trend168](https://t.me/trend168) | 857 | ⚪ 存档 | 启发投顾分析师郭宪政官方频道，分享台股趋势与投资分析。 |
+| **戰情中心 陳子榕** | [@marbo777](https://t.me/marbo777) | 839 | ⚪ 存档 | 万宝投顾陈子榕分析师频道，分享产业透视与筹码金流追踪。 |
 | **快讯简报7*24** | [@zxjb724](https://t.me/zxjb724) | 698 | ⚪ 存档 | 全天候推送全球资本市场动态、股票走势与政策快讯 |
+| **林國寶 - 官方頻道** | [@qwave168](https://t.me/qwave168) | 656 | ⚪ 存档 | 启发投顾林国宝分析师频道，分享台股波浪理论与盘势解析。 |
+| **楊育華分析師** | [@rich948](https://t.me/rich948) | 652 | ⚪ 存档 | 摩尔投顾杨育华分析师频道，提供台股行情解析与投资观察。 |
 | **选股宝 快讯** | [@xuangubao](https://t.me/xuangubao) | 580 | ⚪ 存档 | 全天候推送A股与全球股市重大投资事件及财经快讯 |
+| **小歐家族** | [@OOFamily](https://t.me/OOFamily) | 460 | ⚪ 存档 | 面向股票投资者与交易者的台股盘势分析与交流分享频道。 |
+| **缠中说禅** | [@chanzhongshuochan](https://t.me/chanzhongshuochan) | 336 | ⚪ 存档 | 分享缠中说禅原文资料与缠论投资分析交流频道 |
 | **美股热点狙击** | [@stockhunter8](https://t.me/stockhunter8) | 297 | 🟢 活跃 | 追踪美股市场热门事件、强势板块与资金异动观察。 |
 | **StockClaw A股财经资讯精选** | [@stockclawa](https://t.me/stockclawa) | 292 | 🟢 活跃 | 提供A股涨跌停、竞价、题材热度与盘面情绪复盘资讯。 |
 | **见闻vip (原华尔街见闻)** | [@jianWenVip](https://t.me/jianWenVip) | 246 | ⚪ 存档 | 全天候推送全球宏观金融快讯、股市、外汇与大宗行情。 |

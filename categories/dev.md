@@ -1,8 +1,8 @@
-# 💻 开发编程与开源 — 精选中文 Telegram 频道（58）
+# 💻 开发编程与开源 — 精选中文 Telegram 频道（62）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **58** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
+> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -56,6 +56,7 @@
 | **Jecho優質職缺｜台灣·海外·技術職缺** | [@jechojob](https://t.me/jechojob) | 658 | 🟢 活跃 | 专注台湾及海外科技行业工程与技术岗位的招聘频道 |
 | **Dev分享** | [@idevShare](https://t.me/idevShare) | 593 | ⚪ 存档 | 原创开发技术经验、官方文档配置实践与互联网工具分享 |
 | **debianzh-channel** | [@debianzh](https://t.me/debianzh) | 579 | ⚪ 存档 | Debian 发行版中文社区入口与动态通知频道 |
+| **V2EX 最新最热 亚实时推送** | [@v2ex002](https://t.me/v2ex002) | 506 | ⚪ 存档 | 定时推送V2EX社区最新与热议话题帖，每两小时更新。 |
 | **Scale system** | [@scalesystem](https://t.me/scalesystem) | 381 | ⚪ 存档 | 聚焦高并发、分布式与可伸缩大规模系统架构设计 |
 | **大妈的多重宇宙** | [@chaos42dama](https://t.me/chaos42dama) | 347 | ⚪ 存档 | 软件工程师大妈的技术思考、开源观察与开发随笔分享。 |
 | **Programmer's Daily life** | [@pgmr_life](https://t.me/pgmr_life) | 306 | ⚪ 存档 | 分享程序员日常梗图、技术冷笑话与行业新鲜事 |
@@ -64,8 +65,11 @@
 | **V2EX Feed 新贴** | [@v2exfeed](https://t.me/v2exfeed) | 210 | ⚪ 存档 | 自动同步并排版推送V2EX社区最新技术与讨论帖子。 |
 | **独立开发** | [@world2048](https://t.me/world2048) | 208 | ⚪ 存档 | 记录独立开发者打造产品、网页小工具与实战开发方法。 |
 | **开源精神** | [@CxGitHub](https://t.me/CxGitHub) | 150 | ⚪ 存档 | 发掘并分享优质开源代码仓库与实用开发者技术项目。 |
+| **觉醒的码农 策略收集** | [@Anti996breakprison](https://t.me/Anti996breakprison) | 148 | ⚪ 存档 | 聚焦程序员反996职场维权与工作策略收集的开发者频道。 |
 | **新的软件程序需求想法** | [@appideashare](https://t.me/appideashare) | 104 | ⚪ 存档 | 征集与分享实用软件需求与程序设想的开发者创意频道 |
 | **Dev.to开发者学习社区** | [@aikai202](https://t.me/aikai202) | 98 | 🟢 活跃 | 自动推送开源开发者社区技术博客，每日更新编程学习文章。 |
+| **Echo.js** | [@echojspodcast](https://t.me/echojspodcast) | 87 | ⚪ 存档 | 围绕前端开发与编程技术主题的中文播客频道 |
+| **自说自话** | [@note_note](https://t.me/note_note) | 64 | ⚪ 存档 | 微软程序员记录计算机技术笔记与日常思考的频道。 |
 
 ---
 

@@ -1,8 +1,8 @@
-# 🔐 信息安全与技术研究 — 精选中文 Telegram 频道（13）
+# 🔐 信息安全与技术研究 — 精选中文 Telegram 频道（14）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 网络安全笔记、GitHub 安全开源项目与隐私通信工具 · 共收录 **13** 个干净频道（近 7 天活跃 **5** 个）· 更新于 `2026-12-29`
+> 网络安全笔记、GitHub 安全开源项目与隐私通信工具 · 共收录 **14** 个干净频道（近 7 天活跃 **5** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -21,6 +21,7 @@
 | **FutaGuard** | [@FutaGuard](https://t.me/FutaGuard) | 670 | ⚪ 存档 | 专注网络隐私新闻、广告拦截与信息安全观点的频道 |
 | **R2D2** | [@R2D2_Channel](https://t.me/R2D2_Channel) | 413 | ⚪ 存档 | 专注网络隐私保护与个人数字安全知识的分享频道 |
 | **privacy.noarch** | [@privacy_noarch](https://t.me/privacy_noarch) | 232 | ⚪ 存档 | 开源中文数字隐私防护与反监控指南电子书更新 |
+| **HKJunkCall** | [@hkjunkcall](https://t.me/hkjunkcall) | 145 | ⚪ 存档 | 关注香港电话骚扰、不良推销与防诈骗资讯 |
 
 ---
 

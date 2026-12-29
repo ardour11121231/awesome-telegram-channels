@@ -1,8 +1,8 @@
-# 📰 科技资讯与极客观察 — 精选中文 Telegram 频道（91）
+# 📰 科技资讯与极客观察 — 精选中文 Telegram 频道（99）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **91** 个干净频道（近 7 天活跃 **24** 个）· 更新于 `2026-12-29`
+> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **26** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -42,10 +42,12 @@
 | **Android Weekly Update** | [@update4weekly](https://t.me/update4weekly) | 5,607 | ⚪ 存档 | 安卓行业动态深度分析与生态资讯个人周报专栏频道 |
 | **开心宝藏** | [@happyfavorite](https://t.me/happyfavorite) | 5,425 | ⚪ 存档 | 分享实用技术教程、效率工具与趣味互联网资讯 |
 | **TechNews 科技新報** | [@technews_tw](https://t.me/technews_tw) | 5,365 | ⚪ 存档 | 台湾科技产业新闻，涵盖半导体、AI 与自然科学 |
+| **小米玩机资源频道** | [@MiResources](https://t.me/MiResources) | 5,216 | 🟢 活跃 | 分享小米手机刷机固件、系统更新与玩机工具资源 |
 | **硬件观察 VER3.0 With HOMOLAB** | [@SUPERNAND](https://t.me/SUPERNAND) | 5,118 | 🟢 活跃 | 专注固态硬盘与存储硬件评测、性能数据及科普观察 |
 | **啰哩啰嗦分享频道** | [@notonlyshare](https://t.me/notonlyshare) | 4,470 | 🟢 活跃 | 理性关注互联网科技与人文思考，分享电影和实用内容 |
 | **桃气科技-频道** | [@taoqikeji](https://t.me/taoqikeji) | 4,304 | ⚪ 存档 | 分享有趣实用的数码科技资讯、软件工具与玩机技巧 |
 | **一起偷偷观察 DIYgod** | [@awesomeDIYgod](https://t.me/awesomeDIYgod) | 4,256 | ⚪ 存档 | RSSHub 作者动态与开源极客日常更新 |
+| **哇哇3C日誌** | [@wawa3c](https://t.me/wawa3c) | 4,218 | ⚪ 存档 | 台湾科技博客频道，每日分享数码网络资讯与限免正版软件 |
 | **酷安 Coolapk Channel** | [@CoolapkChannel](https://t.me/CoolapkChannel) | 3,289 | ⚪ 存档 | 搬运精选酷安社区数码评测、玩机讨论与科技动态 |
 | **探索号** | [@seeker_rc](https://t.me/seeker_rc) | 3,208 | 🟢 活跃 | 每日推荐科技、手机、人工智能与品质生活趣味资讯 |
 | **Laisky's Notes** | [@laiskynotes](https://t.me/laiskynotes) | 3,075 | ⚪ 存档 | 开发者 Laisky 的科技、编程与前沿信息分享笔记频道 |
@@ -69,15 +71,18 @@
 | **数学&物理&杂项** | [@math_and_physics_and_misc](https://t.me/math_and_physics_and_misc) | 1,700 | ⚪ 存档 | 关注数学、物理及自然科学领域的科普与前沿资讯 |
 | **Justf News** | [@justfNew](https://t.me/justfNew) | 1,637 | 🟢 活跃 | 主打一手原创整理的科技与互联网消息 |
 | **悦读｜优质 RSS 聚合** | [@dailyrss](https://t.me/dailyrss) | 1,624 | ⚪ 存档 | 精选 IT 与科技类长文、播客的轻量 RSS 聚合 |
+| **KK日常折腾** | [@trusttechcn](https://t.me/trusttechcn) | 1,556 | 🟢 活跃 | 聚焦科技、网络安全与硬件设备的日常技术分享频道 |
 | **塔科女子 3C & APP** | [@techgirlz](https://t.me/techgirlz) | 1,523 | ⚪ 存档 | 分享App推荐、手机与iOS捷径教学、3C开箱及科技新闻 |
 | **Beautiful Apps Channel** | [@beautifulapps](https://t.me/beautifulapps) | 1,459 | 🟢 活跃 | 科技博客美丽应用文章更新与 OpenWrt 固件发布频道 |
 | **Cronfox's Channel** | [@Cronfox](https://t.me/Cronfox) | 1,290 | 🟢 活跃 | 聚焦计算机网络、DN42 实验网与极客技术的分享频道 |
 | **电报障害** | [@poorRideoReception](https://t.me/poorRideoReception) | 1,260 | ⚪ 存档 | 去重筛选分享小众有趣的互联网信息与实用工具推荐 |
+| **坐和放宽版聊实验室** | [@SitandRelaxLabs](https://t.me/SitandRelaxLabs) | 1,176 | ⚪ 存档 | 中文数码科技、汽车见闻与社区日常话题讨论实验室 |
 | **最新科技速報-奇奇筆記** | [@kikinote](https://t.me/kikinote) | 1,102 | ⚪ 存档 | 奇奇笔记官方频道，分享3C科技速报、软件应用与电玩资讯 |
 | **光卡科技** | [@HikariCalyxTechCN](https://t.me/HikariCalyxTechCN) | 976 | 🟢 活跃 | 关注智能手机硬件、系统底层技术与数码研究分享 |
 | **树莓派家用服务器交流群** | [@zhaoolee_pi](https://t.me/zhaoolee_pi) | 887 | ⚪ 存档 | 分享树莓派搭建家用服务器、内网穿透与存储实践 |
 | **图图广播** | [@tualatrix_says](https://t.me/tualatrix_says) | 822 | ⚪ 存档 | 知名独立开发者图拉鼎的科技观察、开发与生活分享 |
 | **中国电信运营商资费观察** | [@tariff_watch](https://t.me/tariff_watch) | 698 | ⚪ 存档 | 持续监控国内四大电信运营商资费公示与条款变更摘要 |
+| **杂物** | [@zaawuu](https://t.me/zaawuu) | 681 | ⚪ 存档 | 分享机器人、实用网站与软件工具资源的中文频道。 |
 | **V2ex Hot** | [@v2exhot](https://t.me/v2exhot) | 663 | ⚪ 存档 | V2EX 社区每日热门科技与数码话题精选推送 |
 | **NAS 新帖推送** | [@nas_posts](https://t.me/nas_posts) | 648 | ⚪ 存档 | 自动推送NAS及群晖Synology DSM社区最新帖子 |
 | **GeekPlux Lab** | [@geekplux_lab](https://t.me/geekplux_lab) | 599 | 🟢 活跃 | 科技博主分享技术阅读摘录、行业观察与思考随笔 |
@@ -85,11 +90,13 @@
 | **OLED·News 调频** | [@OLEDNewsletter](https://t.me/OLEDNewsletter) | 561 | ⚪ 存档 | 聚焦显示技术、OLED面板行业动态与硬件资讯频道 |
 | **Wolley News** | [@wolleynews](https://t.me/wolleynews) | 515 | ⚪ 存档 | 注重实践价值的中文科技与知识分享社区动态 |
 | **IT之家 RSS** | [@ithome_rss](https://t.me/ithome_rss) | 461 | 🟢 活跃 | 实时同步IT之家官网RSS的数码与科技新闻推送频道 |
+| **晓峰部落阁** | [@buluoge](https://t.me/buluoge) | 423 | ⚪ 存档 | 发布斐讯N1固件更新、个人博客文章及科技视频动态通知。 |
 | **Product Hunt Daily** | [@product_top](https://t.me/product_top) | 395 | ⚪ 存档 | 每日精选推送全球热门创新科技与独立软件产品 |
 | **Reference Error** | [@reference_error](https://t.me/reference_error) | 365 | ⚪ 存档 | 围绕计算机技术、摄影创作与科普知识的分享频道 |
 | **XFocus - 新聞｜時事｜科技｜生活｜奇聞｜購物** | [@XFansHK](https://t.me/XFansHK) | 350 | ⚪ 存档 | 香港科技媒体XFastest旗下资讯频道，涵盖硬件科技与时事。 |
 | **我爱研究.ILovestudy** | [@ILovestudyus](https://t.me/ILovestudyus) | 252 | ⚪ 存档 | 聚焦电子产品、软硬件系统、网络与AI工具实测分享。 |
 | **B站和科技Rss归档** | [@BiliDalao](https://t.me/BiliDalao) | 251 | ⚪ 存档 | 通过RSS自动归档并推送B站创作者与科技博主更新。 |
+| **電子製造工作狂人** | [@researchmfg](https://t.me/researchmfg) | 243 | ⚪ 存档 | 电子制造工作狂人网站官方频道，分享工艺与硬件工程文章。 |
 | **一群可爱的小伙伴** | [@ZivLW123](https://t.me/ZivLW123) | 233 | ⚪ 存档 | 定期推送小米MIUI及开发版系统更新日志与相关动态。 |
 | **微软新闻频道** | [@trywindows](https://t.me/trywindows) | 230 | ⚪ 存档 | 分享微软系统、硬件、办公套件与AI产品的资讯和技巧。 |
 | **收集频道** | [@FeakGeek](https://t.me/FeakGeek) | 229 | ⚪ 存档 | 收集分享各类极客奇趣事物、科技资讯与实用学习资源。 |
@@ -99,6 +106,7 @@
 | **12ZX/自由·科技·生活** | [@DN_12ZX](https://t.me/DN_12ZX) | 104 | ⚪ 存档 | 聚焦数字游民与互联网科技，分享实用工具与远程生活指南。 |
 | **今天三桑爆炸了吗** | [@SamsungBoom](https://t.me/SamsungBoom) | 96 | ⚪ 存档 | 聚焦三星数码产品故障新闻与槽点资讯的科技吐槽频道。 |
 | **湾区日报** | [@wanqu_channel](https://t.me/wanqu_channel) | 86 | ⚪ 存档 | 专注创业、互联网与技术，每日人工精选并点评英文佳作。 |
+| **酷安名言收录** | [@coolapk_saying](https://t.me/coolapk_saying) | 67 | ⚪ 存档 | 收录酷安社区编辑语录、历史热梗与趣味动态存档。 |
 
 ---
 

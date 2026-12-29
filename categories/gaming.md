@@ -1,8 +1,8 @@
-# 🎮 游戏资讯与主机限免 — 精选中文 Telegram 频道（34）
+# 🎮 游戏资讯与主机限免 — 精选中文 Telegram 频道（49）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **34** 个干净频道（近 7 天活跃 **12** 个）· 更新于 `2026-12-29`
+> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -22,13 +22,18 @@
 | **音游沙雕频道** | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活跃 | 音乐游戏玩家社区梗图、资讯与日常分享 |
 | **PlayStation 新闻转发** | [@PlayStationNewssss](https://t.me/PlayStationNewssss) | 3,120 | 🟢 活跃 | 同步 PlayStation 主机游戏资讯、会免与发售动态 |
 | **PokemonTaiwanGo資訊區** | [@TWPMGO](https://t.me/TWPMGO) | 2,913 | ⚪ 存档 | 宝可梦玩家资讯频道，汇总团体战、社群日与对战攻略 |
+| **真·Pad 24小時谷附屬頻道** | [@padhk_channel](https://t.me/padhk_channel) | 2,290 | 🟢 活跃 | 香港智龙迷城玩家社区附属频道，分享游戏攻略与资讯。 |
 | **Epic 每周免费游戏提醒** | [@WeeklyFreeEpicGames](https://t.me/WeeklyFreeEpicGames) | 2,173 | 🟢 活跃 | 每周准时提醒领取 Epic Games 免费喜加一游戏 |
+| **[Channel] 雀魂研究院** | [@Mahjong_Soul](https://t.me/Mahjong_Soul) | 2,116 | ⚪ 存档 | 雀魂麻将与一番街玩家研究频道，分享牌理攻略与资讯 |
 | **游戏 Bot 通知频道** | [@GameBot_Channel](https://t.me/GameBot_Channel) | 1,973 | ⚪ 存档 | 电报五子棋与象棋小游戏机器人官方更新及维护通知频道 |
 | **PC游戏资讯&喜加一** | [@SteamEpicUplay](https://t.me/SteamEpicUplay) | 1,859 | ⚪ 存档 | 分享电脑单机与联机游戏资讯，及时推送各大平台限免信息 |
 | **543 Ingress Taiwan** | [@ingressTaiwan543](https://t.me/ingressTaiwan543) | 1,780 | 🟢 活跃 | 台湾实境手游玩家社区推播频道，分享阵营故事与活动资讯 |
+| **中文版PTCG判例問答** | [@PTCG_Ruling_Quiz](https://t.me/PTCG_Ruling_Quiz) | 1,654 | ⚪ 存档 | 宝可梦集换式卡牌中文判例问答频道，解析规则裁定。 |
 | **Steam 游戏骨折情报** | [@steamgamesales](https://t.me/steamgamesales) | 1,500 | 🟢 活跃 | 追踪Steam平台游戏折扣与史低促销，推送特惠游戏情报。 |
 | **Behind The Scanner Chinese** | [@BehindTheScannerChinese](https://t.me/BehindTheScannerChinese) | 1,411 | ⚪ 存档 | 实境游戏 Ingress 中文资讯与剧情汉化团队频道 |
+| **围棋之萌习题和复盘教室** | [@gomoelearn](https://t.me/gomoelearn) | 1,333 | ⚪ 存档 | 定期发布围棋练习题目解答与经典棋局复盘讲解 |
 | **Ingress Mission TW** | [@IngressMissionTW](https://t.me/IngressMissionTW) | 1,218 | ⚪ 存档 | 台湾地区实境游戏 Ingress 任务组图预览与攻略频道 |
+| **魔靈召喚官方頻道** | [@sw_com2us](https://t.me/sw_com2us) | 1,135 | 🟢 活跃 | 手游魔灵召唤官方频道，发布版本更新与比赛相关资讯 |
 | **DGN** | [@DansGN](https://t.me/DansGN) | 1,099 | ⚪ 存档 | 中文电子游戏新闻资讯与业界趣闻分享频道 |
 | **深绿大声公 Shenzhen Enlightened Megaphone** | [@sz_enl](https://t.me/sz_enl) | 819 | ⚪ 存档 | 深圳启蒙军公告板，推送全球Ingress资讯与战报 |
 | **原神音乐频道 / Genshin Impact Music** | [@genshin_impact_music](https://t.me/genshin_impact_music) | 601 | ⚪ 存档 | 分享原神游戏原声音乐、MV及音乐相关资讯的专题频道 |
@@ -38,10 +43,20 @@
 | **mcbbs** | [@mcbbsss](https://t.me/mcbbsss) | 302 | ⚪ 存档 | 我的世界中文论坛历史帖子归档与问答推送频道 |
 | **BIOS** | [@INGRESSBIOS](https://t.me/INGRESSBIOS) | 297 | ⚪ 存档 | 实景游戏玩家角色卡重制模板与设计素材分享频道 |
 | **CSGO资讯** | [@cncsgo](https://t.me/cncsgo) | 252 | ⚪ 存档 | 发布CS游戏更新日志、电竞赛事战况、资讯与玩法教学。 |
+| **大陆MD/IFS近况播报（非官方）** | [@chinamissionday](https://t.me/chinamissionday) | 244 | ⚪ 存档 | 播报中国大陆Ingress与宝可梦GO线下活动及资讯。 |
 | **斯普拉遁 3** | [@splatoon3_announcement](https://t.me/splatoon3_announcement) | 221 | 🟢 活跃 | 推送任天堂游戏斯普拉遁3官方新闻、活动与更新资讯。 |
 | **#IngressFS: Fuzhou** | [@IFSfuzhou](https://t.me/IFSfuzhou) | 212 | ⚪ 存档 | 福州地区实景游戏玩家月度社区活动与资讯频道 |
+| **日本競技麻將結社（香港） Reach Mah-jong Club HKRMC Arena** | [@ReachMahjongClubHongKong](https://t.me/ReachMahjongClubHongKong) | 208 | 🟢 活跃 | 香港日本竞技麻将同好会频道，发布社团活动与固定聚会通知。 |
+| **Ingress南京** | [@ingressnj](https://t.me/ingressnj) | 200 | ⚪ 存档 | 南京Ingress玩家社区，分享本地美食旅游与任务资讯。 |
+| **NintendoSwitchCN** | [@NintendoSwitch_CN](https://t.me/NintendoSwitch_CN) | 161 | ⚪ 存档 | 任天堂Switch中文玩家社区与资讯分享频道 |
 | **上海Mission Day 2.0** | [@SHingress_MISSIONDAY](https://t.me/SHingress_MISSIONDAY) | 161 | ⚪ 存档 | 发布上海地区Ingress游戏任务日活动与官方资讯。 |
+| **Malody skin Collection #皮肤收藏** | [@MalodySkinCollection](https://t.me/MalodySkinCollection) | 140 | ⚪ 存档 | 音游Malody皮肤收藏频道，主要收录移动与电脑端皮肤。 |
+| **HKMSCA香港競技協會** | [@hkcapublicchannel](https://t.me/hkcapublicchannel) | 132 | ⚪ 存档 | 香港竞技协会官方频道，发布麻将与桌游赛事消息及规则科普。 |
+| **💊 ERROR 0010** | [@Error0010_Pill](https://t.me/Error0010_Pill) | 119 | ⚪ 存档 | 记录街机与电脑移动端音游漏洞及趣事分享 |
 | **广州水表遥测 #Ingress** | [@NewPortal_GZ](https://t.me/NewPortal_GZ) | 91 | ⚪ 存档 | 推送广州地区Ingress游戏据点上线、审核与变动通知。 |
+| **音游官推更新** | [@yysd_tweet](https://t.me/yysd_tweet) | 66 | ⚪ 存档 | 自动播报音游厂商、制作人与曲师官方推特更新动态。 |
+| **Paradox 城市与交通模拟游戏新闻台** | [@CSL_CN_Unofficial](https://t.me/CSL_CN_Unofficial) | 60 | 🟢 活跃 | 同步城市与交通模拟游戏新闻及官方预告片的资讯台。 |
+| **綠色旅虛擬軍事俱樂部** | [@lslvmc0](https://t.me/lslvmc0) | 56 | ⚪ 存档 | 专注武装突袭与模拟飞行等拟真游戏的中文俱乐部。 |
 
 ---
 

@@ -1,8 +1,8 @@
-# ✨ 动漫、二次元与无损音乐 — 精选中文 Telegram 频道（44）
+# ✨ 动漫、二次元与无损音乐 — 精选中文 Telegram 频道（52）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **44** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
+> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -35,16 +35,21 @@
 | **音乐汇** | [@svipmusic](https://t.me/svipmusic) | 3,045 | ⚪ 存档 | 面向音乐爱好者的精选曲目收藏与高品质音乐分享 |
 | **YuriNovel百合轻小说分享** | [@YuriNovel](https://t.me/YuriNovel) | 2,839 | ⚪ 存档 | 百合向轻小说兴趣分享频道，不定期更新作品推荐 |
 | **疗愈小屋 二周目** | [@sweetmoepic](https://t.me/sweetmoepic) | 2,553 | 🟢 活跃 | 手工精选二次元治愈系插画与可爱壁纸，分享日常轻松图文 |
+| **AcgnX Torrent Announcement 末日動漫資源庫 官方公告頻道** | [@acgnxtorrent](https://t.me/acgnxtorrent) | 2,529 | ⚪ 存档 | 末日动漫资源库官方公告频道，发布站点动态与维护通知。 |
+| **綠洲-6st Ann** | [@toc_as](https://t.me/toc_as) | 2,178 | ⚪ 存档 | 面向动漫爱好者的无广告纯享频道，分享动画相关资讯。 |
 | **DuLaDuLa 二次元插画库** | [@Anime_Manga_Beautiful_Pictures](https://t.me/Anime_Manga_Beautiful_Pictures) | 2,165 | ⚪ 存档 | 每日精选 Pixiv 唯美、日常与幻想风格动漫插画 |
 | **Classical Music 古典音乐** | [@exploreclassical](https://t.me/exploreclassical) | 1,820 | ⚪ 存档 | 面向古典乐爱好者的曲目推荐与赏析频道 |
 | **amv/动漫剪辑频道** | [@amvnewsss](https://t.me/amvnewsss) | 1,602 | ⚪ 存档 | 精选搬运高质量AMV与MAD二次元动漫剪辑作品 |
 | **血衫的一己之见** | [@bgming](https://t.me/bgming) | 1,557 | 🟢 活跃 | 分享动漫见解与技术心得的中文交流频道 |
 | **国漫 / 网盘频道（4K）** | [@guoman4K](https://t.me/guoman4K) | 1,537 | 🟢 活跃 | 持续更新热门国产动画4K高画质网盘整理资源 |
 | **EnjoyACG‖动画资讯推送** | [@EnjoyACG](https://t.me/EnjoyACG) | 1,436 | ⚪ 存档 | 持续推送日本新番动态、动画资讯与二次元情报 |
+| **A-SOUL推送** | [@ASOUL_Updates](https://t.me/ASOUL_Updates) | 1,371 | ⚪ 存档 | 虚拟偶像A-SOUL动态更新监测与归档检索频道 |
 | **LoveIdol - 版聊/吐槽/发布** | [@loveidol](https://t.me/loveidol) | 1,332 | 🟢 活跃 | 偶像文化、音游与ACG综合资讯转发及同好交流频道 |
 | **LoveVTuber - VTuber 信息交流站** | [@lovevtuber](https://t.me/lovevtuber) | 1,241 | ⚪ 存档 | 实时推送虚拟主播与VTuber圈层动态及情报资讯 |
+| **七海Nana7mi** | [@nana7mi_official](https://t.me/nana7mi_official) | 1,187 | 🟢 活跃 | 虚拟艺人七海动态资讯与精彩内容归档分享频道 |
 | **动漫花园每日新番 简体 RSS** | [@dmhy_rss](https://t.me/dmhy_rss) | 1,116 | ⚪ 存档 | 每日自动推送动漫花园简体中文新番更新RSS资讯 |
 | **音乐小本本｜古典乐笔记** | [@PaulsNote](https://t.me/PaulsNote) | 559 | ⚪ 存档 | 古典音乐、音乐学与乐理知识个人随笔 |
+| **庭说 - 海贼王 / TingTalk One Piece** | [@tingtalk_op](https://t.me/tingtalk_op) | 442 | ⚪ 存档 | 聚焦动漫《海贼王》剧情解析与相关内容讨论的中文频道。 |
 | **漫画网图翻译** | [@translate_comic](https://t.me/translate_comic) | 434 | ⚪ 存档 | 翻译分享海外趣味网络漫画与条漫作品的中文频道 |
 | **总之就是非常离谱** | [@lpsub_ch](https://t.me/lpsub_ch) | 390 | ⚪ 存档 | 离谱Sub字幕组官方频道，发布动画字幕更新与动态。 |
 | **A-SOUL 二创图鉴** | [@AsoulFanart](https://t.me/AsoulFanart) | 353 | ⚪ 存档 | 收集整理虚拟偶像女团A-SOUL粉丝二创绘画作品。 |
@@ -52,6 +57,9 @@
 | **千鸟/环鸟圈推送** | [@qianniao_channel](https://t.me/qianniao_channel) | 185 | 🟢 活跃 | 实时监测并推送虚拟主播千鸟及相关圈层动态与直播提醒。 |
 | **戀动漫馆** | [@liandongmanshe](https://t.me/liandongmanshe) | 153 | ⚪ 存档 | 分享二次元动画、漫画资讯与精美动漫壁纸、音乐及主题。 |
 | **sv-动漫片段收集(音乐向)** | [@sv_anime_clip](https://t.me/sv_anime_clip) | 136 | ⚪ 存档 | 收集动漫歌曲、BGM及经典趣味片段的音乐向频道 |
+| **Baka Studio** | [@BakaStudio](https://t.me/BakaStudio) | 130 | ⚪ 存档 | 东方同人社团动态与二次元创作交流分享 |
+| **Bomb Channel** | [@BDaaS](https://t.me/BDaaS) | 125 | ⚪ 存档 | 收集分享各类实用的动画名场面与表情截图 |
+| **昨日KU島觀測** | [@kukukuclub](https://t.me/kukukuclub) | 65 | 🟢 活跃 | 收集互联网热梗与KU岛匿名版历史帖子的观察频道。 |
 
 ---
 

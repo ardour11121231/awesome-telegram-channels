@@ -1,8 +1,8 @@
-# ⛓ Web3 与区块链资讯 — 精选中文 Telegram 频道（52）
+# ⛓ Web3 与区块链资讯 — 精选中文 Telegram 频道（55）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **52** 个干净频道（近 7 天活跃 **31** 个）· 更新于 `2026-12-29`
+> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **55** 个干净频道（近 7 天活跃 **33** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -28,6 +28,7 @@
 | **金色财经新闻频道** | [@jscjkx](https://t.me/jscjkx) | 1.3w | ⚪ 存档 | 区块链产业资讯平台金色财经官方快讯与行业动态频道。 |
 | **每日幣研｜市場分析 & 鏈上週報** | [@cryptowesearch_news](https://t.me/cryptowesearch_news) | 1.2w | 🟢 活跃 | 专注加密市场分析、链上数据周报与Web3投资知识科普。 |
 | **金色财经** | [@jinse2026](https://t.me/jinse2026) | 1.1w | ⚪ 存档 | 金色财经官方区块链新闻、行业资讯与行情数据频道 |
+| **Aptos官方中文公告频道** | [@Aptos_CN_Official_Announcement](https://t.me/Aptos_CN_Official_Announcement) | 1.1w | 🟢 活跃 | Aptos公链生态动态与官方中文公告频道 |
 | **币秘快讯** | [@bimi_chs](https://t.me/bimi_chs) | 9,031 | 🟢 活跃 | 专注Web3、加密资产与AI领域的实时新闻资讯 |
 | **链闻 ChainNews** | [@chainnews](https://t.me/chainnews) | 8,799 | ⚪ 存档 | 面向金融科技与区块链领域的深度新闻分析与快讯 |
 | **f2pool Announcements** | [@f2poolreal](https://t.me/f2poolreal) | 8,652 | 🟢 活跃 | 老牌数字货币矿池鱼池 f2pool 官方公告通知频道 |
@@ -38,9 +39,11 @@
 | **币圈快讯** | [@btcnewsdaily](https://t.me/btcnewsdaily) | 5,004 | 🟢 活跃 | 实时汇总加密市场重要新闻与行情动态 |
 | **币圈日报** | [@bidaily](https://t.me/bidaily) | 4,920 | 🟢 活跃 | 每日精选汇总 Web3 与加密行业前沿要闻 |
 | **Fragment Monitor** | [@Fragment_Monitor](https://t.me/Fragment_Monitor) | 4,901 | 🟢 活跃 | 实时监控 Telegram Fragment 用户名与匿名号拍卖动态 |
+| **SighTon看新聞** | [@SighToNews](https://t.me/SighToNews) | 4,422 | ⚪ 存档 | 专注分享TON区块链生态动态与行业资讯频道 |
 | **Followin 闪电快讯** | [@followin_zh](https://t.me/followin_zh) | 4,378 | 🟢 活跃 | Followin官方聚合全球区块链与加密行业实时快讯 |
 | **CryptoChan 熊猫 / BTC链上行情分析** | [@Crypto_Chan01](https://t.me/Crypto_Chan01) | 4,258 | 🟢 活跃 | 比特币链上数据与周期行情分析，免费公开分享 |
 | **Ai 姨｜链上数据分析** | [@ai_9684xtpa](https://t.me/ai_9684xtpa) | 3,606 | 🟢 活跃 | 追踪大额链上异动、巨鲸地址与 DeFi 热点事件 |
+| **鏈上觀察站** | [@crypto_tw_AAz](https://t.me/crypto_tw_AAz) | 3,526 | 🟢 活跃 | 聚焦加密市场链上资金流向、市场结构与周期趋势分析 |
 | **Bitget 官方公告** | [@bitgetcn_announcement](https://t.me/bitgetcn_announcement) | 3,489 | 🟢 活跃 | Bitget 交易所华语官方公告与活动同步 |
 | **黎叔 加密货币市场 走势分析** | [@crypto_technical_anlysis](https://t.me/crypto_technical_anlysis) | 2,985 | 🟢 活跃 | 分享主流加密货币大周期走势与局部拐点技术分析 |
 | **AiCoin** | [@aicoin2021](https://t.me/aicoin2021) | 2,956 | 🟢 活跃 | 加密货币市场行情数据分析与行业快讯发布频道 |

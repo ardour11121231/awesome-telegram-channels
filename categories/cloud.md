@@ -1,8 +1,8 @@
-# ☁️ 云服务、VPS 与网络硬件 — 精选中文 Telegram 频道（74）
+# ☁️ 云服务、VPS 与网络硬件 — 精选中文 Telegram 频道（83）
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **74** 个干净频道（近 7 天活跃 **27** 个）· 更新于 `2026-12-29`
+> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2026-12-29`
 
 免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
@@ -37,20 +37,27 @@
 | **Affyun.com 每日offers推送** | [@affyun_channel](https://t.me/affyun_channel) | 6,023 | 🟢 活跃 | 专注海外VPS与云服务器促销优惠信息的推送频道 |
 | **Cloudflare 在中国频道** | [@Cloudflare_CN](https://t.me/Cloudflare_CN) | 5,345 | ⚪ 存档 | 分享Cloudflare相关动态、站长与开发者运维资讯 |
 | **微基主机服务 (wikihost)** | [@network00000](https://t.me/network00000) | 5,160 | ⚪ 存档 | 微基主机服务官方频道，发布云服务器与主机运维公告 |
+| **云悠YUNYOO.CC** | [@yunyoocc](https://t.me/yunyoocc) | 5,084 | ⚪ 存档 | 云悠云服务器产品维护公告与优惠活动通知频道 |
 | **NodeSeek新帖推送** | [@hostloc2tg](https://t.me/hostloc2tg) | 4,469 | 🟢 活跃 | 实时推送主机社区与站长论坛最新服务器讨论帖 |
 | **Sharon Networks Notice** | [@SharonNotice](https://t.me/SharonNotice) | 4,428 | ⚪ 存档 | 云主机与 CDN 服务商 Sharon 官方公告频道 |
 | **VPS 主机补货监控** | [@vps_track_share](https://t.me/vps_track_share) | 4,408 | ⚪ 存档 | 自动检测全球主流 VPS 库存变化并即时推送 |
 | **搬瓦工补货通知** | [@banwagongnews](https://t.me/banwagongnews) | 4,067 | ⚪ 存档 | 实时监控并推送搬瓦工VPS热门套餐补货与断货信息 |
 | **Nanase的随记** | [@nanaselog](https://t.me/nanaselog) | 3,831 | 🟢 活跃 | 分享VPS主机线路实测数据、网络路由分析与技术随记 |
+| **DCI & Hax & Vc 库存监控** | [@hax_seats](https://t.me/hax_seats) | 3,594 | ⚪ 存档 | 实时监控多家免费云服务器平台最新库存状态通知频道 |
 | **VPSXB.NET** | [@vpsxb1](https://t.me/vpsxb1) | 3,452 | ⚪ 存档 | 中文云服务器与 VPS 测评及商家动态资讯频道 |
+| **哪吒监控公告板** | [@nezhanews](https://t.me/nezhanews) | 3,253 | 🟢 活跃 | 开源服务器监控工具哪吒监控官方更新与经验分享频道 |
 | **wap.ac** | [@wap_ac](https://t.me/wap_ac) | 3,121 | ⚪ 存档 | 云主机商家 wap.ac 官方公告与维护通知频道 |
 | **AkkoCloud Channel** | [@AkkocloudChannel](https://t.me/AkkocloudChannel) | 2,913 | ⚪ 存档 | AkkoCloud 云服务器商家官方公告与服务通知频道 |
+| **六六云666clouds通知** | [@six_clouds](https://t.me/six_clouds) | 2,817 | 🟢 活跃 | 云服务器商六六云官方频道，发布产品动态与服务通知 |
 | **DMIT活动推送** | [@dmitnews](https://t.me/dmitnews) | 2,497 | 🟢 活跃 | 推送海外云服务商的主机补货、线路与促销活动通知 |
 | **HaloCloud通知频道** | [@halocloudinfo](https://t.me/halocloudinfo) | 2,449 | ⚪ 存档 | 云主机服务商官方通知频道，同步节点维护与服务状态 |
 | **全球VPS特价分享** | [@qqvps_cc](https://t.me/qqvps_cc) | 2,414 | 🟢 活跃 | 汇总全球高性价比云服务器优惠信息与特价套餐推荐 |
 | **Host Testing and evaluation** | [@HostEvaluate](https://t.me/HostEvaluate) | 2,323 | ⚪ 存档 | 海外云服务器与 VPS 性能测试及主机测评分享频道 |
 | **PoorVPS 消息推送** | [@PoorVPSMsg](https://t.me/PoorVPSMsg) | 2,311 | 🟢 活跃 | 实时监控并推送海外高性价比主机促销与库存变动通知 |
+| **CloudIPLC 公告** | [@iplcnews](https://t.me/iplcnews) | 2,291 | ⚪ 存档 | 国内云主机及专线服务商官方通知与业务动态频道 |
+| **PQS雲端服務公告** | [@pqsnews](https://t.me/pqsnews) | 2,244 | 🟢 活跃 | 云端主机服务商官方公告频道，发布开售与维护状态 |
 | **CstoneCloud** | [@cstonecloud](https://t.me/cstonecloud) | 2,226 | ⚪ 存档 | CstoneCloud 云主机商家官方公告与通知频道 |
+| **CloudSilk通知频道** | [@bestidc](https://t.me/bestidc) | 2,163 | ⚪ 存档 | 海外云服务器提供商官方通知频道，发布产品与维护信息 |
 | **国外VPS测评通知** | [@laoliuvps](https://t.me/laoliuvps) | 1,799 | 🟢 活跃 | 同步推送海外云服务器测评结果与最新促销优惠信息 |
 | **VmShell VPS Channel** | [@vmshell](https://t.me/vmshell) | 1,714 | 🟢 活跃 | VmShell 云数据中心与主机产品官方公告频道 |
 | **NovaXNS Alpha News** | [@novaxns](https://t.me/novaxns) | 1,657 | ⚪ 存档 | 客制化加密 DNS 服务 NovaXNS 官方动态频道 |
@@ -79,9 +86,11 @@
 | **VPSRestock · VPS补货监控 / CN2 GIA** | [@vpsrestock_com](https://t.me/vpsrestock_com) | 447 | ⚪ 存档 | 实时监控搬瓦工、DMIT等二十余家优化线路VPS补货 |
 | **高手监控 / VPS补货提醒通知** | [@gaoshou_monitor](https://t.me/gaoshou_monitor) | 335 | 🟢 活跃 | 实时监控各大厂商VPS库存状态并快速推送补货通知。 |
 | **oneRestock VPS补货监控** | [@oneRestock_vps](https://t.me/oneRestock_vps) | 243 | 🟢 活跃 | 直连云厂商实时监控VPS补货动态并每日速览有货机型。 |
+| **GreenCloud绿云补货通知** | [@green_vps](https://t.me/green_vps) | 236 | ⚪ 存档 | 实时监控并推送绿云主机商优惠活动与服务器补货通知。 |
 | **VMRACK服务器资源监控** | [@rackvps](https://t.me/rackvps) | 236 | ⚪ 存档 | 实时追踪VMRACK全部在售云服务器库存与补货动态。 |
 | **vps_reviews** | [@vps_reviews](https://t.me/vps_reviews) | 208 | ⚪ 存档 | 独立客观的海内外云服务器主机性能实测频道 |
 | **StartVPS服务器补货通知** | [@stockhotter](https://t.me/stockhotter) | 96 | 🟢 活跃 | 实时推送海外VPS与云服务器库存补货动态的通知频道 |
+| **Nodepanels通知频道** | [@nodepanels_channel](https://t.me/nodepanels_channel) | 81 | ⚪ 存档 | 服务器监控平台Nodepanels官方通知及公告频道。 |
 
 ---
 
