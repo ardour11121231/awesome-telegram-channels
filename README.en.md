@@ -478,4 +478,10 @@ A clean, human-curated, daily-verified directory of **1265** high-signal Chinese
 
 ---
 
+## Featured Badge
+
+```markdown
+[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)](https://github.com/ardour11121231/awesome-telegram-channels)
+```
+
 Licensed under [CC BY-NC-SA 4.0](LICENSE). Suggestions and dead-link reports are welcome via [Issues](../../issues/new?template=submit-channel.md).

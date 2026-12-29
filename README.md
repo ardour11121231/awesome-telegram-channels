@@ -577,6 +577,15 @@ Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](http
 
 - **收录原则**：只收公开、内容干净、有持续信息增量的中文频道；拒绝色情、赌博、灰产、引流广告与搬运垃圾号。
 - **推荐新频道 / 反馈失效**：欢迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核验通过后并入白名单。
+- **网页版静态目录**：[ardour11121231.github.io/awesome-telegram-channels](https://ardour11121231.github.io/awesome-telegram-channels/)
+
+## 🏅 已收录频道徽章
+
+如果你的频道已被收录，欢迎在网站、博客或 GitHub README 中挂上徽章：
+
+```markdown
+[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)](https://github.com/ardour11121231/awesome-telegram-channels)
+```
 
 ## 📄 License
 

@@ -577,6 +577,13 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 
 - **收錄原則**：只收公開、內容乾淨、有持續資訊增量的中文頻道；拒絕色情、賭博、灰產、引流廣告與搬運垃圾號。
 - **推薦新頻道 / 回報失效**：歡迎 [提交 Issue](../../issues/new?template=submit-channel.md)，核驗通過後併入白名單。
+- **網頁版靜態目錄**：[ardour11121231.github.io/awesome-telegram-channels](https://ardour11121231.github.io/awesome-telegram-channels/)
+
+## 🏅 已收錄頻道徽章
+
+```markdown
+[![Featured in Awesome Telegram Channels](https://img.shields.io/badge/Featured_in-Awesome_Telegram_Channels-26A5E4?logo=telegram&logoColor=white)](https://github.com/ardour11121231/awesome-telegram-channels)
+```
 
 ## 📄 License
 
