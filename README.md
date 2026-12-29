@@ -10,7 +10,7 @@
 
 Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,711+ 中文公开频道与近 7 天全文搜索）
 
-AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llms.txt) · 频道 Markdown（`/c/{username}.md`）· JSON 搜索（`/api/channels/search?q=关键词`）
+AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llms.txt) · 频道 Markdown（`/c/{username}.md`）· JSON 搜索（`/api/channels/search?q=关键词`） · Remote MCP（`POST https://channels.closetg.cc/mcp`，提供 `search_channels` / `get_channel` / `list_topic_channels` 三个免鉴权只读工具）
 
 </div>
 
