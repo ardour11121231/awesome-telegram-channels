@@ -121,6 +121,9 @@ def to_hant(text: str) -> str:
     )
 
 
+README_PER_CAT_LIMIT = 20
+
+
 def render_zh(payload: dict[str, Any], today: str) -> str:
     categories = payload["categories"]
     channels = payload["channels"]
@@ -133,7 +136,7 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
     for items in by_cat.values():
         items.sort(key=lambda x: (-int(x.get("subscribers", 0)), x["name"]))
 
-    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:15]
+    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:20]
     active_count = sum(1 for c in channels if c.get("active", True))
 
     lines: list[str] = [
@@ -177,7 +180,7 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
             "",
             "---",
             "",
-            "## 🔥 热门精选 Top 15",
+            "## 🔥 热门精选 Top 20",
             "",
             "| 频道 | Username | 分类 | 订阅 | 简介 |",
             "| :--- | :--- | :--- | ---: | :--- |",
@@ -209,11 +212,17 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
                 "| :--- | :--- | ---: | :---: | :--- |",
             ]
         )
-        for ch in items:
+        shown = items[:README_PER_CAT_LIMIT]
+        for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
             badge = "🟢 活跃" if ch.get("active", True) else "⚪ 存档"
             lines.append(
                 f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
+            )
+        if len(items) > README_PER_CAT_LIMIT:
+            lines.append("")
+            lines.append(
+                f'👉 **[查看「{cat["name"]}」全部 {len(items)} 个频道 →](categories/{cat["id"]}.md)**'
             )
 
     lines.extend(
@@ -247,7 +256,7 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
     for items in by_cat.values():
         items.sort(key=lambda x: (-int(x.get("subscribers", 0)), x["name"]))
 
-    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:15]
+    top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:20]
     active_count = sum(1 for c in channels if c.get("active", True))
 
     lines: list[str] = [
@@ -283,7 +292,7 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
         if cnt == 0:
             continue
         lines.append(
-            f'| [{cat["icon"]} {to_hant(cat["name"])}](#cat-{cat["id"]}) | {cnt} | {esc(to_hant(cat["summary"]))} |'
+            f'| [{cat["icon"]} {to_hant(cat["name"])}](#cat-{cat["id"]}) | {cnt} | {esc(to_hant(cat["summary"]))} · [完整清單](categories/{cat["id"]}.md) |'
         )
 
     lines.extend(
@@ -291,7 +300,7 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
             "",
             "---",
             "",
-            "## 🔥 熱門精選 Top 15",
+            "## 🔥 熱門精選 Top 20",
             "",
             "| 頻道 | Username | 分類 | 訂閱 | 簡介 |",
             "| :--- | :--- | :--- | ---: | :--- |",
@@ -323,11 +332,17 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
                 "| :--- | :--- | ---: | :---: | :--- |",
             ]
         )
-        for ch in items:
+        shown = items[:README_PER_CAT_LIMIT]
+        for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
             badge = "🟢 活躍" if ch.get("active", True) else "⚪ 存檔"
             lines.append(
                 f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(to_hant(ch["desc"]))} |'
+            )
+        if len(items) > README_PER_CAT_LIMIT:
+            lines.append("")
+            lines.append(
+                f'👉 **[查看「{to_hant(cat["name"])}」全部 {len(items)} 個頻道 →](categories/{cat["id"]}.md)**'
             )
 
     lines.extend(
@@ -394,7 +409,7 @@ def render_en(payload: dict[str, Any], today: str) -> str:
             for ch in by_cat[cat["id"]][:3]
         )
         lines.append(
-            f'| [{cat["icon"]} {cat["name_en"]}](#cat-{cat["id"]}) | {cnt} | {top3} |'
+            f'| [{cat["icon"]} {cat["name_en"]}](#cat-{cat["id"]}) | {cnt} | {top3} · [Full list](categories/{cat["id"]}.md) |'
         )
 
     for cat in categories:
@@ -411,10 +426,16 @@ def render_en(payload: dict[str, Any], today: str) -> str:
                 "| :--- | :--- | ---: | :--- |",
             ]
         )
-        for ch in items:
+        shown = items[:README_PER_CAT_LIMIT]
+        for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
             lines.append(
                 f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs_en(ch["subscribers"])} | {esc(ch["desc"])} |'
+            )
+        if len(items) > README_PER_CAT_LIMIT:
+            lines.append("")
+            lines.append(
+                f'👉 **[Browse all {len(items)} channels in {cat["name_en"]} →](categories/{cat["id"]}.md)**'
             )
 
     lines.extend(
@@ -475,7 +496,7 @@ def main() -> int:
         kept: list[dict[str, Any]] = []
         removed = 0
         updated = 0
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
             for item, status in pool.map(refresh_channel, payload["channels"]):
                 if status == "removed":
                     removed += 1
