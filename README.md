@@ -10,6 +10,8 @@
 
 Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,711+ 中文公开频道与近 7 天全文搜索）
 
+AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llms.txt) · 频道 Markdown（`/c/{username}.md`）· JSON 搜索（`/api/channels/search?q=关键词`）
+
 </div>
 
 > 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理，附每个频道 `@username` 直连。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。
