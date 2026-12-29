@@ -9592,6 +9592,1914 @@
       "subscribers": 208,
       "active": false,
       "desc": "独立客观的海内外云服务器主机性能实测频道"
+    },
+    {
+      "channel_id": 1610886474,
+      "username": "NintendoSwitch_CN",
+      "name": "NintendoSwitchCN",
+      "category": "gaming",
+      "subscribers": 161,
+      "active": false,
+      "desc": "任天堂Switch中文玩家社区与资讯分享频道"
+    },
+    {
+      "channel_id": 4323551402,
+      "username": "andvm_channel",
+      "name": "AndVM Channel",
+      "category": "software",
+      "subscribers": 160,
+      "active": false,
+      "desc": "安卓平台虚拟机工具与版本更新通知频道"
+    },
+    {
+      "channel_id": 1224985517,
+      "username": "Wikipedia_zh_DYK",
+      "name": "Wikipedia-zh-DYK",
+      "category": "reading",
+      "subscribers": 157,
+      "active": true,
+      "desc": "中文维基百科每日新条目推荐与百科知识推送"
+    },
+    {
+      "channel_id": 1148044394,
+      "username": "oxyTG",
+      "name": "moenjoy",
+      "category": "software",
+      "subscribers": 153,
+      "active": false,
+      "desc": "推送各类日常实用软件工具与数码技巧资讯"
+    },
+    {
+      "channel_id": 1361652323,
+      "username": "hkjunkcall",
+      "name": "HKJunkCall",
+      "category": "security",
+      "subscribers": 145,
+      "active": false,
+      "desc": "关注香港电话骚扰、不良推销与防诈骗资讯"
+    },
+    {
+      "channel_id": 1121678642,
+      "username": "BakaStudio",
+      "name": "Baka Studio",
+      "category": "acg",
+      "subscribers": 130,
+      "active": false,
+      "desc": "东方同人社团动态与二次元创作交流分享"
+    },
+    {
+      "channel_id": 1345899867,
+      "username": "BDaaS",
+      "name": "Bomb Channel",
+      "category": "acg",
+      "subscribers": 125,
+      "active": false,
+      "desc": "收集分享各类实用的动画名场面与表情截图"
+    },
+    {
+      "channel_id": 1315117161,
+      "username": "Error0010_Pill",
+      "name": "💊 ERROR 0010",
+      "category": "gaming",
+      "subscribers": 119,
+      "active": false,
+      "desc": "记录街机与电脑移动端音游漏洞及趣事分享"
+    },
+    {
+      "channel_id": 1307789614,
+      "username": "rime_cantonese_faq",
+      "name": "Rime-Cantonese FAQ",
+      "category": "software",
+      "subscribers": 102,
+      "active": false,
+      "desc": "开源粤语拼音输入法教程与词典资源整理"
+    },
+    {
+      "channel_id": 1563806930,
+      "username": "tingtalk_fm",
+      "name": "TingTalk FM",
+      "category": "media",
+      "subscribers": 99,
+      "active": false,
+      "desc": "精选优质音乐与播客节目分享推荐频道"
+    },
+    {
+      "channel_id": 1236798609,
+      "username": "study_compatible_music",
+      "name": "Study compatible music",
+      "category": "media",
+      "subscribers": 89,
+      "active": false,
+      "desc": "适合学习专注时收听的无歌词纯音乐共建频道"
+    },
+    {
+      "channel_id": 1368637709,
+      "username": "echojspodcast",
+      "name": "Echo.js",
+      "category": "dev",
+      "subscribers": 87,
+      "active": false,
+      "desc": "围绕前端开发与编程技术主题的中文播客频道"
+    },
+    {
+      "channel_id": 2716634484,
+      "username": "tagline_hk",
+      "name": "Tagline HK",
+      "category": "news",
+      "subscribers": 84,
+      "active": false,
+      "desc": "聚焦香港时事焦点、专题报道与民生热话的媒体"
+    },
+    {
+      "channel_id": 1670787815,
+      "username": "Aptos_CN_Official_Announcement",
+      "name": "Aptos官方中文公告频道",
+      "category": "web3",
+      "subscribers": 10711,
+      "active": true,
+      "desc": "Aptos公链生态动态与官方中文公告频道"
+    },
+    {
+      "channel_id": 1372068043,
+      "username": "HKFIGHTCOVID19",
+      "name": "香港抗疫資訊頻道",
+      "category": "news",
+      "subscribers": 6846,
+      "active": false,
+      "desc": "香港特区政府发布的新型冠状病毒抗疫官方资讯"
+    },
+    {
+      "channel_id": 1277585794,
+      "username": "tgbotlist",
+      "name": "tg机器人推荐",
+      "category": "software",
+      "subscribers": 6289,
+      "active": false,
+      "desc": "分享和推荐各类日常实用的电报机器人工具"
+    },
+    {
+      "channel_id": 1421627026,
+      "username": "ncsc_job",
+      "name": "政府NCSC職位資訊頻道 / CSRADAR",
+      "category": "lifestyle",
+      "subscribers": 5915,
+      "active": true,
+      "desc": "实时推送香港政府非公务员合约职位招聘与截止提醒"
+    },
+    {
+      "channel_id": 1387986472,
+      "username": "thenewslens",
+      "name": "The News Lens 關鍵評論網",
+      "category": "news",
+      "subscribers": 5345,
+      "active": false,
+      "desc": "聚焦两岸三地与国际时事的多元观点深度新闻媒体"
+    },
+    {
+      "channel_id": 1438138120,
+      "username": "MiResources",
+      "name": "小米玩机资源频道",
+      "category": "tech",
+      "subscribers": 5216,
+      "active": true,
+      "desc": "分享小米手机刷机固件、系统更新与玩机工具资源"
+    },
+    {
+      "channel_id": 2784991762,
+      "username": "rodel_player_Channel",
+      "name": "小幻影视 / Rodel Player",
+      "category": "software",
+      "subscribers": 5208,
+      "active": true,
+      "desc": "小幻影视原生桌面媒体客户端官方更新通知频道"
+    },
+    {
+      "channel_id": 1705910397,
+      "username": "yunyoocc",
+      "name": "云悠YUNYOO.CC",
+      "category": "cloud",
+      "subscribers": 5084,
+      "active": false,
+      "desc": "云悠云服务器产品维护公告与优惠活动通知频道"
+    },
+    {
+      "channel_id": 1544280694,
+      "username": "SighToNews",
+      "name": "SighTon看新聞",
+      "category": "web3",
+      "subscribers": 4422,
+      "active": false,
+      "desc": "专注分享TON区块链生态动态与行业资讯频道"
+    },
+    {
+      "channel_id": 1354253944,
+      "username": "ctee_telegram",
+      "name": "工商時報",
+      "category": "finance",
+      "subscribers": 3931,
+      "active": false,
+      "desc": "台湾工商时报官方频道，提供两岸三地财经资讯与趋势"
+    },
+    {
+      "channel_id": 1457614489,
+      "username": "KoiBooks",
+      "name": "🅱 基督教神学图书馆",
+      "category": "reading",
+      "subscribers": 3723,
+      "active": false,
+      "desc": "按美国国会图书馆分类整理的基督教神学图书分享"
+    },
+    {
+      "channel_id": 1138325252,
+      "username": "twtrailers",
+      "name": "台灣最新電影預告片",
+      "category": "media",
+      "subscribers": 3585,
+      "active": true,
+      "desc": "分享台湾院线最新电影预告片、主创信息及上映日期"
+    },
+    {
+      "channel_id": 2813359562,
+      "username": "OpenListOfficial",
+      "name": "OpenList公告频道📣",
+      "category": "software",
+      "subscribers": 3562,
+      "active": false,
+      "desc": "开源文件列表程序公告频道，发布版本更新与项目动态"
+    },
+    {
+      "channel_id": 1457689364,
+      "username": "univinfo",
+      "name": "高校Info",
+      "category": "lifestyle",
+      "subscribers": 3359,
+      "active": false,
+      "desc": "汇总各高校电报频道与群聊入口并推送重要校园消息"
+    },
+    {
+      "channel_id": 2162825195,
+      "username": "nezhanews",
+      "name": "哪吒监控公告板",
+      "category": "cloud",
+      "subscribers": 3253,
+      "active": true,
+      "desc": "开源服务器监控工具哪吒监控官方更新与经验分享频道"
+    },
+    {
+      "channel_id": 1614302080,
+      "username": "MtFwiki",
+      "name": "MtF.wiki 中文频道",
+      "category": "lifestyle",
+      "subscribers": 3078,
+      "active": false,
+      "desc": "跨性别中文知识库项目官方频道，发布资讯与文档更新"
+    },
+    {
+      "channel_id": 1455743092,
+      "username": "six_clouds",
+      "name": "六六云666clouds通知",
+      "category": "cloud",
+      "subscribers": 2817,
+      "active": true,
+      "desc": "云服务器商六六云官方频道，发布产品动态与服务通知"
+    },
+    {
+      "channel_id": 1514292335,
+      "username": "MTFweekly",
+      "name": "爱跨周报🏳️‍⚧️",
+      "category": "lifestyle",
+      "subscribers": 2692,
+      "active": false,
+      "desc": "中文跨性别社群每周资讯整理与动态汇总周报频道"
+    },
+    {
+      "channel_id": 1206854160,
+      "username": "soundofhopenews",
+      "name": "希望之聲新聞頻道",
+      "category": "news",
+      "subscribers": 2651,
+      "active": false,
+      "desc": "希望之声官方新闻推送频道，涵盖两岸北美及亚太新闻"
+    },
+    {
+      "channel_id": 1251820947,
+      "username": "daily_read",
+      "name": "每日文章精选",
+      "category": "reading",
+      "subscribers": 2441,
+      "active": false,
+      "desc": "每日精选高质量中文文章并提供内容摘要总结分享"
+    },
+    {
+      "channel_id": 1490451752,
+      "username": "chenqiushichannel",
+      "name": "频道：陈秋实（律师）",
+      "category": "news",
+      "subscribers": 2436,
+      "active": false,
+      "desc": "分享公民记者与律师陈秋实相关视频、评论与文章"
+    },
+    {
+      "channel_id": 1481626454,
+      "username": "NTDChinese",
+      "name": "新唐人電視台",
+      "category": "news",
+      "subscribers": 2322,
+      "active": true,
+      "desc": "新唐人电视台官方新闻频道，推送中国及国际热点新闻"
+    },
+    {
+      "channel_id": 1218343441,
+      "username": "iplcnews",
+      "name": "CloudIPLC 公告",
+      "category": "cloud",
+      "subscribers": 2291,
+      "active": false,
+      "desc": "国内云主机及专线服务商官方通知与业务动态频道"
+    },
+    {
+      "channel_id": 1388301730,
+      "username": "pqsnews",
+      "name": "PQS雲端服務公告",
+      "category": "cloud",
+      "subscribers": 2244,
+      "active": true,
+      "desc": "云端主机服务商官方公告频道，发布开售与维护状态"
+    },
+    {
+      "channel_id": 1369551883,
+      "username": "NewsInsight",
+      "name": "新聞看點－沐陽",
+      "category": "news",
+      "subscribers": 2206,
+      "active": false,
+      "desc": "时政评论栏目新闻看点官方频道，解析国际国内新闻"
+    },
+    {
+      "channel_id": 1245904945,
+      "username": "bestidc",
+      "name": "CloudSilk通知频道",
+      "category": "cloud",
+      "subscribers": 2163,
+      "active": false,
+      "desc": "海外云服务器提供商官方通知频道，发布产品与维护信息"
+    },
+    {
+      "channel_id": 1609930160,
+      "username": "Mahjong_Soul",
+      "name": "[Channel] 雀魂研究院",
+      "category": "gaming",
+      "subscribers": 2116,
+      "active": false,
+      "desc": "雀魂麻将与一番街玩家研究频道，分享牌理攻略与资讯"
+    },
+    {
+      "channel_id": 1799344533,
+      "username": "ShenYeJD",
+      "name": "深夜剧毒",
+      "category": "lifestyle",
+      "subscribers": 2091,
+      "active": false,
+      "desc": "美食分享与食谱交流频道，展示各类家常菜与夜宵做法"
+    },
+    {
+      "channel_id": 1496555688,
+      "username": "blogrsslist",
+      "name": "独立博客全订阅",
+      "category": "reading",
+      "subscribers": 1955,
+      "active": false,
+      "desc": "中文独立博客订阅聚合频道，持续推送各类独立博客更新"
+    },
+    {
+      "channel_id": 1108335884,
+      "username": "horseim",
+      "name": "游山打猎·读记日本",
+      "category": "reading",
+      "subscribers": 1939,
+      "active": false,
+      "desc": "记录日本旅行见闻、社会文化观察与读书笔记的频道"
+    },
+    {
+      "channel_id": 1253580190,
+      "username": "tgmorecontent_channel",
+      "name": "Telegram技巧经验",
+      "category": "software",
+      "subscribers": 1938,
+      "active": false,
+      "desc": "分享电报客户端使用技巧、功能介绍与实用经验"
+    },
+    {
+      "channel_id": 1806316348,
+      "username": "aznc4566",
+      "name": "🌐 朗月清風 時事資訊",
+      "category": "news",
+      "subscribers": 1798,
+      "active": true,
+      "desc": "聚焦海内外时事资讯，精选理性视角时评分析内容"
+    },
+    {
+      "channel_id": 1797416358,
+      "username": "iasuo",
+      "name": "联邦快讯",
+      "category": "news",
+      "subscribers": 1691,
+      "active": false,
+      "desc": "滚动推送海内外传媒简讯与全球热点新闻快讯"
+    },
+    {
+      "channel_id": 1184720284,
+      "username": "SETLIVENEWS",
+      "name": "三立live新聞",
+      "category": "news",
+      "subscribers": 1667,
+      "active": false,
+      "desc": "台湾三立新闻及财经台官方频道，推播重要新闻资讯"
+    },
+    {
+      "channel_id": 1590331783,
+      "username": "translate_img",
+      "name": "推特翻译图片版",
+      "category": "media",
+      "subscribers": 1639,
+      "active": false,
+      "desc": "将推特译文转为图片格式发布，方便阅读与保存转发"
+    },
+    {
+      "channel_id": 3075607131,
+      "username": "trusttechcn",
+      "name": "KK日常折腾",
+      "category": "tech",
+      "subscribers": 1556,
+      "active": true,
+      "desc": "聚焦科技、网络安全与硬件设备的日常技术分享频道"
+    },
+    {
+      "channel_id": 1399998441,
+      "username": "web_record",
+      "name": "网页剪报",
+      "category": "reading",
+      "subscribers": 1556,
+      "active": false,
+      "desc": "收集并记录优质网页文章与网络资讯的中文剪报频道"
+    },
+    {
+      "channel_id": 1574085288,
+      "username": "giginews",
+      "name": "炎明熹 Gi訊台📺Yiminghay channel",
+      "category": "media",
+      "subscribers": 1477,
+      "active": true,
+      "desc": "整合香港歌手炎明熹相关媒体报道与演艺动态资讯"
+    },
+    {
+      "channel_id": 1362709600,
+      "username": "briian",
+      "name": "重灌狂人",
+      "category": "software",
+      "subscribers": 1441,
+      "active": false,
+      "desc": "台湾知名电脑软件评测、系统教学与免费工具分享站"
+    },
+    {
+      "channel_id": 2043023299,
+      "username": "TGhemes",
+      "name": "黄焖酱のTG主题🍀",
+      "category": "design",
+      "subscribers": 1371,
+      "active": false,
+      "desc": "搜罗与分享高质量Telegram中文界面主题皮肤"
+    },
+    {
+      "channel_id": 1057246885,
+      "username": "gomoelearn",
+      "name": "围棋之萌习题和复盘教室",
+      "category": "gaming",
+      "subscribers": 1333,
+      "active": false,
+      "desc": "定期发布围棋练习题目解答与经典棋局复盘讲解"
+    },
+    {
+      "channel_id": 4454021783,
+      "username": "tyranornext",
+      "name": "TyranorNext官方",
+      "category": "software",
+      "subscribers": 1318,
+      "active": false,
+      "desc": "开源多引擎安卓视觉小说模拟器官方发布与更新频道"
+    },
+    {
+      "channel_id": 1499168884,
+      "username": "masses2020",
+      "name": "多数派Masses",
+      "category": "reading",
+      "subscribers": 1282,
+      "active": false,
+      "desc": "关注社会议题、劳动者处境与思想交流的青年评论平台"
+    },
+    {
+      "channel_id": 1332339163,
+      "username": "yautaitung",
+      "name": "游大東影視筆記",
+      "category": "media",
+      "subscribers": 1189,
+      "active": false,
+      "desc": "香港影评人游大东官方频道，分享影视剧评与行业资讯"
+    },
+    {
+      "channel_id": 1076490806,
+      "username": "SitandRelaxLabs",
+      "name": "坐和放宽版聊实验室",
+      "category": "tech",
+      "subscribers": 1176,
+      "active": false,
+      "desc": "中文数码科技、汽车见闻与社区日常话题讨论实验室"
+    },
+    {
+      "channel_id": 1648242282,
+      "username": "laojinseesea",
+      "name": "老金观海",
+      "category": "news",
+      "subscribers": 1170,
+      "active": false,
+      "desc": "聚焦中国时政动态、高层人事观察与政经时事评论"
+    },
+    {
+      "channel_id": 1246698775,
+      "username": "lifetimecn",
+      "name": "LIFETIME视界(非官方)",
+      "category": "news",
+      "subscribers": 1084,
+      "active": false,
+      "desc": "搬运独立中国问题观察与美中关系分析评论资讯"
+    },
+    {
+      "channel_id": 1215267342,
+      "username": "booksforeverybody",
+      "name": "书籍分享",
+      "category": "reading",
+      "subscribers": 1079,
+      "active": false,
+      "desc": "专注各类电子书籍分享并支持标签分类检索的频道"
+    },
+    {
+      "channel_id": 1475755530,
+      "username": "gd1788",
+      "name": "鼎極操盤手-何基鼎 分析師",
+      "category": "finance",
+      "subscribers": 1054,
+      "active": false,
+      "desc": "台湾持牌投顾分析师何基鼎频道，分享总经与股市解析"
+    },
+    {
+      "channel_id": 1402364957,
+      "username": "wechat_read",
+      "name": "微信精选",
+      "category": "reading",
+      "subscribers": 946,
+      "active": false,
+      "desc": "精选并转发微信公众平台文章的中文阅读频道。"
+    },
+    {
+      "channel_id": 1458647850,
+      "username": "wjzmchannel",
+      "name": "未解之謎·扶搖",
+      "category": "media",
+      "subscribers": 937,
+      "active": true,
+      "desc": "分享世界未解之谜、历史谜团与超自然现象的影音频道。"
+    },
+    {
+      "channel_id": 1263465002,
+      "username": "buddhism_learn",
+      "name": "佛法见修 Buddhism learning",
+      "category": "reading",
+      "subscribers": 936,
+      "active": false,
+      "desc": "以汉传佛教为主的学佛频道，分享佛经论著与修学资料。"
+    },
+    {
+      "channel_id": 1737796568,
+      "username": "lollytalkinternational",
+      "name": "LT國際後援會Channel",
+      "category": "media",
+      "subscribers": 808,
+      "active": true,
+      "desc": "香港女团Lolly Talk资讯公告与节目访谈归档频道。"
+    },
+    {
+      "channel_id": 1255067072,
+      "username": "HKReaderXWriter",
+      "name": "書生",
+      "category": "news",
+      "subscribers": 787,
+      "active": false,
+      "desc": "分享香港本地资讯与公民议题讨论的中文频道。"
+    },
+    {
+      "channel_id": 1229536035,
+      "username": "TelBaptist",
+      "name": "基督讲道",
+      "category": "reading",
+      "subscribers": 757,
+      "active": false,
+      "desc": "收集并分享基督教讲道、赞美诗与访谈资源的中文频道。"
+    },
+    {
+      "channel_id": 1249698373,
+      "username": "cmcbiblereading",
+      "name": "听读圣经注解频道",
+      "category": "reading",
+      "subscribers": 749,
+      "active": false,
+      "desc": "听读圣经注解的同步备份频道，分享圣经阅读与注解内容。"
+    },
+    {
+      "channel_id": 1584269425,
+      "username": "hyplayer",
+      "name": "HyPlayer 官方频道",
+      "category": "software",
+      "subscribers": 736,
+      "active": false,
+      "desc": "开源音乐播放器HyPlayer的官方发布与动态通知频道。"
+    },
+    {
+      "channel_id": 1400699479,
+      "username": "shuiqianxiaoxi",
+      "name": "睡前消息 / 实时推送",
+      "category": "news",
+      "subscribers": 717,
+      "active": false,
+      "desc": "实时推送睡前消息等时政评论栏目的文章与视频存档。"
+    },
+    {
+      "channel_id": 1731745863,
+      "username": "tonichichannel",
+      "name": "東日旅遊 Tonichi Travel",
+      "category": "lifestyle",
+      "subscribers": 687,
+      "active": false,
+      "desc": "香港东日旅游官方频道，发布滑雪团与行山团最新行程资讯。"
+    },
+    {
+      "channel_id": 1201652551,
+      "username": "zaawuu",
+      "name": "杂物",
+      "category": "tech",
+      "subscribers": 681,
+      "active": false,
+      "desc": "分享机器人、实用网站与软件工具资源的中文频道。"
+    },
+    {
+      "channel_id": 6028600771,
+      "username": "cuveeio_official",
+      "name": "Cuvee 官方频道 / Official",
+      "category": "software",
+      "subscribers": 678,
+      "active": true,
+      "desc": "全平台媒体播放器Cuvee的版本更新与官方公告频道。"
+    },
+    {
+      "channel_id": 1396230405,
+      "username": "leftismbookstore",
+      "name": "左翼外文文献库",
+      "category": "reading",
+      "subscribers": 671,
+      "active": false,
+      "desc": "整理并收录外文左翼理论与历史文献的中文资料频道。"
+    },
+    {
+      "channel_id": 1790605145,
+      "username": "BaexArchive",
+      "name": "巴克精选 Artworks",
+      "category": "design",
+      "subscribers": 669,
+      "active": false,
+      "desc": "精选并搬运全年龄优质绘画与插画作品的视觉艺术频道。"
+    },
+    {
+      "channel_id": 1418516295,
+      "username": "g0v_shanghaitech",
+      "name": "说话啊上科大",
+      "category": "news",
+      "subscribers": 659,
+      "active": true,
+      "desc": "收集并发布上海科技大学校园通知与公共议题的交流频道。"
+    },
+    {
+      "channel_id": 1097965699,
+      "username": "fanfou_daily",
+      "name": "饭否每日精选",
+      "category": "reading",
+      "subscribers": 658,
+      "active": false,
+      "desc": "每日定时推送饭否平台精选图文动态的中文阅读频道。"
+    },
+    {
+      "channel_id": 1341975050,
+      "username": "zhengnianmingxiang",
+      "name": "曼谛悟思",
+      "category": "lifestyle",
+      "subscribers": 611,
+      "active": false,
+      "desc": "分享禅修、正念冥想与内心觉察思考的中文内容频道。"
+    },
+    {
+      "channel_id": 1369140206,
+      "username": "people_sing",
+      "name": "公民之声",
+      "category": "news",
+      "subscribers": 581,
+      "active": false,
+      "desc": "转发民间维权与公共事件资讯的社会观察类中文频道。"
+    },
+    {
+      "channel_id": 1152236165,
+      "username": "SSPP_zh",
+      "name": "聖伯多祿聖保祿堂 / 香港",
+      "category": "lifestyle",
+      "subscribers": 555,
+      "active": true,
+      "desc": "香港天主教圣伯多禄圣保禄堂的中文堂区通讯公告频道。"
+    },
+    {
+      "channel_id": 1212716536,
+      "username": "reddit_read",
+      "name": "Reddit 英文精选",
+      "category": "reading",
+      "subscribers": 548,
+      "active": false,
+      "desc": "精选Reddit英文社区热门讨论，助力英语学习。"
+    },
+    {
+      "channel_id": 1151095473,
+      "username": "bohaishibei",
+      "name": "博海拾贝",
+      "category": "reading",
+      "subscribers": 547,
+      "active": true,
+      "desc": "知名网络资讯与趣味图文聚合站点博海拾贝的官方频道。"
+    },
+    {
+      "channel_id": 1225884434,
+      "username": "v2ex002",
+      "name": "V2EX 最新最热 亚实时推送",
+      "category": "dev",
+      "subscribers": 506,
+      "active": false,
+      "desc": "定时推送V2EX社区最新与热议话题帖，每两小时更新。"
+    },
+    {
+      "channel_id": 1242178438,
+      "username": "Ruancancom",
+      "name": "软餐 Channel（频道）",
+      "category": "software",
+      "subscribers": 489,
+      "active": true,
+      "desc": "软餐网官方频道，分享移动应用、桌面软件资讯与使用技巧。"
+    },
+    {
+      "channel_id": 2419499803,
+      "username": "hamster_skins",
+      "name": "仓/元书输入法皮肤",
+      "category": "apple",
+      "subscribers": 477,
+      "active": true,
+      "desc": "分享仓输入法与元书输入法自用及移植皮肤资源。"
+    },
+    {
+      "channel_id": 1233346430,
+      "username": "OOFamily",
+      "name": "小歐家族",
+      "category": "finance",
+      "subscribers": 460,
+      "active": false,
+      "desc": "面向股票投资者与交易者的台股盘势分析与交流分享频道。"
+    },
+    {
+      "channel_id": 1436685135,
+      "username": "tingtalk_op",
+      "name": "庭说 - 海贼王 / TingTalk One Piece",
+      "category": "acg",
+      "subscribers": 442,
+      "active": false,
+      "desc": "聚焦动漫《海贼王》剧情解析与相关内容讨论的中文频道。"
+    },
+    {
+      "channel_id": 1839905467,
+      "username": "CitrusAndLilium",
+      "name": "柑橘与百合",
+      "category": "media",
+      "subscribers": 440,
+      "active": true,
+      "desc": "YouTube频道柑橘与百合官方电报，分享文化社会评论。"
+    },
+    {
+      "channel_id": 1239860655,
+      "username": "gonghaobao",
+      "name": "工号51",
+      "category": "news",
+      "subscribers": 440,
+      "active": false,
+      "desc": "关注一线劳动者权益与社会议题的中文自媒体资讯频道。"
+    },
+    {
+      "channel_id": 1355386650,
+      "username": "mnya_tg",
+      "name": "萌芽TG資訊站",
+      "category": "software",
+      "subscribers": 430,
+      "active": false,
+      "desc": "萌芽网站旗下频道，分享Telegram更新资讯与实用技巧。"
+    },
+    {
+      "channel_id": 1464052449,
+      "username": "buluoge",
+      "name": "晓峰部落阁",
+      "category": "tech",
+      "subscribers": 423,
+      "active": false,
+      "desc": "发布斐讯N1固件更新、个人博客文章及科技视频动态通知。"
+    },
+    {
+      "channel_id": 1480644905,
+      "username": "free_stusio",
+      "name": "一个自由的画室(大概)/Channel",
+      "category": "design",
+      "subscribers": 423,
+      "active": false,
+      "desc": "开放式绘画与图像作品展示频道，收录创作者投稿艺术作品。"
+    },
+    {
+      "channel_id": 1282152764,
+      "username": "zhang3meme",
+      "name": "张三botの烂梗研究所",
+      "category": "media",
+      "subscribers": 402,
+      "active": false,
+      "desc": "收集、翻译并考据国内外网络热梗与迷因文化的中文研究频道。"
+    },
+    {
+      "channel_id": 1371398571,
+      "username": "iasut",
+      "name": "联邦新闻",
+      "category": "news",
+      "subscribers": 389,
+      "active": false,
+      "desc": "持续滚动推送海内外主流媒体新闻与热点要闻资讯。"
+    },
+    {
+      "channel_id": 1331886734,
+      "username": "one_green_planet",
+      "name": "动物保护🌎环境保护",
+      "category": "lifestyle",
+      "subscribers": 383,
+      "active": false,
+      "desc": "分享动物保护、生态平衡与绿色环保相关资讯与倡议内容。"
+    },
+    {
+      "channel_id": 3301702281,
+      "username": "PinToIsland_notify",
+      "name": "上岛记通知频道",
+      "category": "apple",
+      "subscribers": 374,
+      "active": false,
+      "desc": "苹果灵动岛效率应用上岛记官方频道，发布更新日志与技巧。"
+    },
+    {
+      "channel_id": 1053885179,
+      "username": "CMilitaryNews",
+      "name": "華文軍事新聞快訊",
+      "category": "news",
+      "subscribers": 354,
+      "active": false,
+      "desc": "专注于中文军事新闻报道、战史资料与军事战略评论分享。"
+    },
+    {
+      "channel_id": 1232173409,
+      "username": "davidsyoutube",
+      "name": "David’s YouTube 频道推荐",
+      "category": "media",
+      "subscribers": 327,
+      "active": false,
+      "desc": "精选并推荐各类优质有趣的国内外油管视频创作者频道。"
+    },
+    {
+      "channel_id": 1386810853,
+      "username": "wangwusi",
+      "name": "王五四再胖三斤二两",
+      "category": "reading",
+      "subscribers": 290,
+      "active": false,
+      "desc": "经作者许可由读者维护的准官方频道，收录王五四时评文章。"
+    },
+    {
+      "channel_id": 1342665820,
+      "username": "the_Wikipedian",
+      "name": "《維基人》官方推播頻道",
+      "category": "reading",
+      "subscribers": 269,
+      "active": false,
+      "desc": "中文维基百科社群自主编撰刊物《維基人》官方推播频道。"
+    },
+    {
+      "channel_id": 1518978971,
+      "username": "jike_read",
+      "name": "即刻精选",
+      "category": "reading",
+      "subscribers": 267,
+      "active": false,
+      "desc": "整理并分享即刻社区精选动态内容与即友交流讨论。"
+    },
+    {
+      "channel_id": 1170271529,
+      "username": "followmii",
+      "name": "花洛米一起去玩耍",
+      "category": "lifestyle",
+      "subscribers": 257,
+      "active": false,
+      "desc": "台湾美食与旅游博主花洛米的官方频道，分享吃喝玩乐攻略。"
+    },
+    {
+      "channel_id": 1182100157,
+      "username": "chinamissionday",
+      "name": "大陆MD/IFS近况播报（非官方）",
+      "category": "gaming",
+      "subscribers": 244,
+      "active": false,
+      "desc": "播报中国大陆Ingress与宝可梦GO线下活动及资讯。"
+    },
+    {
+      "channel_id": 1438921890,
+      "username": "researchmfg",
+      "name": "電子製造工作狂人",
+      "category": "tech",
+      "subscribers": 243,
+      "active": false,
+      "desc": "电子制造工作狂人网站官方频道，分享工艺与硬件工程文章。"
+    },
+    {
+      "channel_id": 3720241972,
+      "username": "green_vps",
+      "name": "GreenCloud绿云补货通知",
+      "category": "cloud",
+      "subscribers": 236,
+      "active": false,
+      "desc": "实时监控并推送绿云主机商优惠活动与服务器补货通知。"
+    },
+    {
+      "channel_id": 1325576321,
+      "username": "hkgraffiticollections",
+      "name": "香城塗鴉作品集🇭🇰Hong Kong Graffiti Collections",
+      "category": "design",
+      "subscribers": 227,
+      "active": false,
+      "desc": "收录香港各地街头涂鸦艺术摄影作品，记录创作时间与地点。"
+    },
+    {
+      "channel_id": 1210916293,
+      "username": "TG_index_news",
+      "name": "TG 公眾索引系統公告",
+      "category": "software",
+      "subscribers": 216,
+      "active": false,
+      "desc": "繁体中文电报公众索引平台官方服务公告与使用说明频道。"
+    },
+    {
+      "channel_id": 1652884110,
+      "username": "ReachMahjongClubHongKong",
+      "name": "日本競技麻將結社（香港） Reach Mah-jong Club HKRMC Arena",
+      "category": "gaming",
+      "subscribers": 208,
+      "active": true,
+      "desc": "香港日本竞技麻将同好会频道，发布社团活动与固定聚会通知。"
+    },
+    {
+      "channel_id": 1129281521,
+      "username": "ingressnj",
+      "name": "Ingress南京",
+      "category": "gaming",
+      "subscribers": 200,
+      "active": false,
+      "desc": "南京Ingress玩家社区，分享本地美食旅游与任务资讯。"
+    },
+    {
+      "channel_id": 1411349192,
+      "username": "fimo_phone",
+      "name": "FIMO胶卷",
+      "category": "lifestyle",
+      "subscribers": 195,
+      "active": false,
+      "desc": "FIMO胶卷相机滤镜赏析与样片分享频道，支持玩家投稿。"
+    },
+    {
+      "channel_id": 1155179487,
+      "username": "actionofgrassmedia",
+      "name": "草根行動媒體",
+      "category": "news",
+      "subscribers": 190,
+      "active": false,
+      "desc": "香港草根行动媒体官方频道，关注本地社区议题与新闻报道。"
+    },
+    {
+      "channel_id": 1572721544,
+      "username": "Wensshan_ed",
+      "name": "戀戀文山情",
+      "category": "lifestyle",
+      "subscribers": 183,
+      "active": false,
+      "desc": "关注台北文山地区新店深坑等地教育资讯与校园动态的频道。"
+    },
+    {
+      "channel_id": 1432635980,
+      "username": "teleplaytw",
+      "name": "戲劇工房電視劇粉絲團",
+      "category": "media",
+      "subscribers": 181,
+      "active": false,
+      "desc": "分享台湾、香港与内地最新电视剧资讯及追剧动态的频道。"
+    },
+    {
+      "channel_id": 1317676878,
+      "username": "Anti996breakprison",
+      "name": "觉醒的码农 策略收集",
+      "category": "dev",
+      "subscribers": 148,
+      "active": false,
+      "desc": "聚焦程序员反996职场维权与工作策略收集的开发者频道。"
+    },
+    {
+      "channel_id": 1600869661,
+      "username": "a_dream_of_red_mansions",
+      "name": "青埂峰下大石头",
+      "category": "reading",
+      "subscribers": 147,
+      "active": false,
+      "desc": "专注古典名著《红楼梦》阅读笔记、研究与内容分享的频道。"
+    },
+    {
+      "channel_id": 1154878746,
+      "username": "MalodySkinCollection",
+      "name": "Malody skin Collection #皮肤收藏",
+      "category": "gaming",
+      "subscribers": 140,
+      "active": false,
+      "desc": "音游Malody皮肤收藏频道，主要收录移动与电脑端皮肤。"
+    },
+    {
+      "channel_id": 2367354837,
+      "username": "CyanFire_D",
+      "name": "青火图书室",
+      "category": "reading",
+      "subscribers": 134,
+      "active": false,
+      "desc": "收录历史社会主义旧刊与报纸文献的电子资料归档频道。"
+    },
+    {
+      "channel_id": 1516319380,
+      "username": "hkcapublicchannel",
+      "name": "HKMSCA香港競技協會",
+      "category": "gaming",
+      "subscribers": 132,
+      "active": false,
+      "desc": "香港竞技协会官方频道，发布麻将与桌游赛事消息及规则科普。"
+    },
+    {
+      "channel_id": 1405530007,
+      "username": "ImproverHealingmusic",
+      "name": "音療覺醒",
+      "category": "lifestyle",
+      "subscribers": 109,
+      "active": false,
+      "desc": "分享深度睡眠、冥想与瑜伽等身心放松心灵音乐的疗愈频道。"
+    },
+    {
+      "channel_id": 1448308045,
+      "username": "dao365",
+      "name": "［中道會］中華民國宣揚道德協進會",
+      "category": "reading",
+      "subscribers": 106,
+      "active": false,
+      "desc": "台湾中华民国宣扬道德协进会频道，分享经典研读与修身讲义。"
+    },
+    {
+      "channel_id": 1459015527,
+      "username": "hanfufollowers",
+      "name": "漢服交流/汉服交流",
+      "category": "lifestyle",
+      "subscribers": 92,
+      "active": false,
+      "desc": "汉服文化与古诗词交流频道，分享传统服饰美图与科普知识。"
+    },
+    {
+      "channel_id": 1352825316,
+      "username": "tingtalk_rm",
+      "name": "庭说 Rick and Morty",
+      "category": "media",
+      "subscribers": 92,
+      "active": false,
+      "desc": "动画剧集瑞克和莫蒂爱好者频道，分享剧集资讯与讨论内容。"
+    },
+    {
+      "channel_id": 1251902345,
+      "username": "islamexchanges0",
+      "name": "伊斯蘭交流",
+      "category": "reading",
+      "subscribers": 89,
+      "active": false,
+      "desc": "汉语与阿拉伯语跨文化交流频道，探讨伊斯兰历史与文化知识。"
+    },
+    {
+      "channel_id": 1259235159,
+      "username": "tgcga",
+      "name": "湖光基督教會",
+      "category": "lifestyle",
+      "subscribers": 87,
+      "active": false,
+      "desc": "台湾湖光基督教会官方频道，推送灵修经文与教会活动信息。"
+    },
+    {
+      "channel_id": 1348662738,
+      "username": "szweather",
+      "name": "深圳天气",
+      "category": "lifestyle",
+      "subscribers": 83,
+      "active": false,
+      "desc": "自动推送深圳市天气预报与气象灾害预警信息的实用生活频道。"
+    },
+    {
+      "channel_id": 1625040476,
+      "username": "nodepanels_channel",
+      "name": "Nodepanels通知频道",
+      "category": "cloud",
+      "subscribers": 81,
+      "active": false,
+      "desc": "服务器监控平台Nodepanels官方通知及公告频道。"
+    },
+    {
+      "channel_id": 1165564267,
+      "username": "appleuserchannel",
+      "name": "Apple 用户频道",
+      "category": "apple",
+      "subscribers": 76,
+      "active": false,
+      "desc": "苹果用户频道，推荐iOS与Mac应用商店实用软件。"
+    },
+    {
+      "channel_id": 1336065641,
+      "username": "tingtalk_nba",
+      "name": "庭说 NBA",
+      "category": "lifestyle",
+      "subscribers": 74,
+      "active": false,
+      "desc": "发布NBA与篮球赛事相关的精选资讯及视频资源。"
+    },
+    {
+      "channel_id": 1218889194,
+      "username": "dlmu_channel",
+      "name": "大连海事大学TG社区公告",
+      "category": "lifestyle",
+      "subscribers": 72,
+      "active": false,
+      "desc": "大连海事大学非官方电报社区公告与校园资讯频道。"
+    },
+    {
+      "channel_id": 1244867354,
+      "username": "nnu_pill",
+      "name": "有国际影响的高水平大学",
+      "category": "lifestyle",
+      "subscribers": 69,
+      "active": false,
+      "desc": "南京师范大学学生社区非官方信息揭示板与投稿频道。"
+    },
+    {
+      "channel_id": 3749901817,
+      "username": "guanya_tg",
+      "name": "Ya资源分享",
+      "category": "media",
+      "subscribers": 68,
+      "active": false,
+      "desc": "分享影视库订阅与电影剧集资源的交流求片频道。"
+    },
+    {
+      "channel_id": 1214740377,
+      "username": "coolapk_saying",
+      "name": "酷安名言收录",
+      "category": "tech",
+      "subscribers": 67,
+      "active": false,
+      "desc": "收录酷安社区编辑语录、历史热梗与趣味动态存档。"
+    },
+    {
+      "channel_id": 4403519468,
+      "username": "CathyRacingNews",
+      "name": "Cathy Racing 新闻社",
+      "category": "news",
+      "subscribers": 66,
+      "active": false,
+      "desc": "报道F1、WEC及MotoGP等国内外赛车赛事资讯。"
+    },
+    {
+      "channel_id": 3874865360,
+      "username": "globalnewsee",
+      "name": "全球新聞集",
+      "category": "news",
+      "subscribers": 66,
+      "active": false,
+      "desc": "聚合台湾与海外媒体繁体中文报道的全球新闻频道。"
+    },
+    {
+      "channel_id": 1383645741,
+      "username": "yysd_tweet",
+      "name": "音游官推更新",
+      "category": "gaming",
+      "subscribers": 66,
+      "active": false,
+      "desc": "自动播报音游厂商、制作人与曲师官方推特更新动态。"
+    },
+    {
+      "channel_id": 2139693659,
+      "username": "kukukuclub",
+      "name": "昨日KU島觀測",
+      "category": "acg",
+      "subscribers": 65,
+      "active": true,
+      "desc": "收集互联网热梗与KU岛匿名版历史帖子的观察频道。"
+    },
+    {
+      "channel_id": 3871245691,
+      "username": "miniyingshi",
+      "name": "迷你影视（MiniYingShi）· 每日精选",
+      "category": "media",
+      "subscribers": 65,
+      "active": true,
+      "desc": "每日精选热门新片与高分佳作的影视推介官方频道。"
+    },
+    {
+      "channel_id": 1277065581,
+      "username": "note_note",
+      "name": "自说自话",
+      "category": "dev",
+      "subscribers": 64,
+      "active": false,
+      "desc": "微软程序员记录计算机技术笔记与日常思考的频道。"
+    },
+    {
+      "channel_id": 1218513468,
+      "username": "pingerbuchang",
+      "name": "平而不常",
+      "category": "lifestyle",
+      "subscribers": 64,
+      "active": false,
+      "desc": "以艺术与学术视角观察记录日常生活的独立媒体项目。"
+    },
+    {
+      "channel_id": 1283043682,
+      "username": "mnyasticker",
+      "name": "萌芽TG貼圖站",
+      "category": "design",
+      "subscribers": 62,
+      "active": false,
+      "desc": "收集萌芽系列网站公开发布的免费电报贴纸资源频道。"
+    },
+    {
+      "channel_id": 1146935156,
+      "username": "CSL_CN_Unofficial",
+      "name": "Paradox 城市与交通模拟游戏新闻台",
+      "category": "gaming",
+      "subscribers": 60,
+      "active": true,
+      "desc": "同步城市与交通模拟游戏新闻及官方预告片的资讯台。"
+    },
+    {
+      "channel_id": 5744719643,
+      "username": "PavuePlayer",
+      "name": "Pavue 官方频道",
+      "category": "apple",
+      "subscribers": 60,
+      "active": true,
+      "desc": "苹果全平台媒体播放器Pavue的版本更新与公告频道。"
+    },
+    {
+      "channel_id": 1278570673,
+      "username": "ArtistModifyAsset",
+      "name": "麻瓜术士的魔法资产",
+      "category": "design",
+      "subscribers": 59,
+      "active": false,
+      "desc": "分享CG美术资产、建模渲染与动画制作技术的频道。"
+    },
+    {
+      "channel_id": 1228651622,
+      "username": "GuangzhouMTR",
+      "name": "号角",
+      "category": "news",
+      "subscribers": 59,
+      "active": false,
+      "desc": "聚合广佛地铁与广东城际轨道交通官方动态的频道。"
+    },
+    {
+      "channel_id": 1162649473,
+      "username": "newworldviafu",
+      "name": "傅Sir的船新世界",
+      "category": "news",
+      "subscribers": 59,
+      "active": false,
+      "desc": "每日精选客观资讯、独立见解与生活趣闻的分享频道。"
+    },
+    {
+      "channel_id": 1236717823,
+      "username": "lslvmc0",
+      "name": "綠色旅虛擬軍事俱樂部",
+      "category": "gaming",
+      "subscribers": 56,
+      "active": false,
+      "desc": "专注武装突袭与模拟飞行等拟真游戏的中文俱乐部。"
+    },
+    {
+      "channel_id": 1281706844,
+      "username": "TencentQQPill",
+      "name": "QQ迷惑行为",
+      "category": "software",
+      "subscribers": 53,
+      "active": false,
+      "desc": "收集并记录腾讯QQ界面错误与异常封号等软件问题。"
+    },
+    {
+      "channel_id": 1447671219,
+      "username": "ClassicalBibliography",
+      "name": "古典文獻學術分享",
+      "category": "reading",
+      "subscribers": 52,
+      "active": false,
+      "desc": "基于去中心化同步技术分享古典文献与学术资料。"
+    },
+    {
+      "channel_id": 1207204379,
+      "username": "macaogcs",
+      "name": "澳門特區政府新聞局--政府新聞頻道",
+      "category": "news",
+      "subscribers": 5782,
+      "active": true,
+      "desc": "澳门特区政府新闻局官方频道，发布澳门政务与社会最新资讯"
+    },
+    {
+      "channel_id": 1308707580,
+      "username": "win58899",
+      "name": "江國中分析師 - 官方頻道",
+      "category": "finance",
+      "subscribers": 5419,
+      "active": false,
+      "desc": "台湾持牌投顾江国中分析师官方频道，分享台股盘势与分析"
+    },
+    {
+      "channel_id": 1191517220,
+      "username": "jiangfengtime",
+      "name": "江峰官方頻道",
+      "category": "media",
+      "subscribers": 5266,
+      "active": false,
+      "desc": "历史与时政评论自媒体江峰时刻官方频道，发布节目与资讯"
+    },
+    {
+      "channel_id": 1327721897,
+      "username": "nonjupas_interview",
+      "name": "Non JUPAS Interview (Description 有填資料連結)",
+      "category": "lifestyle",
+      "subscribers": 5057,
+      "active": false,
+      "desc": "香港非联招大学升学面试资讯交流与同科配对分享频道"
+    },
+    {
+      "channel_id": 1242964601,
+      "username": "hinscheunginformation",
+      "name": "💙張敬軒軒粉資訊頻道🦸‍♂️🎹",
+      "category": "media",
+      "subscribers": 4909,
+      "active": false,
+      "desc": "整理发布歌手张敬轩公开活动、演出行程与媒体报道资讯"
+    },
+    {
+      "channel_id": 1192119562,
+      "username": "lion188",
+      "name": "【獅公傳奇】李永年 - 官方頻道",
+      "category": "finance",
+      "subscribers": 4901,
+      "active": false,
+      "desc": "台湾持牌投顾李永年分析师官方频道，提供台股大盘与个股解析"
+    },
+    {
+      "channel_id": 1646539426,
+      "username": "AestheticcTV",
+      "name": "审美TV",
+      "category": "design",
+      "subscribers": 4398,
+      "active": true,
+      "desc": "专注于视觉审美鉴赏与理性思辨的艺术设计交流频道"
+    },
+    {
+      "channel_id": 1431079055,
+      "username": "wawa3c",
+      "name": "哇哇3C日誌",
+      "category": "tech",
+      "subscribers": 4218,
+      "active": false,
+      "desc": "台湾科技博客频道，每日分享数码网络资讯与限免正版软件"
+    },
+    {
+      "channel_id": 1560941919,
+      "username": "hkartists",
+      "name": "香港藝人telegram fans group 一覽",
+      "category": "media",
+      "subscribers": 4070,
+      "active": false,
+      "desc": "整理汇总香港各艺人及组合的官方与粉丝群组资讯索引"
+    },
+    {
+      "channel_id": 1248533314,
+      "username": "daren888",
+      "name": "陳昆仁分析師 仁者無敵",
+      "category": "finance",
+      "subscribers": 3889,
+      "active": true,
+      "desc": "台湾持牌投顾陈昆仁分析师官方频道，分享台股趋势与研究"
+    },
+    {
+      "channel_id": 1176143382,
+      "username": "policr_changelog",
+      "name": "POLICR · 更新通知",
+      "category": "software",
+      "subscribers": 3635,
+      "active": false,
+      "desc": "开源群组反垃圾验证机器人功能更新与官方通知频道"
+    },
+    {
+      "channel_id": 1561741487,
+      "username": "hax_seats",
+      "name": "DCI & Hax & Vc 库存监控",
+      "category": "cloud",
+      "subscribers": 3594,
+      "active": false,
+      "desc": "实时监控多家免费云服务器平台最新库存状态通知频道"
+    },
+    {
+      "channel_id": 2611072517,
+      "username": "crypto_tw_AAz",
+      "name": "鏈上觀察站",
+      "category": "web3",
+      "subscribers": 3526,
+      "active": true,
+      "desc": "聚焦加密市场链上资金流向、市场结构与周期趋势分析"
+    },
+    {
+      "channel_id": 1263904012,
+      "username": "queen88598",
+      "name": "李蜀芳股市全芳位",
+      "category": "finance",
+      "subscribers": 3429,
+      "active": false,
+      "desc": "台湾资深股市分析师李蜀芳官方频道，分享盘势与选股教学"
+    },
+    {
+      "channel_id": 1204728050,
+      "username": "cnanewstw",
+      "name": "中央社",
+      "category": "news",
+      "subscribers": 3405,
+      "active": false,
+      "desc": "台湾中央通讯社官方频道，即时播报岛内外重点新闻资讯"
+    },
+    {
+      "channel_id": 1902831674,
+      "username": "DFMLMlib",
+      "name": "东风-马列毛文献资料库",
+      "category": "reading",
+      "subscribers": 3334,
+      "active": false,
+      "desc": "收录与整理马克思主义、列宁主义及毛泽东相关文献资料"
+    },
+    {
+      "channel_id": 1426530988,
+      "username": "cr881903",
+      "name": "商業電台 881903 即時新聞",
+      "category": "news",
+      "subscribers": 3239,
+      "active": true,
+      "desc": "定时推送香港商业电台最新即时新闻与本地社会资讯"
+    },
+    {
+      "channel_id": 1362523132,
+      "username": "QQBook",
+      "name": "银河书苑",
+      "category": "reading",
+      "subscribers": 3047,
+      "active": false,
+      "desc": "中文电子书资源分享频道，提供多种格式的优质图书资源"
+    },
+    {
+      "channel_id": 1192800135,
+      "username": "hkjobboard",
+      "name": "職位空缺．招聘廣告．搵工．Full Time．Part Time．Freelance",
+      "category": "lifestyle",
+      "subscribers": 3032,
+      "active": false,
+      "desc": "汇集香港全职、兼职及自由工作等最新招聘与求职资讯"
+    },
+    {
+      "channel_id": 1883434459,
+      "username": "collectivehk",
+      "name": "集誌社 The Collective HK",
+      "category": "news",
+      "subscribers": 2869,
+      "active": true,
+      "desc": "香港独立新闻媒体集志社官方频道，聚焦公共议题深度报道"
+    },
+    {
+      "channel_id": 1195787759,
+      "username": "BlackCatNightWatcher",
+      "name": "守夜的黑貓",
+      "category": "news",
+      "subscribers": 2630,
+      "active": false,
+      "desc": "海外时事评论与技术分析频道，关注劳工运动与社会议题。"
+    },
+    {
+      "channel_id": 1251543220,
+      "username": "TDMMacaunews",
+      "name": "TDM澳廣視新聞",
+      "category": "news",
+      "subscribers": 2570,
+      "active": true,
+      "desc": "澳门广播电视官方新闻频道，推送即时新闻与精选节目资讯。"
+    },
+    {
+      "channel_id": 1140046030,
+      "username": "acgnxtorrent",
+      "name": "AcgnX Torrent Announcement 末日動漫資源庫 官方公告頻道",
+      "category": "acg",
+      "subscribers": 2529,
+      "active": false,
+      "desc": "末日动漫资源库官方公告频道，发布站点动态与维护通知。"
+    },
+    {
+      "channel_id": 1061656395,
+      "username": "snipaste",
+      "name": "Snipaste 通知",
+      "category": "software",
+      "subscribers": 2430,
+      "active": false,
+      "desc": "截图工具Snipaste官方频道，发布版本更新通知。"
+    },
+    {
+      "channel_id": 1149100868,
+      "username": "padhk_channel",
+      "name": "真·Pad 24小時谷附屬頻道",
+      "category": "gaming",
+      "subscribers": 2290,
+      "active": true,
+      "desc": "香港智龙迷城玩家社区附属频道，分享游戏攻略与资讯。"
+    },
+    {
+      "channel_id": 1353104823,
+      "username": "toc_as",
+      "name": "綠洲-6st Ann",
+      "category": "acg",
+      "subscribers": 2178,
+      "active": false,
+      "desc": "面向动漫爱好者的无广告纯享频道，分享动画相关资讯。"
+    },
+    {
+      "channel_id": 1206922499,
+      "username": "EdnTGChannel",
+      "name": "經濟日報",
+      "category": "finance",
+      "subscribers": 2057,
+      "active": false,
+      "desc": "台湾经济日报官方频道，推送全球财经、产业与股市资讯。"
+    },
+    {
+      "channel_id": 1875424228,
+      "username": "Road2freelancer",
+      "name": "超级个体自由职业者",
+      "category": "lifestyle",
+      "subscribers": 1856,
+      "active": false,
+      "desc": "聚焦自由职业与数字游民生活，分享远程工作与个体经验。"
+    },
+    {
+      "channel_id": 3137715562,
+      "username": "TgtoDriveUpdate",
+      "name": "TgtoDrive更新",
+      "category": "software",
+      "subscribers": 1852,
+      "active": true,
+      "desc": "网盘转存工具TgtoDrive更新频道，发布版本动态。"
+    },
+    {
+      "channel_id": 1349940223,
+      "username": "PTCG_Ruling_Quiz",
+      "name": "中文版PTCG判例問答",
+      "category": "gaming",
+      "subscribers": 1654,
+      "active": false,
+      "desc": "宝可梦集换式卡牌中文判例问答频道，解析规则裁定。"
+    },
+    {
+      "channel_id": 1316843660,
+      "username": "english_ig",
+      "name": "【看ig學英文】用功學習區",
+      "category": "reading",
+      "subscribers": 1581,
+      "active": false,
+      "desc": "分享英语考题解析、语法教学与学习模板的读书区频道"
+    },
+    {
+      "channel_id": 1354752375,
+      "username": "CFantasy_Library",
+      "name": "天道圖書館",
+      "category": "reading",
+      "subscribers": 1512,
+      "active": false,
+      "desc": "玄幻小说群组推书频道，转帖群友书评与小说推荐文章"
+    },
+    {
+      "channel_id": 1257681135,
+      "username": "ASOUL_Updates",
+      "name": "A-SOUL推送",
+      "category": "acg",
+      "subscribers": 1371,
+      "active": false,
+      "desc": "虚拟偶像A-SOUL动态更新监测与归档检索频道"
+    },
+    {
+      "channel_id": 1388937036,
+      "username": "eaglewealth",
+      "name": "陳唯泰-跟著我擇機入市（頻道）",
+      "category": "finance",
+      "subscribers": 1347,
+      "active": false,
+      "desc": "台湾合格证券分析师与专栏作家频道，分享股市投资分析"
+    },
+    {
+      "channel_id": 1927953890,
+      "username": "tgjiantizi",
+      "name": "简体字",
+      "category": "software",
+      "subscribers": 1246,
+      "active": false,
+      "desc": "电报简体字语言包维护组频道，第一时间推送语言包更新信息"
+    },
+    {
+      "channel_id": 1443191032,
+      "username": "Customize_Captcha",
+      "name": "自訂型入群驗證🤖公告頻道",
+      "category": "software",
+      "subscribers": 1201,
+      "active": false,
+      "desc": "自定义群组入群验证机器人官方功能更新与公告频道"
+    },
+    {
+      "channel_id": 1592725255,
+      "username": "nana7mi_official",
+      "name": "七海Nana7mi",
+      "category": "acg",
+      "subscribers": 1187,
+      "active": true,
+      "desc": "虚拟艺人七海动态资讯与精彩内容归档分享频道"
+    },
+    {
+      "channel_id": 1560632911,
+      "username": "sw_com2us",
+      "name": "魔靈召喚官方頻道",
+      "category": "gaming",
+      "subscribers": 1135,
+      "active": true,
+      "desc": "手游魔灵召唤官方频道，发布版本更新与比赛相关资讯"
+    },
+    {
+      "channel_id": 1796305379,
+      "username": "record_history",
+      "name": "老照片",
+      "category": "media",
+      "subscribers": 1107,
+      "active": false,
+      "desc": "搬运微博老照片bot账号的历史影像与老照片分享频道"
+    },
+    {
+      "channel_id": 1827701088,
+      "username": "High_School_Tutorial",
+      "name": "高中资料の储存库",
+      "category": "reading",
+      "subscribers": 1106,
+      "active": false,
+      "desc": "整理并分享高中各科学习参考资料与备考资源的频道"
+    },
+    {
+      "channel_id": 1207746636,
+      "username": "HongKongTyphoon",
+      "name": "風雨時刻 Stormy HK",
+      "category": "news",
+      "subscribers": 1072,
+      "active": false,
+      "desc": "发布香港实时天气变化与台风气象消息的资讯频道"
+    },
+    {
+      "channel_id": 1265986684,
+      "username": "yfrd888",
+      "name": "元大期貨",
+      "category": "finance",
+      "subscribers": 1033,
+      "active": false,
+      "desc": "台湾持牌期货商元大期货股份有限公司官方资讯频道"
+    },
+    {
+      "channel_id": 1440201814,
+      "username": "LiangRichers",
+      "name": "阿霞就是要你賺大錢",
+      "category": "finance",
+      "subscribers": 868,
+      "active": false,
+      "desc": "台湾君安投顾梁碧霞财经频道，分享最新财经解读与股市动态。"
+    },
+    {
+      "channel_id": 1180355706,
+      "username": "trend168",
+      "name": "郭憲政 - 官方頻道",
+      "category": "finance",
+      "subscribers": 857,
+      "active": false,
+      "desc": "启发投顾分析师郭宪政官方频道，分享台股趋势与投资分析。"
+    },
+    {
+      "channel_id": 1185957962,
+      "username": "lrccc",
+      "name": "Lr修圖資源",
+      "category": "design",
+      "subscribers": 856,
+      "active": false,
+      "desc": "分享摄影后期修图软件预设、滤镜、插件资源与调色风格探讨。"
+    },
+    {
+      "channel_id": 1218535377,
+      "username": "learn_ja",
+      "name": "日語學習資源導航頻道",
+      "category": "reading",
+      "subscribers": 848,
+      "active": false,
+      "desc": "分享实用日语学习资料，并提供相关学习群组与频道导航。"
+    },
+    {
+      "channel_id": 1173540276,
+      "username": "marbo777",
+      "name": "戰情中心 陳子榕",
+      "category": "finance",
+      "subscribers": 839,
+      "active": false,
+      "desc": "万宝投顾陈子榕分析师频道，分享产业透视与筹码金流追踪。"
+    },
+    {
+      "channel_id": 1179220566,
+      "username": "awesometrans_zh",
+      "name": "🏳️‍⚧️ awesometrans 中文",
+      "category": "lifestyle",
+      "subscribers": 833,
+      "active": false,
+      "desc": "跨性别中文开源资源频道，汇总相关知识文档与社群资讯。"
+    },
+    {
+      "channel_id": 1341112901,
+      "username": "collectpainting",
+      "name": "画作收藏",
+      "category": "design",
+      "subscribers": 767,
+      "active": false,
+      "desc": "个人艺术审美与画作收藏备份频道，不定期分享各类绘画作品。"
+    },
+    {
+      "channel_id": 1125407129,
+      "username": "setnews2020",
+      "name": "三立新聞網官方頻道",
+      "category": "news",
+      "subscribers": 734,
+      "active": false,
+      "desc": "台湾三立新闻网官方频道，每日推送重要新闻与时事动态。"
+    },
+    {
+      "channel_id": 1289320511,
+      "username": "xiaomupublic",
+      "name": "小木談天 公告頻道",
+      "category": "media",
+      "subscribers": 732,
+      "active": false,
+      "desc": "时事评论自媒体小木谈天公告频道，发布最新节目视频与动态。"
+    },
+    {
+      "channel_id": 1412952596,
+      "username": "startuplatte",
+      "name": "創新拿鐵",
+      "category": "media",
+      "subscribers": 691,
+      "active": false,
+      "desc": "王文华创办的商业网络媒体，深入解析国际创新与创业案例。"
+    },
+    {
+      "channel_id": 1413784996,
+      "username": "qwave168",
+      "name": "林國寶 - 官方頻道",
+      "category": "finance",
+      "subscribers": 656,
+      "active": false,
+      "desc": "启发投顾林国宝分析师频道，分享台股波浪理论与盘势解析。"
+    },
+    {
+      "channel_id": 1255498178,
+      "username": "rich948",
+      "name": "楊育華分析師",
+      "category": "finance",
+      "subscribers": 652,
+      "active": false,
+      "desc": "摩尔投顾杨育华分析师频道，提供台股行情解析与投资观察。"
+    },
+    {
+      "channel_id": 3902982302,
+      "username": "road852",
+      "name": "Hong Kong Live Traffic 即時交通消息",
+      "category": "news",
+      "subscribers": 528,
+      "active": false,
+      "desc": "香港实时路面交通、公共交通与突发事故资讯播报"
+    },
+    {
+      "channel_id": 1400675941,
+      "username": "jupas_interview",
+      "name": "JUPAS Interview Channel (Description 有填資料連結)",
+      "category": "lifestyle",
+      "subscribers": 505,
+      "active": false,
+      "desc": "香港大学联招面试经验分享与同科同学交流配对频道"
+    },
+    {
+      "channel_id": 1268987159,
+      "username": "my_story_time",
+      "name": "故事会",
+      "category": "reading",
+      "subscribers": 493,
+      "active": false,
+      "desc": "分享普通人生活故事与人生经历的文字讲述频道"
+    },
+    {
+      "channel_id": 1118577348,
+      "username": "weatherAlert",
+      "name": "WIEN 广东预警速报",
+      "category": "news",
+      "subscribers": 487,
+      "active": false,
+      "desc": "自动推送广东各地气象预警信号官方详细报文"
+    },
+    {
+      "channel_id": 1271191348,
+      "username": "classical_chinese",
+      "name": "Telegram - 文言翻譯",
+      "category": "software",
+      "subscribers": 480,
+      "active": false,
+      "desc": "提供并维护电报客户端文言文翻译语言包的频道"
+    },
+    {
+      "channel_id": 1183898492,
+      "username": "weibotan",
+      "name": "微博谈",
+      "category": "news",
+      "subscribers": 428,
+      "active": false,
+      "desc": "每周定期汇总整理微博热门言论与社会资讯精选"
+    },
+    {
+      "channel_id": 1178418932,
+      "username": "church611",
+      "name": "611靈糧堂",
+      "category": "lifestyle",
+      "subscribers": 409,
+      "active": false,
+      "desc": "香港灵粮堂教会最新聚会与活动资讯发布频道"
+    },
+    {
+      "channel_id": 2825760655,
+      "username": "a948794879487",
+      "name": "友善迷因群",
+      "category": "media",
+      "subscribers": 406,
+      "active": false,
+      "desc": "分享搞笑梗图与趣味迷因的非政治向娱乐频道"
+    },
+    {
+      "channel_id": 1367172513,
+      "username": "chanzhongshuochan",
+      "name": "缠中说禅",
+      "category": "finance",
+      "subscribers": 336,
+      "active": false,
+      "desc": "分享缠中说禅原文资料与缠论投资分析交流频道"
     }
   ]
 }
