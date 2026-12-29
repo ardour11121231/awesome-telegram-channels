@@ -4,7 +4,7 @@
 
 > 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **36** 个）· 更新于 `2026-12-29`
 
-免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

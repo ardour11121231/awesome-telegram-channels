@@ -8,7 +8,7 @@
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
 [![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--29-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,249+ 中文公开频道与近 7 天全文搜索）
+Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,711+ 中文公开频道与近 7 天全文搜索）
 
 </div>
 
@@ -19,7 +19,7 @@ Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](http
 <a id="主题目录"></a>
 ## 🗂 主题目录
 
-共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **387** 个）
+共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **388** 个）
 
 | 分类 | 数量 | 涵盖方向 |
 | :--- | :---: | :--- |

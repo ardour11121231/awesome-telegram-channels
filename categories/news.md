@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **45** 个）· 更新于 `2026-12-29`
+> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **46** 个）· 更新于 `2026-12-29`
 
-免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -61,7 +61,7 @@
 | **推特资讯推送** | [@tweet_push](https://t.me/tweet_push) | 5,363 | ⚪ 存档 | 实时推送主流中文媒体推特账号的国际与时事新闻 |
 | **The News Lens 關鍵評論網** | [@thenewslens](https://t.me/thenewslens) | 5,345 | ⚪ 存档 | 聚焦两岸三地与国际时事的多元观点深度新闻媒体 |
 | **端傳媒 Initium Media** | [@the_InitiumMedia](https://t.me/the_InitiumMedia) | 5,153 | ⚪ 存档 | 自动抓取并推送端传媒RSS深度报道与评论文章 |
-| **中文維基新聞廣播** | [@wikinews_zh_broadcast](https://t.me/wikinews_zh_broadcast) | 5,143 | ⚪ 存档 | 中文维基新闻社区中立新闻广播 |
+| **中文維基新聞廣播** | [@wikinews_zh_broadcast](https://t.me/wikinews_zh_broadcast) | 5,143 | 🟢 活跃 | 中文维基新闻社区中立新闻广播 |
 | **韩国中央日报/朝鲜日报 RSS** | [@korea_rss](https://t.me/korea_rss) | 5,115 | 🟢 活跃 | 韩国主流媒体中文版 RSS 全文订阅更新 |
 | **后续 APP｜热点事件追踪** | [@HouXuApp](https://t.me/HouXuApp) | 4,984 | ⚪ 存档 | 持续追踪社会热点事件的后续进展与时间线 |
 | **報導者 The Reporter** | [@tw_reporter_org](https://t.me/tw_reporter_org) | 4,841 | ⚪ 存档 | 台湾非营利深度调查媒体报道者官方新闻推送频道 |

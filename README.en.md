@@ -8,7 +8,7 @@
 [![Categories](https://img.shields.io/badge/Categories-16-6366f1?style=for-the-badge)](#categories)
 [![Updated](https://img.shields.io/badge/Updated-2026--12--29-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Telegram channel search & no-login web directory: [channels.closetg.cc](https://channels.closetg.cc/) (browse & full-text search 98,249+ public Chinese channels)
+Telegram channel search & no-login web directory: [channels.closetg.cc](https://channels.closetg.cc/) (browse & full-text search 98,711+ public Chinese channels)
 
 </div>
 

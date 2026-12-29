@@ -1,5 +1,5 @@
 {
-  "total_indexed": 98249,
+  "total_indexed": 98711,
   "updated_at": "2026-12-29",
   "categories": [
     {
@@ -617,7 +617,7 @@
       "name": "中文維基新聞廣播",
       "category": "news",
       "subscribers": 5143,
-      "active": false,
+      "active": true,
       "desc": "中文维基新闻社区中立新闻广播"
     },
     {

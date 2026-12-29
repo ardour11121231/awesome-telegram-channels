@@ -8,7 +8,7 @@
 [![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-16%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)
 [![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--29-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https://channels.closetg.cc/)（收錄 98,249+ 中文公開頻道與近 7 天全文搜尋）
+Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https://channels.closetg.cc/)（收錄 98,711+ 中文公開頻道與近 7 天全文搜尋）
 
 </div>
 
@@ -19,7 +19,7 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 <a id="主題目錄"></a>
 ## 🗂 主題目錄
 
-共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **387** 個）
+共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **388** 個）
 
 | 分類 | 數量 | 涵蓋方向 |
 | :--- | :---: | :--- |

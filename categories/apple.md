@@ -4,7 +4,7 @@
 
 > iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **20** 个）· 更新于 `2026-12-29`
 
-免登录搜索全部 98,249+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
