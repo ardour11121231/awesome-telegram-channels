@@ -1,5 +1,5 @@
 {
-  "total_indexed": 99474,
+  "total_indexed": 99637,
   "updated_at": "2026-12-30",
   "categories": [
     {
@@ -158,7 +158,7 @@
       "name": "AI Copilot",
       "category": "ai",
       "subscribers": 10538,
-      "active": true,
+      "active": false,
       "desc": "非营利中文 AI 资讯与开源模型动态频道"
     },
     {
@@ -302,7 +302,7 @@
       "name": "Scriptable 教学",
       "category": "dev",
       "subscribers": 11108,
-      "active": true,
+      "active": false,
       "desc": "分享 iOS JavaScript 自动化组件 Scriptable 教程"
     },
     {
@@ -716,7 +716,7 @@
       "name": "小声逼逼｜Apple 生态挖宝",
       "category": "apple",
       "subscribers": 40280,
-      "active": false,
+      "active": true,
       "desc": "发掘 Apple TV / iOS / macOS 实用好软与影音玩法"
     },
     {
@@ -725,7 +725,7 @@
       "name": "Apple Nuts",
       "category": "apple",
       "subscribers": 36057,
-      "active": true,
+      "active": false,
       "desc": "专注 Apple 生态资讯、系统动态与使用技巧"
     },
     {
@@ -734,7 +734,7 @@
       "name": "iBeta 尝鲜派",
       "category": "apple",
       "subscribers": 13353,
-      "active": true,
+      "active": false,
       "desc": "追踪 iOS / macOS / iPadOS 测试版更新与尝鲜资讯"
     },
     {
@@ -2147,7 +2147,7 @@
       "name": "未响 FutureEcho｜无损音乐",
       "category": "acg",
       "subscribers": 6671,
-      "active": true,
+      "active": false,
       "desc": "无损音乐点播与曲库更新官方公告频道"
     },
     {
@@ -2246,7 +2246,7 @@
       "name": "ALL About RSS",
       "category": "lifestyle",
       "subscribers": 9527,
-      "active": true,
+      "active": false,
       "desc": "聚焦 RSS 阅读器、自建方案、优质订阅源与使用指南"
     },
     {
@@ -2660,7 +2660,7 @@
       "name": "uz影视",
       "category": "software",
       "subscribers": 21499,
-      "active": true,
+      "active": false,
       "desc": "跨平台追剧与电视直播播放器uz影视的官方动态发布频道。"
     },
     {
@@ -3101,7 +3101,7 @@
       "name": "365快讯",
       "category": "news",
       "subscribers": 9579,
-      "active": true,
+      "active": false,
       "desc": "快速推送全球突发新闻与AI科技领域热点资讯"
     },
     {
@@ -3398,7 +3398,7 @@
       "name": "FT中文网 全文 实时推送",
       "category": "finance",
       "subscribers": 7188,
-      "active": false,
+      "active": true,
       "desc": "英国金融时报FT中文网财经与商业报道全文实时推送"
     },
     {
@@ -7313,7 +7313,7 @@
       "name": "酷儿影视前哨站",
       "category": "media",
       "subscribers": 183,
-      "active": true,
+      "active": false,
       "desc": "发布酷儿题材影视新片预告、流媒体上新与国际影展资讯。"
     },
     {
@@ -7349,7 +7349,7 @@
       "name": "果铺知道",
       "category": "apple",
       "subscribers": 166,
-      "active": true,
+      "active": false,
       "desc": "追踪全球苹果零售店新店开业、翻新动态与活动信息。"
     },
     {
@@ -8645,7 +8645,7 @@
       "name": "Loon Tutorial",
       "category": "apple",
       "subscribers": 3494,
-      "active": true,
+      "active": false,
       "desc": "iOS 网络工具 Loon 配置教程与实用技巧分享频道"
     },
     {
@@ -8789,7 +8789,7 @@
       "name": "Qure News",
       "category": "design",
       "subscribers": 2512,
-      "active": true,
+      "active": false,
       "desc": "开源网络规则工具图标套件 Qure 更新发布频道"
     },
     {
@@ -10184,7 +10184,7 @@
       "name": "LT國際後援會Channel",
       "category": "media",
       "subscribers": 808,
-      "active": true,
+      "active": false,
       "desc": "香港女团Lolly Talk资讯公告与节目访谈归档频道。"
     },
     {
