@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ardour11121231/closetg-channels",
+  "title": "CloseTG Channels",
+  "description": "Zero-auth remote MCP server for searching 98,000+ public Chinese Telegram channels and recent posts.",
+  "repository": {
+    "url": "https://github.com/ardour11121231/awesome-telegram-channels",
+    "source": "github"
+  },
+  "version": "0.6.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://channels.closetg.cc/mcp"
+    }
+  ]
+}
