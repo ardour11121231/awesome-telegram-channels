@@ -14,6 +14,8 @@ AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llm
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ardour11121231-awesome-telegram-channels-be68c10f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ardour11121231-awesome-telegram-channels-be68c10f)
+
 > 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理，附每个频道 `@username` 直连。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。
 
 ---

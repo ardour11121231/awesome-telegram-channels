@@ -12,6 +12,8 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ardour11121231-awesome-telegram-channels-be68c10f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ardour11121231-awesome-telegram-channels-be68c10f)
+
 > 收錄人工核驗、內容乾淨的中文 Telegram 公開頻道，按 16 個主題整理，每條直連 `@username`。GitHub Actions 每日同步訂閱數與活躍狀態，失效或違規頻道自動下架。
 
 ---
