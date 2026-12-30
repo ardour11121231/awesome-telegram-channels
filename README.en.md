@@ -12,6 +12,8 @@ Telegram channel search & no-login web directory: [channels.closetg.cc](https://
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ardour11121231-awesome-telegram-channels-be68c10f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ardour11121231-awesome-telegram-channels-be68c10f)
+
 A clean, human-curated, daily-verified directory of **1265** high-signal Chinese Telegram channels across **16** categories. Subscriber counts and availability are refreshed daily via GitHub Actions.
 
 <a id="categories"></a>
