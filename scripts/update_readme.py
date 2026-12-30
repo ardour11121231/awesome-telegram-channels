@@ -152,12 +152,37 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
         f"[![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-{len(channels)}%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)",
         f"[![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-{len(categories)}%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)",
         f"[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
+        "[![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)",
+        "[![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)",
         "",
-        f"Telegram 搜索 / 电报频道免登录网页检索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（覆盖 {total_indexed:,}+ 中文公开频道与近 7 天全文搜索）",
+        f"免登录网页检索 98,000+ 中文 Telegram 频道与近 7 天全文：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`]({SITE_URL}/llms.txt)",
         "",
         "</div>",
         "",
-        "> 收录人工核验、内容干净的中文 Telegram 公开频道，按 16 个主题整理，附每个频道 `@username` 直连。GitHub Actions 每日同步订阅数与活跃状态，失效或违规频道自动下架。",
+        "> 兼具 **免鉴权 Telegram Remote MCP Server + Agent Skill** 与 **1,265 个精选干净中文频道日更目录**。无需 Telegram 账号或 API Key，可直接供 Claude / Cursor / AI Agent 检索 98,000+ 中文频道与近 7 天公开消息，也可直接点击下方频道名免登录网页直看。",
+        "",
+        '<a id="mcp-quickstart"></a>',
+        "## ⚡ 10 秒接入 AI Agent（零鉴权 Remote MCP & Skill）",
+        "",
+        f"- **Remote MCP Endpoint（Streamable HTTP）**：`{SITE_URL}/mcp`（官方 MCP Registry：`io.github.ardour11121231/closetg-channels`，免费免 Key）",
+        "- **Claude Code 一行接入**：`claude mcp add --transport http closetg-channels https://channels.closetg.cc/mcp`",
+        "- **Agent Skill 直接安装**：见仓内 [`skills/closetg-channels/SKILL.md`](skills/closetg-channels/SKILL.md)（兼容 Claude Code / Cursor / Codex / Antigravity）",
+        "",
+        "```json",
+        '{',
+        '  "mcpServers": {',
+        '    "closetg-channels": {',
+        f'      "url": "{SITE_URL}/mcp"',
+        '    }',
+        '  }',
+        '}',
+        "```",
+        "",
+        "| MCP Tool | 说明 | 对应纯文本 / JSON 接口 |",
+        "| :--- | :--- | :--- |",
+        f"| `search_channels` | 全文检索 {total_indexed:,}+ 中文频道与近 7 天消息 | [`/?q=AI`]({SITE_URL}/?q=AI) |",
+        f"| `get_channel` | 读取指定频道元数据与最新 30 条正文 | [`/c/{{username}}.md`]({SITE_URL}/c/appmew.md) · `.json` |",
+        f"| `list_topic_channels` | 按 32 个主题浏览高活频道（不传参数列全部分类） | [`/topic/ai.md`]({SITE_URL}/topic/ai.md) · [`/top.md`]({SITE_URL}/top.md) |",
         "",
         "---",
         "",
@@ -193,8 +218,9 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
     cat_names = {c["id"]: f'{c["icon"]} {c["name"]}' for c in categories}
     for ch in top_all:
         tg_url = f'https://t.me/{ch["username"]}'
+        web_url = f'{SITE_URL}/c/{ch["username"]}'
         lines.append(
-            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(ch["desc"])} |'
+            f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(ch["desc"])} |'
         )
 
     for cat in categories:
@@ -218,9 +244,10 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
         shown = items[:README_PER_CAT_LIMIT]
         for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
+            web_url = f'{SITE_URL}/c/{ch["username"]}'
             badge = "🟢 活跃" if ch.get("active", True) else "⚪ 存档"
             lines.append(
-                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
+                f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
             )
         if len(items) > README_PER_CAT_LIMIT:
             lines.append("")
@@ -281,12 +308,30 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
         f"[![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-{len(channels)}%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)",
         f"[![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-{len(categories)}%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)",
         f"[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
+        "[![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)",
+        "[![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)",
         "",
-        f"Telegram 頻道搜尋 / 免登入網頁版檢索：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/)（收錄 {total_indexed:,}+ 中文公開頻道與近 7 天全文搜尋）",
+        f"免登入網頁檢索 {total_indexed:,}+ 中文 Telegram 頻道與近 7 天全文：[{SITE_URL.removeprefix('https://')}]({SITE_URL}/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`]({SITE_URL}/llms.txt)",
         "",
         "</div>",
         "",
-        "> 收錄人工核驗、內容乾淨的中文 Telegram 公開頻道，按 16 個主題整理，每條直連 `@username`。GitHub Actions 每日同步訂閱數與活躍狀態，失效或違規頻道自動下架。",
+        "> 兼具 **免鑑權 Telegram Remote MCP Server + Agent Skill** 與 **1,265 個精選乾淨中文頻道日更目錄**。無需 Telegram 帳號或 API Key，可直接給 Claude / Cursor / AI Agent 檢索 98,000+ 中文頻道與近 7 天公開訊息；點擊頻道名即可免登入網頁直看。",
+        "",
+        '<a id="mcp-quickstart"></a>',
+        "## ⚡ 10 秒接入 AI Agent（零鑑權 Remote MCP & Skill）",
+        "",
+        f"- **Remote MCP Endpoint**：`{SITE_URL}/mcp`（Claude Code：`claude mcp add --transport http closetg-channels {SITE_URL}/mcp`）",
+        "- **Agent Skill**：[`skills/closetg-channels/SKILL.md`](skills/closetg-channels/SKILL.md)",
+        "",
+        "```json",
+        '{',
+        '  "mcpServers": {',
+        '    "closetg-channels": {',
+        f'      "url": "{SITE_URL}/mcp"',
+        '    }',
+        '  }',
+        '}',
+        "```",
         "",
         "---",
         "",
@@ -322,8 +367,9 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
     cat_names = {c["id"]: f'{c["icon"]} {to_hant(c["name"])}' for c in categories}
     for ch in top_all:
         tg_url = f'https://t.me/{ch["username"]}'
+        web_url = f'{SITE_URL}/c/{ch["username"]}'
         lines.append(
-            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(to_hant(ch["desc"]))} |'
+            f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {cat_names[ch["category"]]} | {fmt_subs(ch["subscribers"])} | {esc(to_hant(ch["desc"]))} |'
         )
 
     for cat in categories:
@@ -347,9 +393,10 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
         shown = items[:README_PER_CAT_LIMIT]
         for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
+            web_url = f'{SITE_URL}/c/{ch["username"]}'
             badge = "🟢 活躍" if ch.get("active", True) else "⚪ 存檔"
             lines.append(
-                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(to_hant(ch["desc"]))} |'
+                f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(to_hant(ch["desc"]))} |'
             )
         if len(items) > README_PER_CAT_LIMIT:
             lines.append("")
@@ -405,12 +452,37 @@ def render_en(payload: dict[str, Any], today: str) -> str:
         f"[![Curated](https://img.shields.io/badge/Curated-{len(channels)}%20Channels-16a34a?style=for-the-badge)](#categories)",
         f"[![Categories](https://img.shields.io/badge/Categories-{len(categories)}-6366f1?style=for-the-badge)](#categories)",
         f"[![Updated](https://img.shields.io/badge/Updated-{today.replace('-', '--')}-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)",
+        "[![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)",
+        "[![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)",
         "",
-        f"Telegram channel search & no-login web directory: [{SITE_URL.removeprefix('https://')}]({SITE_URL}/) (browse & full-text search {total_indexed:,}+ public Chinese channels)",
+        f"Zero-auth Remote MCP Server & no-login web search for {total_indexed:,}+ public Chinese Telegram channels: [{SITE_URL.removeprefix('https://')}]({SITE_URL}/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`]({SITE_URL}/llms.txt)",
         "",
         "</div>",
         "",
-        f"A clean, human-curated, daily-verified directory of **{len(channels)}** high-signal Chinese Telegram channels across **{len(categories)}** categories. Subscriber counts and availability are refreshed daily via GitHub Actions.",
+        f"Combines a **zero-auth Streamable HTTP MCP Server + installable Agent Skill** (`{total_indexed:,}+` indexed channels & 7-day full-text search, no Telegram account or API key needed) with a daily-verified directory of **{len(channels)}** clean Chinese Telegram channels across **{len(categories)}** categories.",
+        "",
+        '<a id="mcp-quickstart"></a>',
+        "## ⚡ 10-Second MCP & Agent Skill Setup",
+        "",
+        f"- **Remote MCP Endpoint**: `{SITE_URL}/mcp` (Official MCP Registry: `io.github.ardour11121231/closetg-channels`)",
+        f"- **Claude Code**: `claude mcp add --transport http closetg-channels {SITE_URL}/mcp`",
+        "- **Agent Skill**: [`skills/closetg-channels/SKILL.md`](skills/closetg-channels/SKILL.md) (works with Claude Code, Cursor, Codex, Antigravity)",
+        "",
+        "```json",
+        '{',
+        '  "mcpServers": {',
+        '    "closetg-channels": {',
+        f'      "url": "{SITE_URL}/mcp"',
+        '    }',
+        '  }',
+        '}',
+        "```",
+        "",
+        "| MCP Tool | Description | Plain HTTP / Markdown View |",
+        "| :--- | :--- | :--- |",
+        f"| `search_channels` | Search {total_indexed:,}+ channels and 7-day full-text posts | [`/?q=AI`]({SITE_URL}/?q=AI) |",
+        f"| `get_channel` | Fetch channel metadata, 30 recent posts & related channels | [`/c/{{username}}.md`]({SITE_URL}/c/appmew.md) · `.json` |",
+        f"| `list_topic_channels` | Browse curated channels across 32 topics | [`/topic/ai.md`]({SITE_URL}/topic/ai.md) · [`/top.md`]({SITE_URL}/top.md) |",
         "",
         '<a id="categories"></a>',
         "## Categories",
@@ -448,8 +520,9 @@ def render_en(payload: dict[str, Any], today: str) -> str:
         shown = items[:README_PER_CAT_LIMIT]
         for ch in shown:
             tg_url = f'https://t.me/{ch["username"]}'
+            web_url = f'{SITE_URL}/c/{ch["username"]}'
             lines.append(
-                f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs_en(ch["subscribers"])} | {esc(ch["desc"])} |'
+                f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {fmt_subs_en(ch["subscribers"])} | {esc(ch["desc"])} |'
             )
         if len(items) > README_PER_CAT_LIMIT:
             lines.append("")
@@ -493,9 +566,10 @@ def render_category_page(
     ]
     for ch in items:
         tg_url = f'https://t.me/{ch["username"]}'
+        web_url = f'{SITE_URL}/c/{ch["username"]}'
         badge = "🟢 活跃" if ch.get("active", True) else "⚪ 存档"
         lines.append(
-            f'| **{esc(ch["name"])}** | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
+            f'| [**{esc(ch["name"])}**]({web_url}) | [@{ch["username"]}]({tg_url}) | {fmt_subs(ch["subscribers"])} | {badge} | {esc(ch["desc"])} |'
         )
     lines.extend(
         [
@@ -561,7 +635,7 @@ def render_pages_site(
     top_all = sorted(channels, key=lambda x: -int(x.get("subscribers", 0)))[:30]
     cat_map = {c["id"]: f'{c["icon"]} {c["name"]}' for c in categories}
     rows_html = "\n".join(
-        f'<tr><td><strong>{html_esc(ch["name"])}</strong></td>'
+        f'<tr><td><a href="{SITE_URL}/c/{html_esc(ch["username"])}" rel="noopener"><strong>{html_esc(ch["name"])}</strong></a></td>'
         f'<td><a href="https://t.me/{html_esc(ch["username"])}" rel="noopener">@{html_esc(ch["username"])}</a></td>'
         f'<td><a href="categories/{ch["category"]}.html">{html_esc(cat_map[ch["category"]])}</a></td>'
         f'<td class="num">{fmt_subs(ch["subscribers"])}</td>'
@@ -628,7 +702,7 @@ def render_pages_site(
             continue
         c_active = sum(1 for c in items if c.get("active", True))
         c_rows = "\n".join(
-            f'<tr><td><strong>{html_esc(ch["name"])}</strong></td>'
+            f'<tr><td><a href="{SITE_URL}/c/{html_esc(ch["username"])}" rel="noopener"><strong>{html_esc(ch["name"])}</strong></a></td>'
             f'<td><a href="https://t.me/{html_esc(ch["username"])}" rel="noopener">@{html_esc(ch["username"])}</a></td>'
             f'<td class="num">{fmt_subs(ch["subscribers"])}</td>'
             f'<td>{"🟢 活跃" if ch.get("active", True) else "⚪ 存档"}</td>'
