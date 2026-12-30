@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> AI 前沿动态、Agent 智能体、大模型工具、论文与实战分享 · 共收录 **24** 个干净频道（近 7 天活跃 **11** 个）· 更新于 `2026-12-29`
+> AI 前沿动态、Agent 智能体、大模型工具、论文与实战分享 · 共收录 **24** 个干净频道（近 7 天活跃 **11** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

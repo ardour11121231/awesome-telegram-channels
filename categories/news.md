@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **46** 个）· 更新于 `2026-12-29`
+> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **45** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -40,7 +40,7 @@
 | **突发新闻** | [@breakingnews_t](https://t.me/breakingnews_t) | 8,587 | ⚪ 存档 | 简体中文全球突发事件与重要热点新闻实时推送 |
 | **日本 共同网 朝日新闻 日经中文网** | [@jp_rss](https://t.me/jp_rss) | 8,358 | ⚪ 存档 | 共同网、朝日新闻与日经中文网全文RSS实时推送 |
 | **政治观察** | [@freedom_watch](https://t.me/freedom_watch) | 8,110 | ⚪ 存档 | 关注社会民生、公共事务与时事动态的资讯观察频道 |
-| **德国 德国之声 中文全文** | [@dw_rss](https://t.me/dw_rss) | 8,071 | 🟢 活跃 | 德国之声中文网新闻报道全文RSS实时订阅推送 |
+| **德国 德国之声 中文全文** | [@dw_rss](https://t.me/dw_rss) | 8,071 | ⚪ 存档 | 德国之声中文网新闻报道全文RSS实时订阅推送 |
 | **我的一张大字报** | [@myBigCharacterPoster](https://t.me/myBigCharacterPoster) | 7,970 | ⚪ 存档 | 长期追踪并点评中国政坛人事变动的原创观察频道 |
 | **台湾 中央社 香港 苹果日报** | [@ttww_rss](https://t.me/ttww_rss) | 7,705 | 🟢 活跃 | 台湾中央社等港台华文新闻全文RSS实时更新频道 |
 | **军事消息** | [@ww3ch](https://t.me/ww3ch) | 7,532 | ⚪ 存档 | 追踪全球军事动态、武器装备与防务安全资讯频道 |

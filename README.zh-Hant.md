@@ -6,9 +6,9 @@
 
 [![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-1265%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)
 [![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-16%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--29-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--30-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https://channels.closetg.cc/)（收錄 98,711+ 中文公開頻道與近 7 天全文搜尋）
+Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https://channels.closetg.cc/)（收錄 99,474+ 中文公開頻道與近 7 天全文搜尋）
 
 </div>
 
@@ -19,7 +19,7 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 <a id="主題目錄"></a>
 ## 🗂 主題目錄
 
-共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **388** 個）
+共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **389** 個）
 
 | 分類 | 數量 | 涵蓋方向 |
 | :--- | :---: | :--- |
@@ -151,7 +151,7 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 | **Voyager HyperOS Update** | [@VoyagerMIUIUpdate](https://t.me/VoyagerMIUIUpdate) | 2.2w | 🟢 活躍 | 小米澎湃 OS 與 MIUI 系統應用版本提取及更新推送 |
 | **科技圈的日常** | [@misakatech](https://t.me/misakatech) | 1.9w | ⚪ 存檔 | 關注科技圈大事件與互聯網產品動態 |
 | **Efficiency资源干货全收录** | [@quanshoulu](https://t.me/quanshoulu) | 1.7w | ⚪ 存檔 | 收錄推送優質開源專案、AI工具、效率教程與實用網站。 |
-| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | ⚪ 存檔 | 互聯網行業觀察、產品思考與科技動態 |
+| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | 🟢 活躍 | 互聯網行業觀察、產品思考與科技動態 |
 | **sirpdboy-openwrt固件分享频道** | [@sirpdboy_openwrt](https://t.me/sirpdboy_openwrt) | 1.5w | ⚪ 存檔 | 開源路由器系統OpenWrt定製固件編譯與更新發布頻道。 |
 | **科技爱好者周刊** | [@scitech_fans](https://t.me/scitech_fans) | 1.4w | ⚪ 存檔 | 阮一峰授權同步，每周五分享值得關注的科技内容 |
 | **caoz 的梦呓** | [@caozsay](https://t.me/caozsay) | 1.4w | ⚪ 存檔 | 互聯網創業、技術成長與商業邏輯思考隨筆 |
@@ -464,7 +464,7 @@ Telegram 頻道搜尋 / 免登入網頁版檢索：[channels.closetg.cc](https:/
 | **Emby影视资源发布** | [@Plus_Movie_Best](https://t.me/Plus_Movie_Best) | 3.0w | ⚪ 存檔 | 普拉斯影業Emby媒體庫更新通知與影視資源發布頻道。 |
 | **电视剧频道** | [@dsju123](https://t.me/dsju123) | 2.9w | 🟢 活躍 | 同步更新最新熱門電視劇集，支持電報端便捷在線觀看。 |
 | **阿里云盘影视大全** | [@aliyunys](https://t.me/aliyunys) | 2.5w | ⚪ 存檔 | 每日持續更新的阿裡雲盤高清電影與熱門劇集資源合集。 |
-| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | ⚪ 存檔 | 收集整理公開 Alist 與各類實用雲端硬碟站點 |
+| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | 🟢 活躍 | 收集整理公開 Alist 與各類實用雲端硬碟站點 |
 | **纪录片资源频道** | [@xvth5](https://t.me/xvth5) | 2.2w | ⚪ 存檔 | 精選 4K / 1080P HDR 高清稀缺紀錄片資源 |
 | **夸克百度UC迅雷网盘资源分享** | [@ucquark](https://t.me/ucquark) | 2.1w | ⚪ 存檔 | 夸克、百度、UC與迅雷雲端硬碟同步更新的熱門影視資源頻道。 |
 | **海外影视资源频道(夸克、阿里、百度)** | [@Netdisk_Movies](https://t.me/Netdisk_Movies) | 2.1w | ⚪ 存檔 | 專注分享海外電影與劇集的阿裡雲盤、夸克及百度雲端硬碟資源。 |

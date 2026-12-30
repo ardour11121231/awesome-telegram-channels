@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
+> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **15** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -49,7 +49,7 @@
 | **wiki DB** | [@wikidb](https://t.me/wikidb) | 1,146 | ⚪ 存档 | 面向开发者的编程学习资料与技术资源汇总频道 |
 | **SJTUG镜像站新闻** | [@sjtug_mirrors_news](https://t.me/sjtug_mirrors_news) | 1,125 | ⚪ 存档 | 上海交通大学开源软件镜像站官方维护公告与动态 |
 | **duangsuse::Echo** | [@dsuse](https://t.me/dsuse) | 1,027 | ⚪ 存档 | 程序员技术思考、软件工程理念与编程随笔频道 |
-| **NextTrace 公告板** | [@nexttrace](https://t.me/nexttrace) | 896 | 🟢 活跃 | 开源路由追踪工具 NextTrace 官方更新频道 |
+| **NextTrace 公告板** | [@nexttrace](https://t.me/nexttrace) | 896 | ⚪ 存档 | 开源路由追踪工具 NextTrace 官方更新频道 |
 | **GitHub 每日分享开源项目** | [@github1024](https://t.me/github1024) | 770 | 🟢 活跃 | 每日精选并解读 GitHub 热门开源仓库 |
 | **Gentoo 中文社区** | [@gentoocn](https://t.me/gentoocn) | 765 | ⚪ 存档 | Gentoo中文社区官方主频道，发布公告与软件源更新 |
 | **Arch Linux Updates** | [@archlinuxcn_updates](https://t.me/archlinuxcn_updates) | 680 | 🟢 活跃 | Arch Linux 官方与中文社区仓库软件包更新推送 |

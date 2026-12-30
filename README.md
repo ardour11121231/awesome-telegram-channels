@@ -6,11 +6,9 @@
 
 [![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-1265%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--29-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--30-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 
-Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 98,711+ 中文公开频道与近 7 天全文搜索）
-
-AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llms.txt) · 频道 Markdown（`/c/{username}.md`）· JSON 搜索（`/api/channels/search?q=关键词`） · Remote MCP（`POST https://channels.closetg.cc/mcp`，提供 `search_channels` / `get_channel` / `list_topic_channels` 三个免鉴权只读工具）
+Telegram 搜索 / 电报频道免登录网页检索：[channels.closetg.cc](https://channels.closetg.cc/)（覆盖 99,474+ 中文公开频道与近 7 天全文搜索）
 
 </div>
 
@@ -21,7 +19,7 @@ AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llm
 <a id="主题目录"></a>
 ## 🗂 主题目录
 
-共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **388** 个）
+共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **389** 个）
 
 | 分类 | 数量 | 涵盖方向 |
 | :--- | :---: | :--- |
@@ -153,7 +151,7 @@ AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llm
 | **Voyager HyperOS Update** | [@VoyagerMIUIUpdate](https://t.me/VoyagerMIUIUpdate) | 2.2w | 🟢 活跃 | 小米澎湃 OS 与 MIUI 系统应用版本提取及更新推送 |
 | **科技圈的日常** | [@misakatech](https://t.me/misakatech) | 1.9w | ⚪ 存档 | 关注科技圈大事件与互联网产品动态 |
 | **Efficiency资源干货全收录** | [@quanshoulu](https://t.me/quanshoulu) | 1.7w | ⚪ 存档 | 收录推送优质开源项目、AI工具、效率教程与实用网站。 |
-| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | ⚪ 存档 | 互联网行业观察、产品思考与科技动态 |
+| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | 🟢 活跃 | 互联网行业观察、产品思考与科技动态 |
 | **sirpdboy-openwrt固件分享频道** | [@sirpdboy_openwrt](https://t.me/sirpdboy_openwrt) | 1.5w | ⚪ 存档 | 开源路由器系统OpenWrt定制固件编译与更新发布频道。 |
 | **科技爱好者周刊** | [@scitech_fans](https://t.me/scitech_fans) | 1.4w | ⚪ 存档 | 阮一峰授权同步，每周五分享值得关注的科技内容 |
 | **caoz 的梦呓** | [@caozsay](https://t.me/caozsay) | 1.4w | ⚪ 存档 | 互联网创业、技术成长与商业逻辑思考随笔 |
@@ -466,7 +464,7 @@ AI Agent / 开发者零鉴权直读：[llms.txt](https://channels.closetg.cc/llm
 | **Emby影视资源发布** | [@Plus_Movie_Best](https://t.me/Plus_Movie_Best) | 3.0w | ⚪ 存档 | 普拉斯影业Emby媒体库更新通知与影视资源发布频道。 |
 | **电视剧频道** | [@dsju123](https://t.me/dsju123) | 2.9w | 🟢 活跃 | 同步更新最新热门电视剧集，支持电报端便捷在线观看。 |
 | **阿里云盘影视大全** | [@aliyunys](https://t.me/aliyunys) | 2.5w | ⚪ 存档 | 每日持续更新的阿里云盘高清电影与热门剧集资源合集。 |
-| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | ⚪ 存档 | 收集整理公开 Alist 与各类实用网盘站点 |
+| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | 🟢 活跃 | 收集整理公开 Alist 与各类实用网盘站点 |
 | **纪录片资源频道** | [@xvth5](https://t.me/xvth5) | 2.2w | ⚪ 存档 | 精选 4K / 1080P HDR 高清稀缺纪录片资源 |
 | **夸克百度UC迅雷网盘资源分享** | [@ucquark](https://t.me/ucquark) | 2.1w | ⚪ 存档 | 夸克、百度、UC与迅雷网盘同步更新的热门影视资源频道。 |
 | **海外影视资源频道(夸克、阿里、百度)** | [@Netdisk_Movies](https://t.me/Netdisk_Movies) | 2.1w | ⚪ 存档 | 专注分享海外电影与剧集的阿里云盘、夸克及百度网盘资源。 |

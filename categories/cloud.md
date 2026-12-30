@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2026-12-29`
+> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -30,7 +30,7 @@
 | **主机百科资讯分享** | [@zhujiwiki_info](https://t.me/zhujiwiki_info) | 9,339 | ⚪ 存档 | 主机百科官方VPS评测、云主机促销与行业资讯 |
 | **VPS 主机补货通知** | [@vpszj](https://t.me/vpszj) | 8,717 | 🟢 活跃 | 实时监控 DMIT、搬瓦工等热门 VPS 商家库存补货 |
 | **港新日美雲服務裸金屬 - 牛彼** | [@KuaiCheDao_Info](https://t.me/KuaiCheDao_Info) | 7,509 | 🟢 活跃 | 提供香港、新加坡、日本与美国云服务器及裸金属公告 |
-| **PikPak 官方頻道** | [@PikPak_Channel](https://t.me/PikPak_Channel) | 7,397 | 🟢 活跃 | PikPak私密云盘官方公告与功能动态发布频道 |
+| **PikPak 官方頻道** | [@PikPak_Channel](https://t.me/PikPak_Channel) | 7,397 | ⚪ 存档 | PikPak私密云盘官方公告与功能动态发布频道 |
 | **LANG=zh_CN tail -f /var/log/DMIT.log** | [@DMIT_INC_CN](https://t.me/DMIT_INC_CN) | 7,369 | ⚪ 存档 | DMIT 云服务器商家官方中文公告与运维日志频道 |
 | **全球 VPS 余量监控** | [@vps_spiders](https://t.me/vps_spiders) | 6,854 | 🟢 活跃 | 自动化监控多家海外 IDC 余量并附带客观评注 |
 | **COALCLOUD** | [@coalcloud](https://t.me/coalcloud) | 6,226 | ⚪ 存档 | 碳云 CoalCloud 云服务器官方公告与补货通知频道 |

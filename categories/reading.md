@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **36** 个）· 更新于 `2026-12-29`
+> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **37** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -66,7 +66,7 @@
 | **写作交流** | [@writing_discuss](https://t.me/writing_discuss) | 5,049 | ⚪ 存档 | 面向中文读者的阅读笔记、文学作品推荐与写作交流 |
 | **NASA 每日天文图片 APOD** | [@APOD_hans](https://t.me/APOD_hans) | 4,854 | ⚪ 存档 | 每日同步 NASA 天文摄影作品与中文科普解读 |
 | **三联生活周刊分享** | [@lifeweeksharing](https://t.me/lifeweeksharing) | 4,841 | ⚪ 存档 | 定期更新《三联生活周刊》等文化生活杂志 |
-| **有声故事** | [@youshenggushi](https://t.me/youshenggushi) | 4,766 | 🟢 活跃 | 纯净无广告的有声小说、评书、相声与电台故事分享 |
+| **有声故事** | [@youshenggushi](https://t.me/youshenggushi) | 4,766 | ⚪ 存档 | 纯净无广告的有声小说、评书、相声与电台故事分享 |
 | **一页桂花糕** | [@magazineforfree](https://t.me/magazineforfree) | 4,700 | ⚪ 存档 | 分享各类杂志期刊、精选图书、新闻与文化话题随想 |
 | **十三月评论** | [@elevemberreview](https://t.me/elevemberreview) | 4,639 | ⚪ 存档 | 推送现当代历史研究与政治经济学方向的深度阅读文章 |
 | **全能搜书/频道** | [@soushu456](https://t.me/soushu456) | 4,596 | 🟢 活跃 | 分享电子书搜索工具与优质书单推荐的阅读资源频道 |
@@ -101,7 +101,7 @@
 | **网摘精选** | [@web_feed](https://t.me/web_feed) | 1,987 | ⚪ 存档 | 精选社会议题、读书影视、科学自然与旅行感悟类网文 |
 | **文學部** | [@dailywenxue](https://t.me/dailywenxue) | 1,977 | ⚪ 存档 | 每日精选古今中外文学摘录与短篇佳作的文学阅读频道 |
 | **独立博客全订阅** | [@blogrsslist](https://t.me/blogrsslist) | 1,955 | ⚪ 存档 | 中文独立博客订阅聚合频道，持续推送各类独立博客更新 |
-| **游山打猎·读记日本** | [@horseim](https://t.me/horseim) | 1,939 | ⚪ 存档 | 记录日本旅行见闻、社会文化观察与读书笔记的频道 |
+| **游山打猎·读记日本** | [@horseim](https://t.me/horseim) | 1,939 | 🟢 活跃 | 记录日本旅行见闻、社会文化观察与读书笔记的频道 |
 | **马克思主义互联网文库** | [@MarxistsInternetArchive](https://t.me/MarxistsInternetArchive) | 1,873 | ⚪ 存档 | 收藏马克思主义哲学理论文献与相关社科书籍 |
 | **川陀大学图书馆** | [@trantor_library](https://t.me/trantor_library) | 1,857 | ⚪ 存档 | 中文互联网百科编者维护的知识频道，分享条目与人文资料 |
 | **阅读理解** | [@Epubdzs](https://t.me/Epubdzs) | 1,759 | ⚪ 存档 | 分享电子书相关资讯与优质书目，主打排版精良的电子读物 |
@@ -137,7 +137,7 @@
 | **微信精选** | [@wechat_read](https://t.me/wechat_read) | 946 | ⚪ 存档 | 精选并转发微信公众平台文章的中文阅读频道。 |
 | **Facebook 精选** | [@facebook_rss](https://t.me/facebook_rss) | 937 | ⚪ 存档 | 精选优质英文主页动态，助力英语学习与了解世界 |
 | **佛法见修 Buddhism learning** | [@buddhism_learn](https://t.me/buddhism_learn) | 936 | ⚪ 存档 | 以汉传佛教为主的学佛频道，分享佛经论著与修学资料。 |
-| **川陀大学图书馆档案室** | [@trantor_archive](https://t.me/trantor_archive) | 933 | ⚪ 存档 | 互联网百科式中文数字档案归档与目录索引频道 |
+| **川陀大学图书馆档案室** | [@trantor_archive](https://t.me/trantor_archive) | 933 | 🟢 活跃 | 互联网百科式中文数字档案归档与目录索引频道 |
 | **英国文学** | [@literature_en](https://t.me/literature_en) | 918 | ⚪ 存档 | 分享英国文学经典片段、作家故事与阅读随笔 |
 | **日語學習資源導航頻道** | [@learn_ja](https://t.me/learn_ja) | 848 | ⚪ 存档 | 分享实用日语学习资料，并提供相关学习群组与频道导航。 |
 | **密法初窥 Vajrayana Buddhism basic** | [@dorje_tyro](https://t.me/dorje_tyro) | 823 | ⚪ 存档 | 藏传佛法基础概念科普、经典解读与理论入门分享 |

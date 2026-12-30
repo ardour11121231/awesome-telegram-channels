@@ -1,6 +1,6 @@
 {
-  "total_indexed": 98711,
-  "updated_at": "2026-12-29",
+  "total_indexed": 99474,
+  "updated_at": "2026-12-30",
   "categories": [
     {
       "id": "ai",
@@ -374,7 +374,7 @@
       "name": "NextTrace 公告板",
       "category": "dev",
       "subscribers": 896,
-      "active": true,
+      "active": false,
       "desc": "开源路由追踪工具 NextTrace 官方更新频道"
     },
     {
@@ -473,7 +473,7 @@
       "name": "小道消息",
       "category": "tech",
       "subscribers": 16704,
-      "active": false,
+      "active": true,
       "desc": "互联网行业观察、产品思考与科技动态"
     },
     {
@@ -1904,7 +1904,7 @@
       "name": "Alist 网盘资源频道",
       "category": "media",
       "subscribers": 23444,
-      "active": false,
+      "active": true,
       "desc": "收集整理公开 Alist 与各类实用网盘站点"
     },
     {
@@ -3281,7 +3281,7 @@
       "name": "德国 德国之声 中文全文",
       "category": "news",
       "subscribers": 8071,
-      "active": true,
+      "active": false,
       "desc": "德国之声中文网新闻报道全文RSS实时订阅推送"
     },
     {
@@ -3893,7 +3893,7 @@
       "name": "有声故事",
       "category": "reading",
       "subscribers": 4766,
-      "active": true,
+      "active": false,
       "desc": "纯净无广告的有声小说、评书、相声与电台故事分享"
     },
     {
@@ -5945,7 +5945,7 @@
       "name": "川陀大学图书馆档案室",
       "category": "reading",
       "subscribers": 933,
-      "active": false,
+      "active": true,
       "desc": "互联网百科式中文数字档案归档与目录索引频道"
     },
     {
@@ -7844,7 +7844,7 @@
       "name": "PikPak 官方頻道",
       "category": "cloud",
       "subscribers": 7397,
-      "active": true,
+      "active": false,
       "desc": "PikPak私密云盘官方公告与功能动态发布频道"
     },
     {
@@ -9977,7 +9977,7 @@
       "name": "游山打猎·读记日本",
       "category": "reading",
       "subscribers": 1939,
-      "active": false,
+      "active": true,
       "desc": "记录日本旅行见闻、社会文化观察与读书笔记的频道"
     },
     {
@@ -10112,7 +10112,7 @@
       "name": "坐和放宽版聊实验室",
       "category": "tech",
       "subscribers": 1176,
-      "active": false,
+      "active": true,
       "desc": "中文数码科技、汽车见闻与社区日常话题讨论实验室"
     },
     {

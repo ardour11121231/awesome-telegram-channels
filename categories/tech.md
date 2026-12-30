@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **26** 个）· 更新于 `2026-12-29`
+> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **28** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -19,7 +19,7 @@
 | **Voyager HyperOS Update** | [@VoyagerMIUIUpdate](https://t.me/VoyagerMIUIUpdate) | 2.2w | 🟢 活跃 | 小米澎湃 OS 与 MIUI 系统应用版本提取及更新推送 |
 | **科技圈的日常** | [@misakatech](https://t.me/misakatech) | 1.9w | ⚪ 存档 | 关注科技圈大事件与互联网产品动态 |
 | **Efficiency资源干货全收录** | [@quanshoulu](https://t.me/quanshoulu) | 1.7w | ⚪ 存档 | 收录推送优质开源项目、AI工具、效率教程与实用网站。 |
-| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | ⚪ 存档 | 互联网行业观察、产品思考与科技动态 |
+| **小道消息** | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | 🟢 活跃 | 互联网行业观察、产品思考与科技动态 |
 | **sirpdboy-openwrt固件分享频道** | [@sirpdboy_openwrt](https://t.me/sirpdboy_openwrt) | 1.5w | ⚪ 存档 | 开源路由器系统OpenWrt定制固件编译与更新发布频道。 |
 | **科技爱好者周刊** | [@scitech_fans](https://t.me/scitech_fans) | 1.4w | ⚪ 存档 | 阮一峰授权同步，每周五分享值得关注的科技内容 |
 | **caoz 的梦呓** | [@caozsay](https://t.me/caozsay) | 1.4w | ⚪ 存档 | 互联网创业、技术成长与商业逻辑思考随笔 |
@@ -76,7 +76,7 @@
 | **Beautiful Apps Channel** | [@beautifulapps](https://t.me/beautifulapps) | 1,459 | 🟢 活跃 | 科技博客美丽应用文章更新与 OpenWrt 固件发布频道 |
 | **Cronfox's Channel** | [@Cronfox](https://t.me/Cronfox) | 1,290 | 🟢 活跃 | 聚焦计算机网络、DN42 实验网与极客技术的分享频道 |
 | **电报障害** | [@poorRideoReception](https://t.me/poorRideoReception) | 1,260 | ⚪ 存档 | 去重筛选分享小众有趣的互联网信息与实用工具推荐 |
-| **坐和放宽版聊实验室** | [@SitandRelaxLabs](https://t.me/SitandRelaxLabs) | 1,176 | ⚪ 存档 | 中文数码科技、汽车见闻与社区日常话题讨论实验室 |
+| **坐和放宽版聊实验室** | [@SitandRelaxLabs](https://t.me/SitandRelaxLabs) | 1,176 | 🟢 活跃 | 中文数码科技、汽车见闻与社区日常话题讨论实验室 |
 | **最新科技速報-奇奇筆記** | [@kikinote](https://t.me/kikinote) | 1,102 | ⚪ 存档 | 奇奇笔记官方频道，分享3C科技速报、软件应用与电玩资讯 |
 | **光卡科技** | [@HikariCalyxTechCN](https://t.me/HikariCalyxTechCN) | 976 | 🟢 活跃 | 关注智能手机硬件、系统底层技术与数码研究分享 |
 | **树莓派家用服务器交流群** | [@zhaoolee_pi](https://t.me/zhaoolee_pi) | 887 | ⚪ 存档 | 分享树莓派搭建家用服务器、内网穿透与存储实践 |

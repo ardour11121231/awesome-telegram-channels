@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享 · 共收录 **102** 个干净频道（近 7 天活跃 **26** 个）· 更新于 `2026-12-29`
+> 4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享 · 共收录 **102** 个干净频道（近 7 天活跃 **27** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -20,7 +20,7 @@
 | **Emby影视资源发布** | [@Plus_Movie_Best](https://t.me/Plus_Movie_Best) | 3.0w | ⚪ 存档 | 普拉斯影业Emby媒体库更新通知与影视资源发布频道。 |
 | **电视剧频道** | [@dsju123](https://t.me/dsju123) | 2.9w | 🟢 活跃 | 同步更新最新热门电视剧集，支持电报端便捷在线观看。 |
 | **阿里云盘影视大全** | [@aliyunys](https://t.me/aliyunys) | 2.5w | ⚪ 存档 | 每日持续更新的阿里云盘高清电影与热门剧集资源合集。 |
-| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | ⚪ 存档 | 收集整理公开 Alist 与各类实用网盘站点 |
+| **Alist 网盘资源频道** | [@alistshare](https://t.me/alistshare) | 2.3w | 🟢 活跃 | 收集整理公开 Alist 与各类实用网盘站点 |
 | **纪录片资源频道** | [@xvth5](https://t.me/xvth5) | 2.2w | ⚪ 存档 | 精选 4K / 1080P HDR 高清稀缺纪录片资源 |
 | **夸克百度UC迅雷网盘资源分享** | [@ucquark](https://t.me/ucquark) | 2.1w | ⚪ 存档 | 夸克、百度、UC与迅雷网盘同步更新的热门影视资源频道。 |
 | **海外影视资源频道(夸克、阿里、百度)** | [@Netdisk_Movies](https://t.me/Netdisk_Movies) | 2.1w | ⚪ 存档 | 专注分享海外电影与剧集的阿里云盘、夸克及百度网盘资源。 |

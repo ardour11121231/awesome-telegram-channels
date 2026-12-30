@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-29`
+> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-30`
 
-免登录搜索全部 98,711+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 99,474+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
