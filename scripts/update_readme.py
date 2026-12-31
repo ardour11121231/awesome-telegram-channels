@@ -145,7 +145,7 @@ def render_zh(payload: dict[str, Any], today: str) -> str:
     lines: list[str] = [
         '<div align="center">',
         "",
-        "# 精选中文 Telegram 频道大全",
+        f"# 2026 Telegram 频道推荐大全（{len(channels):,} 个精选中文电报频道）",
         "",
         "**简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)",
         "",
@@ -301,7 +301,7 @@ def render_zh_hant(payload: dict[str, Any], today: str) -> str:
     lines: list[str] = [
         '<div align="center">',
         "",
-        "# 精選中文 Telegram 頻道大全",
+        f"# 2026 Telegram 頻道推薦大全（{len(channels):,} 個精選中文電報頻道）",
         "",
         "[简体中文](README.md) · **繁體中文** · [English](README.en.md)",
         "",
@@ -648,11 +648,11 @@ def render_pages_site(
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>精选中文 Telegram 频道大全（{len(channels)} 个干净频道 · 16 主题日更）| Awesome Telegram Channels</title>
-<meta name="description" content="人工与语义核验的 {len(channels)} 个干净中文 Telegram 公开频道目录，覆盖 AI、开发开源、科技、Apple、软件、VPS、安全、财经、电子书、影视、游戏、动漫等 16 个主题，每条直连 @username，每日自动保活。">
+<title>2026 Telegram 频道推荐大全（{len(channels)} 个干净中文电报频道 · 16 主题日更）| Awesome Telegram Channels</title>
+<meta name="description" content="2026 最新 Telegram 频道推荐与中文电报导航：人工与语义核验的 {len(channels)} 个干净公开频道，覆盖 AI、开发开源、科技、Apple、软件、VPS、安全、财经、电子书、影视、网盘、游戏、动漫等 16 个主题，支持免登录网页预览与每日自动保活。">
 <link rel="canonical" href="{PAGES_URL}/">
-<meta property="og:title" content="精选中文 Telegram 频道大全（{len(channels)} 个干净频道）">
-<meta property="og:description" content="16 大主题 {len(channels)} 个干净中文 Telegram 公开频道清单，直连 @username，每日自动保活。">
+<meta property="og:title" content="2026 Telegram 频道推荐大全（{len(channels)} 个干净中文电报频道）">
+<meta property="og:description" content="2026 最新 16 大主题 {len(channels)} 个干净中文 Telegram 频道推荐清单，支持免登录网页直看与每日自动保活。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{PAGES_URL}/">
 <style>{_PAGES_CSS}</style>
@@ -660,7 +660,7 @@ def render_pages_site(
 <body>
 <div class="wrap">
 <header>
-<h1>精选中文 Telegram 频道大全</h1>
+<h1>2026 Telegram 频道推荐大全（中文电报精选）</h1>
 <p class="sub">共 <strong>{len(categories)}</strong> 个主题分类 · <strong>{len(channels)}</strong> 个干净公开频道（近 7 天活跃 {active_count} 个）· 更新于 {today} · 零成人/零灰产/零广告位</p>
 <div class="nav">
 <a class="btn primary" href="{SITE_URL}/" rel="noopener">免登录搜 {total_indexed:,}+ 中文频道（CloseTG）</a>
