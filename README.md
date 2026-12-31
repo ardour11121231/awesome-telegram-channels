@@ -6,7 +6,7 @@
 
 [![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-1265%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--30-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--31-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
@@ -35,7 +35,7 @@
 
 | MCP Tool | 说明 | 对应纯文本 / JSON 接口 |
 | :--- | :--- | :--- |
-| `search_channels` | 全文检索 99,637+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
+| `search_channels` | 全文检索 100,045+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
 | `get_channel` | 读取指定频道元数据与最新 30 条正文 | [`/c/{username}.md`](https://channels.closetg.cc/c/appmew.md) · `.json` |
 | `list_topic_channels` | 按 32 个主题浏览高活频道（不传参数列全部分类） | [`/topic/ai.md`](https://channels.closetg.cc/topic/ai.md) · [`/top.md`](https://channels.closetg.cc/top.md) |
 
@@ -44,7 +44,7 @@
 <a id="主题目录"></a>
 ## 🗂 主题目录
 
-共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **378** 个）
+共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **383** 个）
 
 | 分类 | 数量 | 涵盖方向 |
 | :--- | :---: | :--- |
@@ -152,7 +152,7 @@
 | [**苹果cms官方通知频道**](https://channels.closetg.cc/c/maccms_channel) | [@maccms_channel](https://t.me/maccms_channel) | 6,582 | ⚪ 存档 | 开源内容管理系统苹果CMS官方版本发布与重要公告 |
 | [**顶级开源项目分享**](https://channels.closetg.cc/c/top_opensource_project) | [@top_opensource_project](https://t.me/top_opensource_project) | 6,137 | ⚪ 存档 | 每日精选值得关注的编程语言、框架与创新开源项目 |
 | [**codedump的电报频道**](https://channels.closetg.cc/c/codedump_notes) | [@codedump_notes](https://t.me/codedump_notes) | 5,414 | 🟢 活跃 | 发布个人技术博客文章、系统开发思考与书单推荐 |
-| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | ⚪ 存档 | Arcadia开源代码自动化运维平台官方更新通知频道 |
+| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | 🟢 活跃 | Arcadia开源代码自动化运维平台官方更新通知频道 |
 
 👉 **[查看「开发编程与开源」全部 62 个频道 →](categories/dev.md)**
 
@@ -165,7 +165,7 @@
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | ⚪ 存档 | 互联网科技新闻快讯，涵盖云服务、网盘等业界动态 |
+| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | 🟢 活跃 | 互联网科技新闻快讯，涵盖云服务、网盘等业界动态 |
 | [**每日消费电子观察**](https://channels.closetg.cc/c/CE_Observe) | [@CE_Observe](https://t.me/CE_Observe) | 7.5w | 🟢 活跃 | 聚焦手机、PC、芯片与消费电子硬件行业观察 |
 | [**LoopDNS 资讯播报**](https://channels.closetg.cc/c/DNSPODT) | [@DNSPODT](https://t.me/DNSPODT) | 6.9w | 🟢 活跃 | 简洁及时的科技与互联网综合资讯快报 |
 | [**Solidot**](https://channels.closetg.cc/c/solidot) | [@solidot](https://t.me/solidot) | 4.3w | ⚪ 存档 | 奇客的资讯推送，覆盖开源、科学与科技新闻 |

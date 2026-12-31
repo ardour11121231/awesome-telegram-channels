@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2026-12-30`
+> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -33,7 +33,7 @@
 | [**WWWengの分享**](https://channels.closetg.cc/c/WWWengShare) | [@WWWengShare](https://t.me/WWWengShare) | 4,732 | ⚪ 存档 | 分享实用苹果iOS快捷指令脚本与自动化效率技巧 |
 | [**iOS限免&降价**](https://channels.closetg.cc/c/Apps_Share) | [@Apps_Share](https://t.me/Apps_Share) | 4,090 | 🟢 活跃 | 实时推送苹果App Store优质应用限免与冰点降价情报 |
 | [**AppPie｜Apple 应用精选**](https://channels.closetg.cc/c/AppPie) | [@AppPie](https://t.me/AppPie) | 3,532 | 🟢 活跃 | 探索 Apple 生态变化并筛选高品质实用应用 |
-| [**Loon Tutorial**](https://channels.closetg.cc/c/LoonTutorial) | [@LoonTutorial](https://t.me/LoonTutorial) | 3,494 | ⚪ 存档 | iOS 网络工具 Loon 配置教程与实用技巧分享频道 |
+| [**Loon Tutorial**](https://channels.closetg.cc/c/LoonTutorial) | [@LoonTutorial](https://t.me/LoonTutorial) | 3,494 | 🟢 活跃 | iOS 网络工具 Loon 配置教程与实用技巧分享频道 |
 | [**GBox 官方频道**](https://channels.closetg.cc/c/GBoxTGC) | [@GBoxTGC](https://t.me/GBoxTGC) | 2,764 | 🟢 活跃 | 免越狱苹果应用签名工具官方频道，提供更新与使用指南 |
 | [**Apple TV之家**](https://channels.closetg.cc/c/appletvhome) | [@appletvhome](https://t.me/appletvhome) | 2,317 | ⚪ 存档 | 专注分享苹果电视盒子资讯、精选应用与实用折腾教程 |
 | [**Junhong Dev**](https://channels.closetg.cc/c/junhongdev) | [@junhongdev](https://t.me/junhongdev) | 2,220 | ⚪ 存档 | iOS 越狱插件个人软件源与开发更新发布频道 |

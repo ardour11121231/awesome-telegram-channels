@@ -2,13 +2,13 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **28** 个）· 更新于 `2026-12-30`
+> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | ⚪ 存档 | 互联网科技新闻快讯，涵盖云服务、网盘等业界动态 |
+| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | 🟢 活跃 | 互联网科技新闻快讯，涵盖云服务、网盘等业界动态 |
 | [**每日消费电子观察**](https://channels.closetg.cc/c/CE_Observe) | [@CE_Observe](https://t.me/CE_Observe) | 7.5w | 🟢 活跃 | 聚焦手机、PC、芯片与消费电子硬件行业观察 |
 | [**LoopDNS 资讯播报**](https://channels.closetg.cc/c/DNSPODT) | [@DNSPODT](https://t.me/DNSPODT) | 6.9w | 🟢 活跃 | 简洁及时的科技与互联网综合资讯快报 |
 | [**Solidot**](https://channels.closetg.cc/c/solidot) | [@solidot](https://t.me/solidot) | 4.3w | ⚪ 存档 | 奇客的资讯推送，覆盖开源、科学与科技新闻 |

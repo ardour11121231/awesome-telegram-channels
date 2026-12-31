@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **40** 个）· 更新于 `2026-12-30`
+> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **41** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -30,7 +30,7 @@
 | [**有用经验计划**](https://channels.closetg.cc/c/HowLab) | [@HowLab](https://t.me/HowLab) | 9,920 | ⚪ 存档 | 分享实用生活与工作经验、打破信息壁垒的干货频道 |
 | [**阿千看世界**](https://channels.closetg.cc/c/kenkigood) | [@kenkigood](https://t.me/kenkigood) | 9,674 | 🟢 活跃 | 台湾博主阿千的信用卡回馈、旅游省钱与理财攻略分享 |
 | [**Channel需要人返工**](https://channels.closetg.cc/c/hotjobshk) | [@hotjobshk](https://t.me/hotjobshk) | 9,645 | 🟢 活跃 | 香港本地兼职、短期及合约工作招聘信息实时推送 |
-| [**ALL About RSS**](https://channels.closetg.cc/c/aboutrss) | [@aboutrss](https://t.me/aboutrss) | 9,527 | ⚪ 存档 | 聚焦 RSS 阅读器、自建方案、优质订阅源与使用指南 |
+| [**ALL About RSS**](https://channels.closetg.cc/c/aboutrss) | [@aboutrss](https://t.me/aboutrss) | 9,527 | 🟢 活跃 | 聚焦 RSS 阅读器、自建方案、优质订阅源与使用指南 |
 | [**Karen 医生の日常｜医学科普**](https://channels.closetg.cc/c/KarenMoeMoe) | [@KarenMoeMoe](https://t.me/KarenMoeMoe) | 9,274 | 🟢 活跃 | 一线医生的日常医学科普与健康知识分享 |
 | [**熱血台中**](https://channels.closetg.cc/c/taiwanfood) | [@taiwanfood](https://t.me/taiwanfood) | 8,540 | ⚪ 存档 | 台湾台中本地美食探店、旅游攻略与生活资讯频道 |
 | [**大马生活资讯**](https://channels.closetg.cc/c/mlshxzs) | [@mlshxzs](https://t.me/mlshxzs) | 7,952 | 🟢 活跃 | 分享马来西亚本地新闻、社会热点与华人生活资讯 |

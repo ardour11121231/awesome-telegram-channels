@@ -6,11 +6,11 @@
 
 [![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-1265%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)
 [![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-16%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--30-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--31-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
-免登入網頁檢索 99,637+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
+免登入網頁檢索 100,045+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
 
 </div>
 
@@ -37,7 +37,7 @@
 <a id="主題目錄"></a>
 ## 🗂 主題目錄
 
-共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **378** 個）
+共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **383** 個）
 
 | 分類 | 數量 | 涵蓋方向 |
 | :--- | :---: | :--- |
@@ -145,7 +145,7 @@
 | [**苹果cms官方通知频道**](https://channels.closetg.cc/c/maccms_channel) | [@maccms_channel](https://t.me/maccms_channel) | 6,582 | ⚪ 存檔 | 開源内容管理系統蘋果CMS官方版本發布與重要公告 |
 | [**顶级开源项目分享**](https://channels.closetg.cc/c/top_opensource_project) | [@top_opensource_project](https://t.me/top_opensource_project) | 6,137 | ⚪ 存檔 | 每日精選值得關注的編程語言、框架與創新開源專案 |
 | [**codedump的电报频道**](https://channels.closetg.cc/c/codedump_notes) | [@codedump_notes](https://t.me/codedump_notes) | 5,414 | 🟢 活躍 | 發布個人技術部落格文章、系統開發思考與書單推薦 |
-| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | ⚪ 存檔 | Arcadia開源代碼自動化運維平台官方更新通知頻道 |
+| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | 🟢 活躍 | Arcadia開源代碼自動化運維平台官方更新通知頻道 |
 
 👉 **[查看「開發編程與開源」全部 62 個頻道 →](categories/dev.md)**
 
@@ -158,7 +158,7 @@
 
 | 頻道 | Username | 訂閱 | 狀態 | 簡介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | ⚪ 存檔 | 互聯網科技新聞快訊，涵蓋雲服務、雲端硬碟等業界動態 |
+| [**风向旗参考快讯**](https://channels.closetg.cc/c/xhqcankao) | [@xhqcankao](https://t.me/xhqcankao) | 14.4w | 🟢 活躍 | 互聯網科技新聞快訊，涵蓋雲服務、雲端硬碟等業界動態 |
 | [**每日消费电子观察**](https://channels.closetg.cc/c/CE_Observe) | [@CE_Observe](https://t.me/CE_Observe) | 7.5w | 🟢 活躍 | 聚焦手機、PC、芯片與消費電子硬體行業觀察 |
 | [**LoopDNS 资讯播报**](https://channels.closetg.cc/c/DNSPODT) | [@DNSPODT](https://t.me/DNSPODT) | 6.9w | 🟢 活躍 | 簡潔及時的科技與互聯網綜合資訊快報 |
 | [**Solidot**](https://channels.closetg.cc/c/solidot) | [@solidot](https://t.me/solidot) | 4.3w | ⚪ 存檔 | 奇客的資訊推送，覆蓋開源、科學與科技新聞 |

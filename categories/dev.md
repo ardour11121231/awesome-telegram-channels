@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **14** 个）· 更新于 `2026-12-30`
+> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **15** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -27,7 +27,7 @@
 | [**苹果cms官方通知频道**](https://channels.closetg.cc/c/maccms_channel) | [@maccms_channel](https://t.me/maccms_channel) | 6,582 | ⚪ 存档 | 开源内容管理系统苹果CMS官方版本发布与重要公告 |
 | [**顶级开源项目分享**](https://channels.closetg.cc/c/top_opensource_project) | [@top_opensource_project](https://t.me/top_opensource_project) | 6,137 | ⚪ 存档 | 每日精选值得关注的编程语言、框架与创新开源项目 |
 | [**codedump的电报频道**](https://channels.closetg.cc/c/codedump_notes) | [@codedump_notes](https://t.me/codedump_notes) | 5,414 | 🟢 活跃 | 发布个人技术博客文章、系统开发思考与书单推荐 |
-| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | ⚪ 存档 | Arcadia开源代码自动化运维平台官方更新通知频道 |
+| [**Arcadia 一站式代码自动化运维平台**](https://channels.closetg.cc/c/ArcadiaPanel) | [@ArcadiaPanel](https://t.me/ArcadiaPanel) | 4,616 | 🟢 活跃 | Arcadia开源代码自动化运维平台官方更新通知频道 |
 | [**Sean**](https://channels.closetg.cc/c/SeanChannel) | [@SeanChannel](https://t.me/SeanChannel) | 4,590 | ⚪ 存档 | 台湾开发者与编程讲师的技术笔记及开源动态频道 |
 | [**iGitHub**](https://channels.closetg.cc/c/iGitHub) | [@iGitHub](https://t.me/iGitHub) | 4,284 | ⚪ 存档 | 筛选并推荐实用的 GitHub 开源工具与仓库 |
 | [**趣猫｜挖掘有趣 GitHub**](https://channels.closetg.cc/c/qumao) | [@qumao](https://t.me/qumao) | 4,193 | ⚪ 存档 | 持续发掘 GitHub 上好玩、实用的小众开源项目 |

@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 网络安全笔记、GitHub 安全开源项目与隐私通信工具 · 共收录 **14** 个干净频道（近 7 天活跃 **5** 个）· 更新于 `2026-12-30`
+> 网络安全笔记、GitHub 安全开源项目与隐私通信工具 · 共收录 **14** 个干净频道（近 7 天活跃 **5** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

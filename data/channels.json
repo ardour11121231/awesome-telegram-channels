@@ -1,6 +1,6 @@
 {
-  "total_indexed": 99637,
-  "updated_at": "2026-12-30",
+  "total_indexed": 100045,
+  "updated_at": "2026-12-31",
   "categories": [
     {
       "id": "ai",
@@ -392,7 +392,7 @@
       "name": "风向旗参考快讯",
       "category": "tech",
       "subscribers": 143746,
-      "active": false,
+      "active": true,
       "desc": "互联网科技新闻快讯，涵盖云服务、网盘等业界动态"
     },
     {
@@ -2246,7 +2246,7 @@
       "name": "ALL About RSS",
       "category": "lifestyle",
       "subscribers": 9527,
-      "active": false,
+      "active": true,
       "desc": "聚焦 RSS 阅读器、自建方案、优质订阅源与使用指南"
     },
     {
@@ -3983,7 +3983,7 @@
       "name": "Arcadia 一站式代码自动化运维平台",
       "category": "dev",
       "subscribers": 4616,
-      "active": false,
+      "active": true,
       "desc": "Arcadia开源代码自动化运维平台官方更新通知频道"
     },
     {
@@ -8645,7 +8645,7 @@
       "name": "Loon Tutorial",
       "category": "apple",
       "subscribers": 3494,
-      "active": false,
+      "active": true,
       "desc": "iOS 网络工具 Loon 配置教程与实用技巧分享频道"
     },
     {
@@ -11165,7 +11165,7 @@
       "name": "綠洲-6st Ann",
       "category": "acg",
       "subscribers": 2178,
-      "active": false,
+      "active": true,
       "desc": "面向动漫爱好者的无广告纯享频道，分享动画相关资讯。"
     },
     {

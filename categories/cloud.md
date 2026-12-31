@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-30`
+> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

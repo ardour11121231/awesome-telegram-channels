@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2026-12-30`
+> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 99,637+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -36,7 +36,7 @@
 | [**YuriNovel百合轻小说分享**](https://channels.closetg.cc/c/YuriNovel) | [@YuriNovel](https://t.me/YuriNovel) | 2,839 | ⚪ 存档 | 百合向轻小说兴趣分享频道，不定期更新作品推荐 |
 | [**疗愈小屋 二周目**](https://channels.closetg.cc/c/sweetmoepic) | [@sweetmoepic](https://t.me/sweetmoepic) | 2,553 | 🟢 活跃 | 手工精选二次元治愈系插画与可爱壁纸，分享日常轻松图文 |
 | [**AcgnX Torrent Announcement 末日動漫資源庫 官方公告頻道**](https://channels.closetg.cc/c/acgnxtorrent) | [@acgnxtorrent](https://t.me/acgnxtorrent) | 2,529 | ⚪ 存档 | 末日动漫资源库官方公告频道，发布站点动态与维护通知。 |
-| [**綠洲-6st Ann**](https://channels.closetg.cc/c/toc_as) | [@toc_as](https://t.me/toc_as) | 2,178 | ⚪ 存档 | 面向动漫爱好者的无广告纯享频道，分享动画相关资讯。 |
+| [**綠洲-6st Ann**](https://channels.closetg.cc/c/toc_as) | [@toc_as](https://t.me/toc_as) | 2,178 | 🟢 活跃 | 面向动漫爱好者的无广告纯享频道，分享动画相关资讯。 |
 | [**DuLaDuLa 二次元插画库**](https://channels.closetg.cc/c/Anime_Manga_Beautiful_Pictures) | [@Anime_Manga_Beautiful_Pictures](https://t.me/Anime_Manga_Beautiful_Pictures) | 2,165 | ⚪ 存档 | 每日精选 Pixiv 唯美、日常与幻想风格动漫插画 |
 | [**Classical Music 古典音乐**](https://channels.closetg.cc/c/exploreclassical) | [@exploreclassical](https://t.me/exploreclassical) | 1,820 | ⚪ 存档 | 面向古典乐爱好者的曲目推荐与赏析频道 |
 | [**amv/动漫剪辑频道**](https://channels.closetg.cc/c/amvnewsss) | [@amvnewsss](https://t.me/amvnewsss) | 1,602 | ⚪ 存档 | 精选搬运高质量AMV与MAD二次元动漫剪辑作品 |
