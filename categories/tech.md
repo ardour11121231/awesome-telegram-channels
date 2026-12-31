@@ -4,7 +4,7 @@
 
 > 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

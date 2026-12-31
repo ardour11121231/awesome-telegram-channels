@@ -1,6 +1,6 @@
 <div align="center">
 
-# 精選中文 Telegram 頻道大全
+# 2026 Telegram 頻道推薦大全（1,265 個精選中文電報頻道）
 
 [简体中文](README.md) · **繁體中文** · [English](README.en.md)
 
@@ -10,7 +10,7 @@
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
-免登入網頁檢索 100,045+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
+免登入網頁檢索 100,084+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
 
 </div>
 

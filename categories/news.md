@@ -4,7 +4,7 @@
 
 > 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **44** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

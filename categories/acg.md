@@ -4,7 +4,7 @@
 
 > 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

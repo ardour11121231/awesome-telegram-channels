@@ -4,7 +4,7 @@
 
 > 跨平台实用软件、小众效率工具、自动化脚本与更新日志 · 共收录 **123** 个干净频道（近 7 天活跃 **24** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

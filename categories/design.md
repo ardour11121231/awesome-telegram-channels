@@ -4,7 +4,7 @@
 
 > 高清壁纸与插画美学、摄影观察、创意灵感与 Telegram 主题 · 共收录 **35** 个干净频道（近 7 天活跃 **8** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

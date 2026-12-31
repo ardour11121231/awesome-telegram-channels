@@ -1,6 +1,6 @@
 <div align="center">
 
-# 精选中文 Telegram 频道大全
+# 2026 Telegram 频道推荐大全（1,265 个精选中文电报频道）
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
@@ -35,7 +35,7 @@
 
 | MCP Tool | 说明 | 对应纯文本 / JSON 接口 |
 | :--- | :--- | :--- |
-| `search_channels` | 全文检索 100,045+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
+| `search_channels` | 全文检索 100,084+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
 | `get_channel` | 读取指定频道元数据与最新 30 条正文 | [`/c/{username}.md`](https://channels.closetg.cc/c/appmew.md) · `.json` |
 | `list_topic_channels` | 按 32 个主题浏览高活频道（不传参数列全部分类） | [`/topic/ai.md`](https://channels.closetg.cc/topic/ai.md) · [`/top.md`](https://channels.closetg.cc/top.md) |
 

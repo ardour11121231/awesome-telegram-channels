@@ -4,7 +4,7 @@
 
 > 4K 蓝光影视、高清纪录片、字幕库与主流网盘资源分享 · 共收录 **102** 个干净频道（近 7 天活跃 **25** 个）· 更新于 `2026-12-31`
 
-免登录搜索全部 100,045+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
