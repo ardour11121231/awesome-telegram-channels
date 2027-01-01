@@ -2,13 +2,13 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-31`
+> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **31** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**Duyao｜SpeedTest 网络测速**](https://channels.closetg.cc/c/DuyaoSS) | [@DuyaoSS](https://t.me/DuyaoSS) | 6.8w | ⚪ 存档 | 长期网络线路测速观察与科技生活资讯转发 |
+| [**Duyao｜SpeedTest 网络测速**](https://channels.closetg.cc/c/DuyaoSS) | [@DuyaoSS](https://t.me/DuyaoSS) | 6.8w | 🟢 活跃 | 长期网络线路测速观察与科技生活资讯转发 |
 | [**Surge & Loon & QX 脚本收集**](https://channels.closetg.cc/c/NobyDa) | [@NobyDa](https://t.me/NobyDa) | 6.2w | 🟢 活跃 | 知名开源作者维护的网络调试工具脚本与规则更新 |
 | [**Skyline Connect 公告板**](https://channels.closetg.cc/c/skylineconnect_announcement) | [@skylineconnect_announcement](https://t.me/skylineconnect_announcement) | 5.1w | 🟢 活跃 | 日本与新加坡云服务器、独立服务器及网络传输服务公告。 |
 | [**可莉日常｜Loon 资源**](https://channels.closetg.cc/c/ibilibili) | [@ibilibili](https://t.me/ibilibili) | 4.3w | 🟢 活跃 | 整理分享 iOS Loon 插件、模块与配置资源 |
@@ -17,7 +17,7 @@
 | [**NodeSeek官方频道**](https://channels.closetg.cc/c/nodeseekc) | [@nodeseekc](https://t.me/nodeseekc) | 2.5w | 🟢 活跃 | 中文VPS与云主机社区NodeSeek官方公告与精选。 |
 | [**ShellCrash 发布**](https://channels.closetg.cc/c/ShellClash) | [@ShellClash](https://t.me/ShellClash) | 1.7w | ⚪ 存档 | 支持 Linux 与 OpenWrt 环境的轻量网络工具发布 |
 | [**Flippy OpenWrt/Armbian 固件**](https://channels.closetg.cc/c/openwrt_flippy) | [@openwrt_flippy](https://t.me/openwrt_flippy) | 1.7w | ⚪ 存档 | 软路由与 ARM 盒子 OpenWrt/Armbian 固件更新 |
-| [**PT 风向旗**](https://channels.closetg.cc/c/Ptfxq) | [@Ptfxq](https://t.me/Ptfxq) | 1.7w | ⚪ 存档 | 追踪国内外 PT 站动态、开注消息与存储折腾 |
+| [**PT 风向旗**](https://channels.closetg.cc/c/Ptfxq) | [@Ptfxq](https://t.me/Ptfxq) | 1.7w | 🟢 活跃 | 追踪国内外 PT 站动态、开注消息与存储折腾 |
 | [**AKILE NOTICE**](https://channels.closetg.cc/c/akile_notice) | [@akile_notice](https://t.me/akile_notice) | 1.6w | ⚪ 存档 | Akile 云服务器商家官方公告与维护通知频道 |
 | [**Leonn 的博客｜VPS 与主机**](https://channels.closetg.cc/c/liyuans) | [@liyuans](https://t.me/liyuans) | 1.4w | 🟢 活跃 | 分享性价比主机、VPS 优惠与折腾笔记 |
 | [**主机资讯 & 特价 VPS 补货**](https://channels.closetg.cc/c/GCPCN) | [@GCPCN](https://t.me/GCPCN) | 1.2w | 🟢 活跃 | 主机行业资讯与热门特价 VPS 补货监控提醒 |
@@ -58,8 +58,8 @@
 | [**PQS雲端服務公告**](https://channels.closetg.cc/c/pqsnews) | [@pqsnews](https://t.me/pqsnews) | 2,244 | 🟢 活跃 | 云端主机服务商官方公告频道，发布开售与维护状态 |
 | [**CstoneCloud**](https://channels.closetg.cc/c/cstonecloud) | [@cstonecloud](https://t.me/cstonecloud) | 2,226 | ⚪ 存档 | CstoneCloud 云主机商家官方公告与通知频道 |
 | [**CloudSilk通知频道**](https://channels.closetg.cc/c/bestidc) | [@bestidc](https://t.me/bestidc) | 2,163 | ⚪ 存档 | 海外云服务器提供商官方通知频道，发布产品与维护信息 |
+| [**VmShell VPS Channel**](https://channels.closetg.cc/c/vmshell) | [@vmshell](https://t.me/vmshell) | 1,969 | 🟢 活跃 | VmShell 云数据中心与主机产品官方公告频道 |
 | [**国外VPS测评通知**](https://channels.closetg.cc/c/laoliuvps) | [@laoliuvps](https://t.me/laoliuvps) | 1,799 | 🟢 活跃 | 同步推送海外云服务器测评结果与最新促销优惠信息 |
-| [**VmShell VPS Channel**](https://channels.closetg.cc/c/vmshell) | [@vmshell](https://t.me/vmshell) | 1,714 | 🟢 活跃 | VmShell 云数据中心与主机产品官方公告频道 |
 | [**NovaXNS Alpha News**](https://channels.closetg.cc/c/novaxns) | [@novaxns](https://t.me/novaxns) | 1,657 | ⚪ 存档 | 客制化加密 DNS 服务 NovaXNS 官方动态频道 |
 | [**OPENOS-频道**](https://channels.closetg.cc/c/openos) | [@openos](https://t.me/openos) | 1,615 | ⚪ 存档 | 聚焦服务器、VPS、Linux与NAS路由器教程资讯 |
 | [**主机贴士(zhujitips.com)**](https://channels.closetg.cc/c/BWH1NET) | [@BWH1NET](https://t.me/BWH1NET) | 1,590 | ⚪ 存档 | 主机贴士官方引导频道，分享VPS评测与主机资讯 |

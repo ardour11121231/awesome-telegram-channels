@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **41** 个）· 更新于 `2026-12-31`
+> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **40** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -26,7 +26,7 @@
 | [**江湖中文包官方发布**](https://channels.closetg.cc/c/xiake) | [@xiake](https://t.me/xiake) | 1.3w | ⚪ 存档 | 维护发布完整度 90%+ 的 Telegram 简体/繁体语言包 |
 | [**心灵魔法站**](https://channels.closetg.cc/c/personal_hub) | [@personal_hub](https://t.me/personal_hub) | 1.2w | 🟢 活跃 | 分享实用软件、优质网站与生活随想的个人精选频道 |
 | [**中年人生存报告**](https://channels.closetg.cc/c/dogdairy) | [@dogdairy](https://t.me/dogdairy) | 1.1w | 🟢 活跃 | 关注职场、创业、失业与中年生活经验的交流分享 |
-| [**Tutor Circle 尋補**](https://channels.closetg.cc/c/tutorcircle) | [@tutorcircle](https://t.me/tutorcircle) | 1.1w | 🟢 活跃 | 香港与澳门地区私人补习个案发布及教学配对资讯频道 |
+| [**Tutor Circle 尋補**](https://channels.closetg.cc/c/tutorcircle) | [@tutorcircle](https://t.me/tutorcircle) | 1.1w | ⚪ 存档 | 香港与澳门地区私人补习个案发布及教学配对资讯频道 |
 | [**有用经验计划**](https://channels.closetg.cc/c/HowLab) | [@HowLab](https://t.me/HowLab) | 9,920 | ⚪ 存档 | 分享实用生活与工作经验、打破信息壁垒的干货频道 |
 | [**阿千看世界**](https://channels.closetg.cc/c/kenkigood) | [@kenkigood](https://t.me/kenkigood) | 9,674 | 🟢 活跃 | 台湾博主阿千的信用卡回馈、旅游省钱与理财攻略分享 |
 | [**Channel需要人返工**](https://channels.closetg.cc/c/hotjobshk) | [@hotjobshk](https://t.me/hotjobshk) | 9,645 | 🟢 活跃 | 香港本地兼职、短期及合约工作招聘信息实时推送 |
@@ -49,7 +49,7 @@
 | [**高校Info**](https://channels.closetg.cc/c/univinfo) | [@univinfo](https://t.me/univinfo) | 3,359 | ⚪ 存档 | 汇总各高校电报频道与群聊入口并推送重要校园消息 |
 | [**B**](https://channels.closetg.cc/c/tuixue_b_visa) | [@tuixue_b_visa](https://t.me/tuixue_b_visa) | 3,250 | ⚪ 存档 | 美国 B1/B2 签证面签预约名额实时监测推送频道 |
 | [**润学资料**](https://channels.closetg.cc/c/run_info) | [@run_info](https://t.me/run_info) | 3,097 | ⚪ 存档 | 搜集整理各国移民政策、留学工作与海外移居实用资料 |
-| [**MtF.wiki 中文频道**](https://channels.closetg.cc/c/MtFwiki) | [@MtFwiki](https://t.me/MtFwiki) | 3,078 | ⚪ 存档 | 跨性别中文知识库项目官方频道，发布资讯与文档更新 |
+| [**MtF.wiki 中文频道**](https://channels.closetg.cc/c/MtFwiki) | [@MtFwiki](https://t.me/MtFwiki) | 3,078 | 🟢 活跃 | 跨性别中文知识库项目官方频道，发布资讯与文档更新 |
 | [**美景如画**](https://channels.closetg.cc/c/fineviewX) | [@fineviewX](https://t.me/fineviewX) | 3,076 | 🟢 活跃 | 分享全球壮丽自然风光、秘境胜地与旅行摄影美图 |
 | [**職位空缺．招聘廣告．搵工．Full Time．Part Time．Freelance**](https://channels.closetg.cc/c/hkjobboard) | [@hkjobboard](https://t.me/hkjobboard) | 3,032 | ⚪ 存档 | 汇集香港全职、兼职及自由工作等最新招聘与求职资讯 |
 | [**爱跨周报🏳️‍⚧️**](https://channels.closetg.cc/c/MTFweekly) | [@MTFweekly](https://t.me/MTFweekly) | 2,692 | ⚪ 存档 | 中文跨性别社群每周资讯整理与动态汇总周报频道 |
@@ -98,7 +98,7 @@
 | [**山姆大豬學習筆記**](https://channels.closetg.cc/c/UncleSamPig) | [@UncleSamPig](https://t.me/UncleSamPig) | 401 | ⚪ 存档 | 分享3C数码实用技巧、美食探店与小众旅行生活笔记 |
 | [**奧丁丁體驗ｘ揪你訂房**](https://channels.closetg.cc/c/OwlTingExperiences) | [@OwlTingExperiences](https://t.me/OwlTingExperiences) | 392 | ⚪ 存档 | 奥丁丁官方旅游频道，分享深度旅行体验与特色旅宿资讯 |
 | [**动物保护🌎环境保护**](https://channels.closetg.cc/c/one_green_planet) | [@one_green_planet](https://t.me/one_green_planet) | 383 | ⚪ 存档 | 分享动物保护、生态平衡与绿色环保相关资讯与倡议内容。 |
-| [**台中生活圈大小事頻道**](https://channels.closetg.cc/c/taichungogogo) | [@taichungogogo](https://t.me/taichungogogo) | 344 | 🟢 活跃 | 分享台中本地生活、旅游、建设、活动与政策资讯。 |
+| [**台中生活圈大小事頻道**](https://channels.closetg.cc/c/taichungogogo) | [@taichungogogo](https://t.me/taichungogogo) | 344 | ⚪ 存档 | 分享台中本地生活、旅游、建设、活动与政策资讯。 |
 | [**WeatherSafe 天氣倍安心**](https://channels.closetg.cc/c/WeatherSafe) | [@WeatherSafe](https://t.me/WeatherSafe) | 330 | 🟢 活跃 | 利用AI定期整理天气数据，推送天气速览与安全建议。 |
 | [**TranSOnly / TS0**](https://channels.closetg.cc/c/Trans0nly) | [@Trans0nly](https://t.me/Trans0nly) | 326 | ⚪ 存档 | 跨性别群体新闻动态、医疗资料与社区资讯整理 |
 | [**TMFW**](https://channels.closetg.cc/c/TransitMemeFW) | [@TransitMemeFW](https://t.me/TransitMemeFW) | 260 | ⚪ 存档 | 分享城市轨道交通与铁路出行趣闻的轻科普频道 |

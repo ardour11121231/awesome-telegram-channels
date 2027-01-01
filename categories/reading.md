@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **37** 个）· 更新于 `2026-12-31`
+> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **38** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -66,7 +66,7 @@
 | [**写作交流**](https://channels.closetg.cc/c/writing_discuss) | [@writing_discuss](https://t.me/writing_discuss) | 5,049 | ⚪ 存档 | 面向中文读者的阅读笔记、文学作品推荐与写作交流 |
 | [**NASA 每日天文图片 APOD**](https://channels.closetg.cc/c/APOD_hans) | [@APOD_hans](https://t.me/APOD_hans) | 4,854 | ⚪ 存档 | 每日同步 NASA 天文摄影作品与中文科普解读 |
 | [**三联生活周刊分享**](https://channels.closetg.cc/c/lifeweeksharing) | [@lifeweeksharing](https://t.me/lifeweeksharing) | 4,841 | ⚪ 存档 | 定期更新《三联生活周刊》等文化生活杂志 |
-| [**有声故事**](https://channels.closetg.cc/c/youshenggushi) | [@youshenggushi](https://t.me/youshenggushi) | 4,766 | ⚪ 存档 | 纯净无广告的有声小说、评书、相声与电台故事分享 |
+| [**有声故事**](https://channels.closetg.cc/c/youshenggushi) | [@youshenggushi](https://t.me/youshenggushi) | 4,766 | 🟢 活跃 | 纯净无广告的有声小说、评书、相声与电台故事分享 |
 | [**一页桂花糕**](https://channels.closetg.cc/c/magazineforfree) | [@magazineforfree](https://t.me/magazineforfree) | 4,700 | ⚪ 存档 | 分享各类杂志期刊、精选图书、新闻与文化话题随想 |
 | [**十三月评论**](https://channels.closetg.cc/c/elevemberreview) | [@elevemberreview](https://t.me/elevemberreview) | 4,639 | ⚪ 存档 | 推送现当代历史研究与政治经济学方向的深度阅读文章 |
 | [**全能搜书/频道**](https://channels.closetg.cc/c/soushu456) | [@soushu456](https://t.me/soushu456) | 4,596 | 🟢 活跃 | 分享电子书搜索工具与优质书单推荐的阅读资源频道 |
@@ -107,7 +107,7 @@
 | [**阅读理解**](https://channels.closetg.cc/c/Epubdzs) | [@Epubdzs](https://t.me/Epubdzs) | 1,759 | ⚪ 存档 | 分享电子书相关资讯与优质书目，主打排版精良的电子读物 |
 | [**In The Flux**](https://channels.closetg.cc/c/intheflux) | [@intheflux](https://t.me/intheflux) | 1,740 | 🟢 活跃 | 聚焦文化、艺术与前沿技术交叉领域的高质量信息流 |
 | [**NEJS - New England Journal of Stupid**](https://channels.closetg.cc/c/nejschannel) | [@nejschannel](https://t.me/nejschannel) | 1,663 | ⚪ 存档 | 台湾循证医学与临床药学实证知识科普博客官方频道 |
-| [**主内信仰资源分享**](https://channels.closetg.cc/c/zhuneiziyuan) | [@zhuneiziyuan](https://t.me/zhuneiziyuan) | 1,623 | 🟢 活跃 | 分享基督教信仰电子书、相关应用与学习网站资源 |
+| [**主内信仰资源分享**](https://channels.closetg.cc/c/zhuneiziyuan) | [@zhuneiziyuan](https://t.me/zhuneiziyuan) | 1,623 | ⚪ 存档 | 分享基督教信仰电子书、相关应用与学习网站资源 |
 | [**三余书窝**](https://channels.closetg.cc/c/Booksnook) | [@Booksnook](https://t.me/Booksnook) | 1,621 | ⚪ 存档 | 整理分享人文、社科、历史、哲学与小说等电子书 |
 | [**【看ig學英文】用功學習區**](https://channels.closetg.cc/c/english_ig) | [@english_ig](https://t.me/english_ig) | 1,581 | ⚪ 存档 | 分享英语考题解析、语法教学与学习模板的读书区频道 |
 | [**网页剪报**](https://channels.closetg.cc/c/web_record) | [@web_record](https://t.me/web_record) | 1,556 | ⚪ 存档 | 收集并记录优质网页文章与网络资讯的中文剪报频道 |
@@ -126,8 +126,8 @@
 | [**Kindle 特价书**](https://channels.closetg.cc/c/KindleBookDeals) | [@KindleBookDeals](https://t.me/KindleBookDeals) | 1,282 | ⚪ 存档 | 每日自动推送Kindle特价电子书信息与精选书单推荐 |
 | [**多数派Masses**](https://channels.closetg.cc/c/masses2020) | [@masses2020](https://t.me/masses2020) | 1,282 | ⚪ 存档 | 关注社会议题、劳动者处境与思想交流的青年评论平台 |
 | [**Oilbeater 的自习室**](https://channels.closetg.cc/c/oilbeater_studyroom) | [@oilbeater_studyroom](https://t.me/oilbeater_studyroom) | 1,275 | ⚪ 存档 | 读书笔记、计算机技术、冷知识与随笔分享 |
-| [**今日诗词**](https://channels.closetg.cc/c/jinrishici) | [@jinrishici](https://t.me/jinrishici) | 1,258 | 🟢 活跃 | 每日推送一首中国古典诗词赏析 |
-| [**ALA数据分析/高质量数据集/图书/电子书工具**](https://channels.closetg.cc/c/alanalysisfocus) | [@alanalysisfocus](https://t.me/alanalysisfocus) | 1,227 | ⚪ 存档 | 分享数据分析、高质量数据集及中文公开电子书工具 |
+| [**ALA数据分析/高质量数据集/图书/电子书工具**](https://channels.closetg.cc/c/alanalysisfocus) | [@alanalysisfocus](https://t.me/alanalysisfocus) | 1,227 | 🟢 活跃 | 分享数据分析、高质量数据集及中文公开电子书工具 |
+| [**今日诗词**](https://channels.closetg.cc/c/jinrishici) | [@jinrishici](https://t.me/jinrishici) | 1,223 | 🟢 活跃 | 每日推送一首中国古典诗词赏析 |
 | [**读•书**](https://channels.closetg.cc/c/readingeventhosting) | [@readingeventhosting](https://t.me/readingeventhosting) | 1,163 | ⚪ 存档 | 汇总语音读书社群的线上阅读活动预告与书友交流信息 |
 | [**Kindle 电子书精品降价**](https://channels.closetg.cc/c/kindlePrice) | [@kindlePrice](https://t.me/kindlePrice) | 1,107 | ⚪ 存档 | 每日精选推送Kindle中文电子书限时降价优惠信息 |
 | [**高中资料の储存库**](https://channels.closetg.cc/c/High_School_Tutorial) | [@High_School_Tutorial](https://t.me/High_School_Tutorial) | 1,106 | ⚪ 存档 | 整理并分享高中各科学习参考资料与备考资源的频道 |

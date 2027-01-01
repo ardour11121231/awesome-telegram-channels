@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-31`
+> 高画质动画、轻小说与插画、无损音乐与古典乐鉴赏 · 共收录 **52** 个干净频道（近 7 天活跃 **19** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -26,7 +26,7 @@
 | [**未响 FutureEcho｜无损音乐**](https://channels.closetg.cc/c/FutureEcho_Notice) | [@FutureEcho_Notice](https://t.me/FutureEcho_Notice) | 6,671 | ⚪ 存档 | 无损音乐点播与曲库更新官方公告频道 |
 | [**夸克网盘动漫资源**](https://channels.closetg.cc/c/kuakedongman) | [@kuakedongman](https://t.me/kuakedongman) | 6,002 | ⚪ 存档 | 分享各类动画剧集与动漫电影的夸克网盘高清资源 |
 | [**点歌的人**](https://channels.closetg.cc/c/diange_music) | [@diange_music](https://t.me/diange_music) | 5,460 | ⚪ 存档 | 专注分享无损品质音乐与日常宝藏歌单推荐 |
-| [**Sweet Channel**](https://channels.closetg.cc/c/SweetSub) | [@SweetSub](https://t.me/SweetSub) | 5,335 | 🟢 活跃 | 中文动漫字幕组 SweetSub 官方作品通告与字幕发布 |
+| [**Sweet Channel**](https://channels.closetg.cc/c/SweetSub) | [@SweetSub](https://t.me/SweetSub) | 5,345 | 🟢 活跃 | 中文动漫字幕组 SweetSub 官方作品通告与字幕发布 |
 | [**XV520 免费音乐频道**](https://channels.closetg.cc/c/XV520) | [@XV520](https://t.me/XV520) | 4,859 | ⚪ 存档 | 分享高品质与无损音乐下载及实用听歌软件 |
 | [**国漫频道 《Anime Mansion》**](https://channels.closetg.cc/c/GuoManCN) | [@GuoManCN](https://t.me/GuoManCN) | 4,705 | 🟢 活跃 | 分享高清国产动画与热门番剧资源的动漫交流频道 |
 | [**无损音乐/经典老歌/抖音流行/免费音乐**](https://channels.closetg.cc/c/yinyue555) | [@yinyue555](https://t.me/yinyue555) | 3,873 | ⚪ 存档 | 免费分享无损音质经典老歌与流行音乐并支持点歌 |
@@ -45,7 +45,7 @@
 | [**EnjoyACG‖动画资讯推送**](https://channels.closetg.cc/c/EnjoyACG) | [@EnjoyACG](https://t.me/EnjoyACG) | 1,436 | ⚪ 存档 | 持续推送日本新番动态、动画资讯与二次元情报 |
 | [**A-SOUL推送**](https://channels.closetg.cc/c/ASOUL_Updates) | [@ASOUL_Updates](https://t.me/ASOUL_Updates) | 1,371 | ⚪ 存档 | 虚拟偶像A-SOUL动态更新监测与归档检索频道 |
 | [**LoveIdol - 版聊/吐槽/发布**](https://channels.closetg.cc/c/loveidol) | [@loveidol](https://t.me/loveidol) | 1,332 | 🟢 活跃 | 偶像文化、音游与ACG综合资讯转发及同好交流频道 |
-| [**LoveVTuber - VTuber 信息交流站**](https://channels.closetg.cc/c/lovevtuber) | [@lovevtuber](https://t.me/lovevtuber) | 1,241 | ⚪ 存档 | 实时推送虚拟主播与VTuber圈层动态及情报资讯 |
+| [**LoveVTuber - VTuber 信息交流站**](https://channels.closetg.cc/c/lovevtuber) | [@lovevtuber](https://t.me/lovevtuber) | 1,241 | 🟢 活跃 | 实时推送虚拟主播与VTuber圈层动态及情报资讯 |
 | [**七海Nana7mi**](https://channels.closetg.cc/c/nana7mi_official) | [@nana7mi_official](https://t.me/nana7mi_official) | 1,187 | 🟢 活跃 | 虚拟艺人七海动态资讯与精彩内容归档分享频道 |
 | [**动漫花园每日新番 简体 RSS**](https://channels.closetg.cc/c/dmhy_rss) | [@dmhy_rss](https://t.me/dmhy_rss) | 1,116 | ⚪ 存档 | 每日自动推送动漫花园简体中文新番更新RSS资讯 |
 | [**音乐小本本｜古典乐笔记**](https://channels.closetg.cc/c/PaulsNote) | [@PaulsNote](https://t.me/PaulsNote) | 559 | ⚪ 存档 | 古典音乐、音乐学与乐理知识个人随笔 |

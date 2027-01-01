@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **18** 个）· 更新于 `2026-12-31`
+> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -18,10 +18,10 @@
 | [**Stash Channel**](https://channels.closetg.cc/c/StashFeed) | [@StashFeed](https://t.me/StashFeed) | 2.5w | 🟢 活跃 | iOS / macOS 网络调试工具 Stash 官方发布频道 |
 | [**IPAPatch**](https://channels.closetg.cc/c/IPAPatch) | [@IPAPatch](https://t.me/IPAPatch) | 1.8w | ⚪ 存档 | iOS 无根越狱软件源及苹果插件开发更新发布频道 |
 | [**eSIM 情报分享**](https://channels.closetg.cc/c/eSIMhelp) | [@eSIMhelp](https://t.me/eSIMhelp) | 1.4w | ⚪ 存档 | 跨境 eSIM 套餐情报与海外手机卡实测体验 |
-| [**Drivemby**](https://channels.closetg.cc/c/forwardplayer) | [@forwardplayer](https://t.me/forwardplayer) | 1.3w | 🟢 活跃 | 苹果端网盘视频刮削播放器 Forward 更新频道 |
-| [**iBeta 尝鲜派**](https://channels.closetg.cc/c/ibeta_channel) | [@ibeta_channel](https://t.me/ibeta_channel) | 1.3w | ⚪ 存档 | 追踪 iOS / macOS / iPadOS 测试版更新与尝鲜资讯 |
+| [**Drivemby**](https://channels.closetg.cc/c/forwardplayer) | [@forwardplayer](https://t.me/forwardplayer) | 1.3w | ⚪ 存档 | 苹果端网盘视频刮削播放器 Forward 更新频道 |
+| [**iBeta 尝鲜派**](https://channels.closetg.cc/c/ibeta_channel) | [@ibeta_channel](https://t.me/ibeta_channel) | 1.3w | 🟢 活跃 | 追踪 iOS / macOS / iPadOS 测试版更新与尝鲜资讯 |
 | [**App Store 限免应用**](https://channels.closetg.cc/c/ooapps) | [@ooapps](https://t.me/ooapps) | 1.3w | 🟢 活跃 | 推送 App Store 优质限时免费与冰点降价应用 |
-| [**NewMobileLife**](https://channels.closetg.cc/c/newmobilelife) | [@newmobilelife](https://t.me/newmobilelife) | 1.3w | 🟢 活跃 | 限时免费情报、Apple 资讯与实用数码技巧 |
+| [**NewMobileLife**](https://channels.closetg.cc/c/newmobilelife) | [@newmobilelife](https://t.me/newmobilelife) | 1.3w | ⚪ 存档 | 限时免费情报、Apple 资讯与实用数码技巧 |
 | [**折腾 App 探索｜iOS 限免与 TF**](https://channels.closetg.cc/c/TossTF) | [@TossTF](https://t.me/TossTF) | 1.2w | 🟢 活跃 | 每日挖掘 iOS 限免应用与 TestFlight 测试名额 |
 | [**Loon Community News**](https://channels.closetg.cc/c/Loon_Community) | [@Loon_Community](https://t.me/Loon_Community) | 1.1w | ⚪ 存档 | iOS 网络工具 Loon 第三方社区插件与动态资讯频道 |
 | [**Surge TestFlight Feed**](https://channels.closetg.cc/c/SurgeTestFlightFeed) | [@SurgeTestFlightFeed](https://t.me/SurgeTestFlightFeed) | 1.1w | ⚪ 存档 | Surge 全平台官方测试版更新日志推送频道 |

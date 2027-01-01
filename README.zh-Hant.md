@@ -6,11 +6,11 @@
 
 [![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-1265%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)
 [![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-16%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2026--12--31-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2027--01--01-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
-免登入網頁檢索 100,084+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
+免登入網頁檢索 100,513+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
 
 </div>
 
@@ -37,7 +37,7 @@
 <a id="主題目錄"></a>
 ## 🗂 主題目錄
 
-共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **383** 個）
+共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **392** 個）
 
 | 分類 | 數量 | 涵蓋方向 |
 | :--- | :---: | :--- |
@@ -94,13 +94,13 @@
 
 | 頻道 | Username | 訂閱 | 狀態 | 簡介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**数字牧民 LC**](https://channels.closetg.cc/c/digitalnomadlc) | [@digitalnomadlc](https://t.me/digitalnomadlc) | 5.5w | ⚪ 存檔 | AI 工具評測、數字游民與自動化效率内容同步 |
+| [**数字牧民 LC**](https://channels.closetg.cc/c/digitalnomadlc) | [@digitalnomadlc](https://t.me/digitalnomadlc) | 5.5w | 🟢 活躍 | AI 工具評測、數字游民與自動化效率内容同步 |
 | [**AI 中文社区**](https://channels.closetg.cc/c/LptTech) | [@LptTech](https://t.me/LptTech) | 4.1w | ⚪ 存檔 | 追蹤 AI 領域前沿產品、模型發布與社群討論 |
 | [**AI绘画｜AI视频 / AI音乐**](https://channels.closetg.cc/c/AI_Pintura) | [@AI_Pintura](https://t.me/AI_Pintura) | 3.5w | 🟢 活躍 | 分享AI繪畫、影片、音樂創作及圖像影片处理實用技巧。 |
 | [**AI 探索指南**](https://channels.closetg.cc/c/aigc1024) | [@aigc1024](https://t.me/aigc1024) | 3.5w | 🟢 活躍 | 分享 AIGC 最新工具、開源專案與行業大事件 |
 | [**ChatGPT 精选**](https://channels.closetg.cc/c/AwesomeChatGPT) | [@AwesomeChatGPT](https://t.me/AwesomeChatGPT) | 1.3w | ⚪ 存檔 | 精選 ChatGPT 及大模型實用工具與提示詞資源 |
 | [**ChatGPT / AI 新闻聚合**](https://channels.closetg.cc/c/AI_News_CN) | [@AI_News_CN](https://t.me/AI_News_CN) | 1.3w | 🟢 活躍 | 匯集全網 AI 與主流大模型動態及服務状態通知 |
-| [**AI Copilot**](https://channels.closetg.cc/c/AI_Copilot_Channel) | [@AI_Copilot_Channel](https://t.me/AI_Copilot_Channel) | 1.1w | ⚪ 存檔 | 非營利中文 AI 資訊與開源模型動態頻道 |
+| [**AI Copilot**](https://channels.closetg.cc/c/AI_Copilot_Channel) | [@AI_Copilot_Channel](https://t.me/AI_Copilot_Channel) | 1.1w | 🟢 活躍 | 非營利中文 AI 資訊與開源模型動態頻道 |
 | [**Roller / Agent Swarms 中文社区**](https://channels.closetg.cc/c/rollerrolling) | [@rollerrolling](https://t.me/rollerrolling) | 8,511 | ⚪ 存檔 | 聚焦大模型、AI智慧體與前沿科技產品的中文日記 |
 | [**AI News**](https://channels.closetg.cc/c/aigcnote) | [@aigcnote](https://t.me/aigcnote) | 7,665 | ⚪ 存檔 | 精選人工智能行業重磅新聞與前沿創新產品動態頻道 |
 | [**Personal Agent & Harness**](https://channels.closetg.cc/c/openclaw1024) | [@openclaw1024](https://t.me/openclaw1024) | 6,697 | 🟢 活躍 | 分享自主智慧體 Agent 框架玩法、工作流與實踐經驗 |
@@ -167,13 +167,13 @@
 | [**互联网从业者充电站**](https://channels.closetg.cc/c/https1024) | [@https1024](https://t.me/https1024) | 3.0w | ⚪ 存檔 | 面向程序员、產品、設計與運營的互聯網行業干貨分享。 |
 | [**cnBeta 中文业界资讯站**](https://channels.closetg.cc/c/cnbeta_com) | [@cnbeta_com](https://t.me/cnbeta_com) | 2.7w | 🟢 活躍 | 老牌 IT 業界新聞與科技資訊實時推送 |
 | [**Voyager HyperOS Update**](https://channels.closetg.cc/c/VoyagerMIUIUpdate) | [@VoyagerMIUIUpdate](https://t.me/VoyagerMIUIUpdate) | 2.2w | 🟢 活躍 | 小米澎湃 OS 與 MIUI 系統應用版本提取及更新推送 |
-| [**科技圈的日常**](https://channels.closetg.cc/c/misakatech) | [@misakatech](https://t.me/misakatech) | 1.9w | ⚪ 存檔 | 關注科技圈大事件與互聯網產品動態 |
+| [**科技圈的日常**](https://channels.closetg.cc/c/misakatech) | [@misakatech](https://t.me/misakatech) | 1.9w | 🟢 活躍 | 關注科技圈大事件與互聯網產品動態 |
 | [**Efficiency资源干货全收录**](https://channels.closetg.cc/c/quanshoulu) | [@quanshoulu](https://t.me/quanshoulu) | 1.7w | ⚪ 存檔 | 收錄推送優質開源專案、AI工具、效率教程與實用網站。 |
 | [**小道消息**](https://channels.closetg.cc/c/WebNoteslah) | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | 🟢 活躍 | 互聯網行業觀察、產品思考與科技動態 |
 | [**sirpdboy-openwrt固件分享频道**](https://channels.closetg.cc/c/sirpdboy_openwrt) | [@sirpdboy_openwrt](https://t.me/sirpdboy_openwrt) | 1.5w | ⚪ 存檔 | 開源路由器系統OpenWrt定製固件編譯與更新發布頻道。 |
 | [**科技爱好者周刊**](https://channels.closetg.cc/c/scitech_fans) | [@scitech_fans](https://t.me/scitech_fans) | 1.4w | ⚪ 存檔 | 阮一峰授權同步，每周五分享值得關注的科技内容 |
 | [**caoz 的梦呓**](https://channels.closetg.cc/c/caozsay) | [@caozsay](https://t.me/caozsay) | 1.4w | ⚪ 存檔 | 互聯網創業、技術成長與商業邏輯思考隨筆 |
-| [**灵车漂移**](https://channels.closetg.cc/c/Hearse_Drifting) | [@Hearse_Drifting](https://t.me/Hearse_Drifting) | 1.0w | 🟢 活躍 | 消費電子撿漏與數碼硬體避坑觀察 |
+| [**灵车漂移**](https://channels.closetg.cc/c/Hearse_Drifting) | [@Hearse_Drifting](https://t.me/Hearse_Drifting) | 1.0w | ⚪ 存檔 | 消費電子撿漏與數碼硬體避坑觀察 |
 | [**KoolCenter LEDE & iStoreOS 固件**](https://channels.closetg.cc/c/koollede) | [@koollede](https://t.me/koollede) | 1.0w | ⚪ 存檔 | 官方OpenWrt與iStoreOS路由器固件發布 |
 | [**Magisk模块开发与交流-通知/文件**](https://channels.closetg.cc/c/xiao_baiyang) | [@xiao_baiyang](https://t.me/xiao_baiyang) | 9,731 | ⚪ 存檔 | 安卓Magisk模塊開發教程、實用模塊與文件分享 |
 | [**科技玩家**](https://channels.closetg.cc/c/kejiwanjiarss) | [@kejiwanjiarss](https://t.me/kejiwanjiarss) | 9,698 | ⚪ 存檔 | 科技玩家部落格文章實時推送，涵蓋NAS與數碼折騰 |
@@ -190,7 +190,7 @@
 
 | 頻道 | Username | 訂閱 | 狀態 | 簡介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**竹新社**](https://channels.closetg.cc/c/tnews365) | [@tnews365](https://t.me/tnews365) | 15.4w | ⚪ 存檔 | 7×24 編譯國內外主流媒體即時新聞快訊 |
+| [**竹新社**](https://channels.closetg.cc/c/tnews365) | [@tnews365](https://t.me/tnews365) | 15.4w | 🟢 活躍 | 7×24 編譯國內外主流媒體即時新聞快訊 |
 | [**RTHK 即時新聞**](https://channels.closetg.cc/c/rthk_new_c) | [@rthk_new_c](https://t.me/rthk_new_c) | 5.4w | 🟢 活躍 | 香港電台中文即時新聞播報 |
 | [**星洲日报 Sin Chew Daily**](https://channels.closetg.cc/c/sinchewtelegram) | [@sinchewtelegram](https://t.me/sinchewtelegram) | 4.4w | 🟢 活躍 | 馬来西亚星洲日報官方頻道，每日推送即時與重要新聞。 |
 | [**全港交通消息**](https://channels.closetg.cc/c/HK_Traffic_News) | [@HK_Traffic_News](https://t.me/HK_Traffic_News) | 4.4w | 🟢 活躍 | 香港即時公共交通與路況資訊推送 |
@@ -232,10 +232,10 @@
 | [**Stash Channel**](https://channels.closetg.cc/c/StashFeed) | [@StashFeed](https://t.me/StashFeed) | 2.5w | 🟢 活躍 | iOS / macOS 網路調試工具 Stash 官方發布頻道 |
 | [**IPAPatch**](https://channels.closetg.cc/c/IPAPatch) | [@IPAPatch](https://t.me/IPAPatch) | 1.8w | ⚪ 存檔 | iOS 無根越狱軟體源及蘋果插件開發更新發布頻道 |
 | [**eSIM 情报分享**](https://channels.closetg.cc/c/eSIMhelp) | [@eSIMhelp](https://t.me/eSIMhelp) | 1.4w | ⚪ 存檔 | 跨境 eSIM 套餐情報與海外手機卡實測體驗 |
-| [**Drivemby**](https://channels.closetg.cc/c/forwardplayer) | [@forwardplayer](https://t.me/forwardplayer) | 1.3w | 🟢 活躍 | 蘋果端雲端硬碟影片刮削播放器 Forward 更新頻道 |
-| [**iBeta 尝鲜派**](https://channels.closetg.cc/c/ibeta_channel) | [@ibeta_channel](https://t.me/ibeta_channel) | 1.3w | ⚪ 存檔 | 追蹤 iOS / macOS / iPadOS 測試版更新與嘗鮮資訊 |
+| [**Drivemby**](https://channels.closetg.cc/c/forwardplayer) | [@forwardplayer](https://t.me/forwardplayer) | 1.3w | ⚪ 存檔 | 蘋果端雲端硬碟影片刮削播放器 Forward 更新頻道 |
+| [**iBeta 尝鲜派**](https://channels.closetg.cc/c/ibeta_channel) | [@ibeta_channel](https://t.me/ibeta_channel) | 1.3w | 🟢 活躍 | 追蹤 iOS / macOS / iPadOS 測試版更新與嘗鮮資訊 |
 | [**App Store 限免应用**](https://channels.closetg.cc/c/ooapps) | [@ooapps](https://t.me/ooapps) | 1.3w | 🟢 活躍 | 推送 App Store 優質限時免費與冰點降價應用 |
-| [**NewMobileLife**](https://channels.closetg.cc/c/newmobilelife) | [@newmobilelife](https://t.me/newmobilelife) | 1.3w | 🟢 活躍 | 限時免費情報、Apple 資訊與實用數碼技巧 |
+| [**NewMobileLife**](https://channels.closetg.cc/c/newmobilelife) | [@newmobilelife](https://t.me/newmobilelife) | 1.3w | ⚪ 存檔 | 限時免費情報、Apple 資訊與實用數碼技巧 |
 | [**折腾 App 探索｜iOS 限免与 TF**](https://channels.closetg.cc/c/TossTF) | [@TossTF](https://t.me/TossTF) | 1.2w | 🟢 活躍 | 每日挖掘 iOS 限免應用與 TestFlight 測試名額 |
 | [**Loon Community News**](https://channels.closetg.cc/c/Loon_Community) | [@Loon_Community](https://t.me/Loon_Community) | 1.1w | ⚪ 存檔 | iOS 網路工具 Loon 第三方社群插件與動態資訊頻道 |
 | [**Surge TestFlight Feed**](https://channels.closetg.cc/c/SurgeTestFlightFeed) | [@SurgeTestFlightFeed](https://t.me/SurgeTestFlightFeed) | 1.1w | ⚪ 存檔 | Surge 全平台官方測試版更新日誌推送頻道 |
@@ -286,7 +286,7 @@
 
 | 頻道 | Username | 訂閱 | 狀態 | 簡介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**Duyao｜SpeedTest 网络测速**](https://channels.closetg.cc/c/DuyaoSS) | [@DuyaoSS](https://t.me/DuyaoSS) | 6.8w | ⚪ 存檔 | 長期網路線路測速觀察與科技生活資訊轉發 |
+| [**Duyao｜SpeedTest 网络测速**](https://channels.closetg.cc/c/DuyaoSS) | [@DuyaoSS](https://t.me/DuyaoSS) | 6.8w | 🟢 活躍 | 長期網路線路測速觀察與科技生活資訊轉發 |
 | [**Surge & Loon & QX 脚本收集**](https://channels.closetg.cc/c/NobyDa) | [@NobyDa](https://t.me/NobyDa) | 6.2w | 🟢 活躍 | 知名開源作者維護的網路調試工具腳本與規則更新 |
 | [**Skyline Connect 公告板**](https://channels.closetg.cc/c/skylineconnect_announcement) | [@skylineconnect_announcement](https://t.me/skylineconnect_announcement) | 5.1w | 🟢 活躍 | 日本與新加坡雲伺服器、獨立伺服器及網路传输服務公告。 |
 | [**可莉日常｜Loon 资源**](https://channels.closetg.cc/c/ibilibili) | [@ibilibili](https://t.me/ibilibili) | 4.3w | 🟢 活躍 | 整理分享 iOS Loon 插件、模塊與配置資源 |
@@ -295,7 +295,7 @@
 | [**NodeSeek官方频道**](https://channels.closetg.cc/c/nodeseekc) | [@nodeseekc](https://t.me/nodeseekc) | 2.5w | 🟢 活躍 | 中文VPS與雲主機社群NodeSeek官方公告與精選。 |
 | [**ShellCrash 发布**](https://channels.closetg.cc/c/ShellClash) | [@ShellClash](https://t.me/ShellClash) | 1.7w | ⚪ 存檔 | 支持 Linux 與 OpenWrt 環境的輕量網路工具發布 |
 | [**Flippy OpenWrt/Armbian 固件**](https://channels.closetg.cc/c/openwrt_flippy) | [@openwrt_flippy](https://t.me/openwrt_flippy) | 1.7w | ⚪ 存檔 | 軟路由與 ARM 盒子 OpenWrt/Armbian 固件更新 |
-| [**PT 风向旗**](https://channels.closetg.cc/c/Ptfxq) | [@Ptfxq](https://t.me/Ptfxq) | 1.7w | ⚪ 存檔 | 追蹤國內外 PT 站動態、開注消息與存儲折騰 |
+| [**PT 风向旗**](https://channels.closetg.cc/c/Ptfxq) | [@Ptfxq](https://t.me/Ptfxq) | 1.7w | 🟢 活躍 | 追蹤國內外 PT 站動態、開注消息與存儲折騰 |
 | [**AKILE NOTICE**](https://channels.closetg.cc/c/akile_notice) | [@akile_notice](https://t.me/akile_notice) | 1.6w | ⚪ 存檔 | Akile 雲伺服器商家官方公告與維護通知頻道 |
 | [**Leonn 的博客｜VPS 与主机**](https://channels.closetg.cc/c/liyuans) | [@liyuans](https://t.me/liyuans) | 1.4w | 🟢 活躍 | 分享性價比主機、VPS 優惠與折騰筆記 |
 | [**主机资讯 & 特价 VPS 补货**](https://channels.closetg.cc/c/GCPCN) | [@GCPCN](https://t.me/GCPCN) | 1.2w | 🟢 活躍 | 主機行業資訊與熱門特價 VPS 補貨監控提醒 |
@@ -510,7 +510,7 @@
 | [**瞎玩菌｜PC 与主机游戏**](https://channels.closetg.cc/c/blindgamer) | [@blindgamer](https://t.me/blindgamer) | 1.1w | 🟢 活躍 | 聚焦 PC 與主機游戏見聞、評測趣圖與玩家資訊 |
 | [**Genshin Null**](https://channels.closetg.cc/c/GenshinNull) | [@GenshinNull](https://t.me/GenshinNull) | 7,531 | ⚪ 存檔 | 原神游戏社群資訊與版本動態更新雙語資訊頻道 |
 | [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | 🟢 活躍 | 任天堂 Switch 中文游戏新聞、港服資訊與網路状態 |
-| [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | ⚪ 存檔 | 聚焦游戏文化、網路審查觀察與科普雜谈的原創微部落格 |
+| [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | 🟢 活躍 | 聚焦游戏文化、網路審查觀察與科普雜谈的原創微部落格 |
 | [**追尾游戏热点**](https://channels.closetg.cc/c/Vwyxrd) | [@Vwyxrd](https://t.me/Vwyxrd) | 4,290 | 🟢 活躍 | 分享Steam與主機游戏熱點資訊、史低折扣與游玩推薦 |
 | [**Ingress 中文**](https://channels.closetg.cc/c/IngressChinese) | [@IngressChinese](https://t.me/IngressChinese) | 3,717 | ⚪ 存檔 | AR 實景游戏 Ingress 中文資訊與活動通知 |
 | [**音游沙雕频道**](https://channels.closetg.cc/c/yingyoushadiao) | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活躍 | 音樂游戏玩家社群梗圖、資訊與日常分享 |
@@ -552,7 +552,7 @@
 | [**未响 FutureEcho｜无损音乐**](https://channels.closetg.cc/c/FutureEcho_Notice) | [@FutureEcho_Notice](https://t.me/FutureEcho_Notice) | 6,671 | ⚪ 存檔 | 無損音樂點播與曲庫更新官方公告頻道 |
 | [**夸克网盘动漫资源**](https://channels.closetg.cc/c/kuakedongman) | [@kuakedongman](https://t.me/kuakedongman) | 6,002 | ⚪ 存檔 | 分享各類動畫劇集與動漫電影的夸克雲端硬碟高清資源 |
 | [**点歌的人**](https://channels.closetg.cc/c/diange_music) | [@diange_music](https://t.me/diange_music) | 5,460 | ⚪ 存檔 | 專注分享無損品質音樂與日常宝藏歌單推薦 |
-| [**Sweet Channel**](https://channels.closetg.cc/c/SweetSub) | [@SweetSub](https://t.me/SweetSub) | 5,335 | 🟢 活躍 | 中文動漫字幕組 SweetSub 官方作品通告與字幕發布 |
+| [**Sweet Channel**](https://channels.closetg.cc/c/SweetSub) | [@SweetSub](https://t.me/SweetSub) | 5,345 | 🟢 活躍 | 中文動漫字幕組 SweetSub 官方作品通告與字幕發布 |
 | [**XV520 免费音乐频道**](https://channels.closetg.cc/c/XV520) | [@XV520](https://t.me/XV520) | 4,859 | ⚪ 存檔 | 分享高品質與無損音樂下載及實用聽歌軟體 |
 
 👉 **[查看「動漫、二次元與無損音樂」全部 52 個頻道 →](categories/acg.md)**
@@ -584,7 +584,7 @@
 | [**江湖中文包官方发布**](https://channels.closetg.cc/c/xiake) | [@xiake](https://t.me/xiake) | 1.3w | ⚪ 存檔 | 維護發布完整度 90%+ 的 Telegram 簡體/繁體語言包 |
 | [**心灵魔法站**](https://channels.closetg.cc/c/personal_hub) | [@personal_hub](https://t.me/personal_hub) | 1.2w | 🟢 活躍 | 分享實用軟體、優質網站與生活隨想的個人精選頻道 |
 | [**中年人生存报告**](https://channels.closetg.cc/c/dogdairy) | [@dogdairy](https://t.me/dogdairy) | 1.1w | 🟢 活躍 | 關注職場、創業、失業與中年生活經驗的交流分享 |
-| [**Tutor Circle 尋補**](https://channels.closetg.cc/c/tutorcircle) | [@tutorcircle](https://t.me/tutorcircle) | 1.1w | 🟢 活躍 | 香港與澳門地區私人補習個案發布及教學配对資訊頻道 |
+| [**Tutor Circle 尋補**](https://channels.closetg.cc/c/tutorcircle) | [@tutorcircle](https://t.me/tutorcircle) | 1.1w | ⚪ 存檔 | 香港與澳門地區私人補習個案發布及教學配对資訊頻道 |
 | [**有用经验计划**](https://channels.closetg.cc/c/HowLab) | [@HowLab](https://t.me/HowLab) | 9,920 | ⚪ 存檔 | 分享實用生活與工作經驗、打破資訊壁垒的干貨頻道 |
 
 👉 **[查看「遠程工作、生活與實用」全部 117 個頻道 →](categories/lifestyle.md)**

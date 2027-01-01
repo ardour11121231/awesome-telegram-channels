@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **29** 个）· 更新于 `2026-12-31`
+> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -17,13 +17,13 @@
 | [**互联网从业者充电站**](https://channels.closetg.cc/c/https1024) | [@https1024](https://t.me/https1024) | 3.0w | ⚪ 存档 | 面向程序员、产品、设计与运营的互联网行业干货分享。 |
 | [**cnBeta 中文业界资讯站**](https://channels.closetg.cc/c/cnbeta_com) | [@cnbeta_com](https://t.me/cnbeta_com) | 2.7w | 🟢 活跃 | 老牌 IT 业界新闻与科技资讯实时推送 |
 | [**Voyager HyperOS Update**](https://channels.closetg.cc/c/VoyagerMIUIUpdate) | [@VoyagerMIUIUpdate](https://t.me/VoyagerMIUIUpdate) | 2.2w | 🟢 活跃 | 小米澎湃 OS 与 MIUI 系统应用版本提取及更新推送 |
-| [**科技圈的日常**](https://channels.closetg.cc/c/misakatech) | [@misakatech](https://t.me/misakatech) | 1.9w | ⚪ 存档 | 关注科技圈大事件与互联网产品动态 |
+| [**科技圈的日常**](https://channels.closetg.cc/c/misakatech) | [@misakatech](https://t.me/misakatech) | 1.9w | 🟢 活跃 | 关注科技圈大事件与互联网产品动态 |
 | [**Efficiency资源干货全收录**](https://channels.closetg.cc/c/quanshoulu) | [@quanshoulu](https://t.me/quanshoulu) | 1.7w | ⚪ 存档 | 收录推送优质开源项目、AI工具、效率教程与实用网站。 |
 | [**小道消息**](https://channels.closetg.cc/c/WebNoteslah) | [@WebNoteslah](https://t.me/WebNoteslah) | 1.7w | 🟢 活跃 | 互联网行业观察、产品思考与科技动态 |
 | [**sirpdboy-openwrt固件分享频道**](https://channels.closetg.cc/c/sirpdboy_openwrt) | [@sirpdboy_openwrt](https://t.me/sirpdboy_openwrt) | 1.5w | ⚪ 存档 | 开源路由器系统OpenWrt定制固件编译与更新发布频道。 |
 | [**科技爱好者周刊**](https://channels.closetg.cc/c/scitech_fans) | [@scitech_fans](https://t.me/scitech_fans) | 1.4w | ⚪ 存档 | 阮一峰授权同步，每周五分享值得关注的科技内容 |
 | [**caoz 的梦呓**](https://channels.closetg.cc/c/caozsay) | [@caozsay](https://t.me/caozsay) | 1.4w | ⚪ 存档 | 互联网创业、技术成长与商业逻辑思考随笔 |
-| [**灵车漂移**](https://channels.closetg.cc/c/Hearse_Drifting) | [@Hearse_Drifting](https://t.me/Hearse_Drifting) | 1.0w | 🟢 活跃 | 消费电子捡漏与数码硬件避坑观察 |
+| [**灵车漂移**](https://channels.closetg.cc/c/Hearse_Drifting) | [@Hearse_Drifting](https://t.me/Hearse_Drifting) | 1.0w | ⚪ 存档 | 消费电子捡漏与数码硬件避坑观察 |
 | [**KoolCenter LEDE & iStoreOS 固件**](https://channels.closetg.cc/c/koollede) | [@koollede](https://t.me/koollede) | 1.0w | ⚪ 存档 | 官方OpenWrt与iStoreOS路由器固件发布 |
 | [**Magisk模块开发与交流-通知/文件**](https://channels.closetg.cc/c/xiao_baiyang) | [@xiao_baiyang](https://t.me/xiao_baiyang) | 9,731 | ⚪ 存档 | 安卓Magisk模块开发教程、实用模块与文件分享 |
 | [**科技玩家**](https://channels.closetg.cc/c/kejiwanjiarss) | [@kejiwanjiarss](https://t.me/kejiwanjiarss) | 9,698 | ⚪ 存档 | 科技玩家博客文章实时推送，涵盖NAS与数码折腾 |
@@ -86,7 +86,7 @@
 | [**V2ex Hot**](https://channels.closetg.cc/c/v2exhot) | [@v2exhot](https://t.me/v2exhot) | 663 | ⚪ 存档 | V2EX 社区每日热门科技与数码话题精选推送 |
 | [**NAS 新帖推送**](https://channels.closetg.cc/c/nas_posts) | [@nas_posts](https://t.me/nas_posts) | 648 | ⚪ 存档 | 自动推送NAS及群晖Synology DSM社区最新帖子 |
 | [**GeekPlux Lab**](https://channels.closetg.cc/c/geekplux_lab) | [@geekplux_lab](https://t.me/geekplux_lab) | 599 | 🟢 活跃 | 科技博主分享技术阅读摘录、行业观察与思考随笔 |
-| [**萌芽系列網站 ‧ Mnya Series Website**](https://channels.closetg.cc/c/mnyasite) | [@mnyasite](https://t.me/mnyasite) | 562 | ⚪ 存档 | 台湾萌芽系列网站官方频道，涵盖电脑技术与户外纪行 |
+| [**萌芽系列網站 ‧ Mnya Series Website**](https://channels.closetg.cc/c/mnyasite) | [@mnyasite](https://t.me/mnyasite) | 562 | 🟢 活跃 | 台湾萌芽系列网站官方频道，涵盖电脑技术与户外纪行 |
 | [**OLED·News 调频**](https://channels.closetg.cc/c/OLEDNewsletter) | [@OLEDNewsletter](https://t.me/OLEDNewsletter) | 561 | ⚪ 存档 | 聚焦显示技术、OLED面板行业动态与硬件资讯频道 |
 | [**Wolley News**](https://channels.closetg.cc/c/wolleynews) | [@wolleynews](https://t.me/wolleynews) | 515 | ⚪ 存档 | 注重实践价值的中文科技与知识分享社区动态 |
 | [**IT之家 RSS**](https://channels.closetg.cc/c/ithome_rss) | [@ithome_rss](https://t.me/ithome_rss) | 461 | 🟢 活跃 | 实时同步IT之家官网RSS的数码与科技新闻推送频道 |

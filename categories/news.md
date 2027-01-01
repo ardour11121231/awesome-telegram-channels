@@ -2,13 +2,13 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **44** 个）· 更新于 `2026-12-31`
+> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **45** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**竹新社**](https://channels.closetg.cc/c/tnews365) | [@tnews365](https://t.me/tnews365) | 15.4w | ⚪ 存档 | 7×24 编译国内外主流媒体即时新闻快讯 |
+| [**竹新社**](https://channels.closetg.cc/c/tnews365) | [@tnews365](https://t.me/tnews365) | 15.4w | 🟢 活跃 | 7×24 编译国内外主流媒体即时新闻快讯 |
 | [**RTHK 即時新聞**](https://channels.closetg.cc/c/rthk_new_c) | [@rthk_new_c](https://t.me/rthk_new_c) | 5.4w | 🟢 活跃 | 香港电台中文即时新闻播报 |
 | [**星洲日报 Sin Chew Daily**](https://channels.closetg.cc/c/sinchewtelegram) | [@sinchewtelegram](https://t.me/sinchewtelegram) | 4.4w | 🟢 活跃 | 马来西亚星洲日报官方频道，每日推送即时与重要新闻。 |
 | [**全港交通消息**](https://channels.closetg.cc/c/HK_Traffic_News) | [@HK_Traffic_News](https://t.me/HK_Traffic_News) | 4.4w | 🟢 活跃 | 香港即时公共交通与路况信息推送 |
@@ -76,10 +76,10 @@
 | [**中央社**](https://channels.closetg.cc/c/cnanewstw) | [@cnanewstw](https://t.me/cnanewstw) | 3,405 | ⚪ 存档 | 台湾中央通讯社官方频道，即时播报岛内外重点新闻资讯 |
 | [**風傳媒**](https://channels.closetg.cc/c/storm_media) | [@storm_media](https://t.me/storm_media) | 3,394 | ⚪ 存档 | 台湾主流网络新闻媒体风传媒官方时事与深度评论频道 |
 | [**商業電台 881903 即時新聞**](https://channels.closetg.cc/c/cr881903) | [@cr881903](https://t.me/cr881903) | 3,239 | 🟢 活跃 | 定时推送香港商业电台最新即时新闻与本地社会资讯 |
-| [**八度空间华语新闻时事**](https://channels.closetg.cc/c/MandarinNewsOfficial) | [@MandarinNewsOfficial](https://t.me/MandarinNewsOfficial) | 3,210 | ⚪ 存档 | 马来西亚八度空间华语新闻官方时事与民生新闻推送 |
+| [**八度空间华语新闻时事**](https://channels.closetg.cc/c/MandarinNewsOfficial) | [@MandarinNewsOfficial](https://t.me/MandarinNewsOfficial) | 3,210 | 🟢 活跃 | 马来西亚八度空间华语新闻官方时事与民生新闻推送 |
 | [**南方周末 / Southern Weekly**](https://channels.closetg.cc/c/infzm) | [@infzm](https://t.me/infzm) | 3,200 | 🟢 活跃 | 自动推送南方周末精选深度报道与社会评论文章 |
 | [**澳大利亚 广播公司 中文全文**](https://channels.closetg.cc/c/abc_rss) | [@abc_rss](https://t.me/abc_rss) | 3,137 | 🟢 活跃 | 实时推送澳大利亚广播公司中文网全文RSS新闻资讯 |
-| [**集誌社 The Collective HK**](https://channels.closetg.cc/c/collectivehk) | [@collectivehk](https://t.me/collectivehk) | 2,869 | 🟢 活跃 | 香港独立新闻媒体集志社官方频道，聚焦公共议题深度报道 |
+| [**集誌社 The Collective HK**](https://channels.closetg.cc/c/collectivehk) | [@collectivehk](https://t.me/collectivehk) | 2,869 | ⚪ 存档 | 香港独立新闻媒体集志社官方频道，聚焦公共议题深度报道 |
 | [**全球主流新闻媒体中文速览**](https://channels.closetg.cc/c/allzhnews) | [@allzhnews](https://t.me/allzhnews) | 2,676 | 🟢 活跃 | 聚合全球主流媒体中文报道，提供国际时事快速浏览 |
 | [**每日环球视野**](https://channels.closetg.cc/c/idaily_read) | [@idaily_read](https://t.me/idaily_read) | 2,672 | ⚪ 存档 | 每日更新全球新闻热点与高清纪实摄影图片报道 |
 | [**希望之聲新聞頻道**](https://channels.closetg.cc/c/soundofhopenews) | [@soundofhopenews](https://t.me/soundofhopenews) | 2,651 | ⚪ 存档 | 希望之声官方新闻推送频道，涵盖两岸北美及亚太新闻 |

@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **55** 个干净频道（近 7 天活跃 **33** 个）· 更新于 `2026-12-31`
+> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **55** 个干净频道（近 7 天活跃 **32** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -58,7 +58,7 @@
 | [**One Satoshi Crypto 新聞資訊討論頻道**](https://channels.closetg.cc/c/onesatoshi_news) | [@onesatoshi_news](https://t.me/onesatoshi_news) | 480 | ⚪ 存档 | 精选每日必读加密货币与区块链行业新闻资讯的中文频道 |
 | [**BTCPrice_比特币价格实时播报**](https://channels.closetg.cc/c/btc_price_cn) | [@btc_price_cn](https://t.me/btc_price_cn) | 443 | ⚪ 存档 | 自动播报BTC、ETH、SOL等主流加密货币关键价位波动 |
 | [**CoinGlass警报**](https://channels.closetg.cc/c/CoinGlass_Alerts) | [@CoinGlass_Alerts](https://t.me/CoinGlass_Alerts) | 418 | 🟢 活跃 | 推送加密货币链上鲸鱼转账与市场价格异动实时警报 |
-| [**交易所上新 - Followin**](https://channels.closetg.cc/c/cryptoAannouncement) | [@cryptoAannouncement](https://t.me/cryptoAannouncement) | 305 | 🟢 活跃 | 全天候追踪各大加密货币交易所上币、下架与活动公告。 |
+| [**交易所上新 - Followin**](https://channels.closetg.cc/c/cryptoAannouncement) | [@cryptoAannouncement](https://t.me/cryptoAannouncement) | 305 | ⚪ 存档 | 全天候追踪各大加密货币交易所上币、下架与活动公告。 |
 | [**加密货币快讯**](https://channels.closetg.cc/c/crypto_flashnews) | [@crypto_flashnews](https://t.me/crypto_flashnews) | 279 | ⚪ 存档 | 每日推送加密货币市场即时新闻、行情动态与链上分析。 |
 | [**AveDex**](https://channels.closetg.cc/c/AvedexAPP) | [@AvedexAPP](https://t.me/AvedexAPP) | 243 | ⚪ 存档 | 去中心化多链行情数据终端与合约安全检测资讯 |
 | [**MarsBit（火星财经）**](https://channels.closetg.cc/c/Marsbit2022_New) | [@Marsbit2022_New](https://t.me/Marsbit2022_New) | 168 | ⚪ 存档 | 追踪全球区块链技术与产业发展，涵盖公链与数字金融资讯 |

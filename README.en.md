@@ -6,15 +6,15 @@
 
 [![Curated](https://img.shields.io/badge/Curated-1265%20Channels-16a34a?style=for-the-badge)](#categories)
 [![Categories](https://img.shields.io/badge/Categories-16-6366f1?style=for-the-badge)](#categories)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--31-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![Updated](https://img.shields.io/badge/Updated-2027--01--01-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
-Zero-auth Remote MCP Server & no-login web search for 100,084+ public Chinese Telegram channels: [channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
+Zero-auth Remote MCP Server & no-login web search for 100,513+ public Chinese Telegram channels: [channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
 
 </div>
 
-Combines a **zero-auth Streamable HTTP MCP Server + installable Agent Skill** (`100,084+` indexed channels & 7-day full-text search, no Telegram account or API key needed) with a daily-verified directory of **1265** clean Chinese Telegram channels across **16** categories.
+Combines a **zero-auth Streamable HTTP MCP Server + installable Agent Skill** (`100,513+` indexed channels & 7-day full-text search, no Telegram account or API key needed) with a daily-verified directory of **1265** clean Chinese Telegram channels across **16** categories.
 
 <a id="mcp-quickstart"></a>
 ## ⚡ 10-Second MCP & Agent Skill Setup
@@ -35,7 +35,7 @@ Combines a **zero-auth Streamable HTTP MCP Server + installable Agent Skill** (`
 
 | MCP Tool | Description | Plain HTTP / Markdown View |
 | :--- | :--- | :--- |
-| `search_channels` | Search 100,084+ channels and 7-day full-text posts | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
+| `search_channels` | Search 100,513+ channels and 7-day full-text posts | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
 | `get_channel` | Fetch channel metadata, 30 recent posts & related channels | [`/c/{username}.md`](https://channels.closetg.cc/c/appmew.md) · `.json` |
 | `list_topic_channels` | Browse curated channels across 32 topics | [`/topic/ai.md`](https://channels.closetg.cc/topic/ai.md) · [`/top.md`](https://channels.closetg.cc/top.md) |
 

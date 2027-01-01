@@ -2,19 +2,19 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> AI 前沿动态、Agent 智能体、大模型工具、论文与实战分享 · 共收录 **24** 个干净频道（近 7 天活跃 **10** 个）· 更新于 `2026-12-31`
+> AI 前沿动态、Agent 智能体、大模型工具、论文与实战分享 · 共收录 **24** 个干净频道（近 7 天活跃 **12** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
-| [**数字牧民 LC**](https://channels.closetg.cc/c/digitalnomadlc) | [@digitalnomadlc](https://t.me/digitalnomadlc) | 5.5w | ⚪ 存档 | AI 工具评测、数字游民与自动化效率内容同步 |
+| [**数字牧民 LC**](https://channels.closetg.cc/c/digitalnomadlc) | [@digitalnomadlc](https://t.me/digitalnomadlc) | 5.5w | 🟢 活跃 | AI 工具评测、数字游民与自动化效率内容同步 |
 | [**AI 中文社区**](https://channels.closetg.cc/c/LptTech) | [@LptTech](https://t.me/LptTech) | 4.1w | ⚪ 存档 | 追踪 AI 领域前沿产品、模型发布与社区讨论 |
 | [**AI绘画｜AI视频 / AI音乐**](https://channels.closetg.cc/c/AI_Pintura) | [@AI_Pintura](https://t.me/AI_Pintura) | 3.5w | 🟢 活跃 | 分享AI绘画、视频、音乐创作及图像视频处理实用技巧。 |
 | [**AI 探索指南**](https://channels.closetg.cc/c/aigc1024) | [@aigc1024](https://t.me/aigc1024) | 3.5w | 🟢 活跃 | 分享 AIGC 最新工具、开源项目与行业大事件 |
 | [**ChatGPT 精选**](https://channels.closetg.cc/c/AwesomeChatGPT) | [@AwesomeChatGPT](https://t.me/AwesomeChatGPT) | 1.3w | ⚪ 存档 | 精选 ChatGPT 及大模型实用工具与提示词资源 |
 | [**ChatGPT / AI 新闻聚合**](https://channels.closetg.cc/c/AI_News_CN) | [@AI_News_CN](https://t.me/AI_News_CN) | 1.3w | 🟢 活跃 | 汇集全网 AI 与主流大模型动态及服务状态通知 |
-| [**AI Copilot**](https://channels.closetg.cc/c/AI_Copilot_Channel) | [@AI_Copilot_Channel](https://t.me/AI_Copilot_Channel) | 1.1w | ⚪ 存档 | 非营利中文 AI 资讯与开源模型动态频道 |
+| [**AI Copilot**](https://channels.closetg.cc/c/AI_Copilot_Channel) | [@AI_Copilot_Channel](https://t.me/AI_Copilot_Channel) | 1.1w | 🟢 活跃 | 非营利中文 AI 资讯与开源模型动态频道 |
 | [**Roller / Agent Swarms 中文社区**](https://channels.closetg.cc/c/rollerrolling) | [@rollerrolling](https://t.me/rollerrolling) | 8,511 | ⚪ 存档 | 聚焦大模型、AI智能体与前沿科技产品的中文日记 |
 | [**AI News**](https://channels.closetg.cc/c/aigcnote) | [@aigcnote](https://t.me/aigcnote) | 7,665 | ⚪ 存档 | 精选人工智能行业重磅新闻与前沿创新产品动态频道 |
 | [**Personal Agent & Harness**](https://channels.closetg.cc/c/openclaw1024) | [@openclaw1024](https://t.me/openclaw1024) | 6,697 | 🟢 活跃 | 分享自主智能体 Agent 框架玩法、工作流与实践经验 |

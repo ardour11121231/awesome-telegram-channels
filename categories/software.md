@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 跨平台实用软件、小众效率工具、自动化脚本与更新日志 · 共收录 **123** 个干净频道（近 7 天活跃 **24** 个）· 更新于 `2026-12-31`
+> 跨平台实用软件、小众效率工具、自动化脚本与更新日志 · 共收录 **123** 个干净频道（近 7 天活跃 **27** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -51,7 +51,7 @@
 | [**QQ/TIM Update Log**](https://channels.closetg.cc/c/qq_updatelog) | [@qq_updatelog](https://t.me/qq_updatelog) | 6,934 | 🟢 活跃 | 非官方 QQ/TIM 多端详细版本更新日志追踪 |
 | [**限時免費 LimitFree**](https://channels.closetg.cc/c/limitfree) | [@limitfree](https://t.me/limitfree) | 6,918 | ⚪ 存档 | 汇总全平台正版应用与Steam、Epic游戏限免情报 |
 | [**xiaoya文档**](https://channels.closetg.cc/c/xiaoya_doc) | [@xiaoya_doc](https://t.me/xiaoya_doc) | 6,753 | ⚪ 存档 | 整理分享小雅影音服务部署教程、技术文档与常见问答 |
-| [**唧唧 News**](https://channels.closetg.cc/c/bilibilijj) | [@bilibilijj](https://t.me/bilibilijj) | 6,699 | ⚪ 存档 | B站视频下载工具唧唧JiJiDown官方更新通知 |
+| [**唧唧 News**](https://channels.closetg.cc/c/bilibilijj) | [@bilibilijj](https://t.me/bilibilijj) | 6,699 | 🟢 活跃 | B站视频下载工具唧唧JiJiDown官方更新通知 |
 | [**tg机器人推荐**](https://channels.closetg.cc/c/tgbotlist) | [@tgbotlist](https://t.me/tgbotlist) | 6,289 | ⚪ 存档 | 分享和推荐各类日常实用的电报机器人工具 |
 | [**無名の更新频道**](https://channels.closetg.cc/c/iwuming_channel) | [@iwuming_channel](https://t.me/iwuming_channel) | 6,153 | ⚪ 存档 | 无名Telegram机器人的版本更新与功能维护通知频道 |
 | [**WeChat Update Log**](https://channels.closetg.cc/c/wechat_updatelog) | [@wechat_updatelog](https://t.me/wechat_updatelog) | 6,125 | ⚪ 存档 | 非官方微信各平台测试版与正式版更新日志记录 |
@@ -59,7 +59,7 @@
 | [**简悦 - SimpRead**](https://channels.closetg.cc/c/simpread) | [@simpread](https://t.me/simpread) | 5,595 | ⚪ 存档 | 沉浸式阅读浏览器扩展简悦官方版本更新与功能发布 |
 | [**小幻影视 / Rodel Player**](https://channels.closetg.cc/c/rodel_player_Channel) | [@rodel_player_Channel](https://t.me/rodel_player_Channel) | 5,208 | 🟢 活跃 | 小幻影视原生桌面媒体客户端官方更新通知频道 |
 | [**QQ复读机公告栏**](https://channels.closetg.cc/c/QQRepeater_Xposed) | [@QQRepeater_Xposed](https://t.me/QQRepeater_Xposed) | 4,992 | ⚪ 存档 | Xposed模块QQ复读机与应用转生版本更新公告 |
-| [**Telegram Info 中文**](https://channels.closetg.cc/c/tginfocn) | [@tginfocn](https://t.me/tginfocn) | 4,716 | ⚪ 存档 | Telegram官方功能更新与客户端动态的中文镜像 |
+| [**Telegram Info 中文**](https://channels.closetg.cc/c/tginfocn) | [@tginfocn](https://t.me/tginfocn) | 4,716 | 🟢 活跃 | Telegram官方功能更新与客户端动态的中文镜像 |
 | [**AWAvenue Ads Rule**](https://channels.closetg.cc/c/AWAvenueAdsRule) | [@AWAvenueAdsRule](https://t.me/AWAvenueAdsRule) | 4,134 | ⚪ 存档 | 秋风广告规则开源轻量级网络层去广告项目更新频道 |
 | [**倒带公告板**](https://channels.closetg.cc/c/Rewind_News) | [@Rewind_News](https://t.me/Rewind_News) | 4,103 | ⚪ 存档 | 倒带音乐客户端官方公告栏，发布版本更新与使用指南 |
 | [**QQCleaner**](https://channels.closetg.cc/c/QQCleaner) | [@QQCleaner](https://t.me/QQCleaner) | 3,777 | ⚪ 存档 | 开源安卓 QQ 缓存瘦身清理模块更新发布频道 |
@@ -72,7 +72,7 @@
 | [**theBlock｜Notion 技巧**](https://channels.closetg.cc/c/theBlockClub) | [@theBlockClub](https://t.me/theBlockClub) | 2,613 | ⚪ 存档 | 专注 Notion 模板、工作流与知识管理技巧 |
 | [**HosPlayer频道**](https://channels.closetg.cc/c/hos_player) | [@hos_player](https://t.me/hos_player) | 2,543 | 🟢 活跃 | 鸿蒙平台本地媒体播放器官方频道，发布版本更新通知 |
 | [**GUI.for.Cores News**](https://channels.closetg.cc/c/GUI_for_Cores_Channel) | [@GUI_for_Cores_Channel](https://t.me/GUI_for_Cores_Channel) | 2,459 | ⚪ 存档 | 开源代理内核跨平台图形客户端官方更新频道 |
-| [**Snipaste 通知**](https://channels.closetg.cc/c/snipaste) | [@snipaste](https://t.me/snipaste) | 2,430 | ⚪ 存档 | 截图工具Snipaste官方频道，发布版本更新通知。 |
+| [**Snipaste 通知**](https://channels.closetg.cc/c/snipaste) | [@snipaste](https://t.me/snipaste) | 2,430 | 🟢 活跃 | 截图工具Snipaste官方频道，发布版本更新通知。 |
 | [**青龙客户端 APP更新通知**](https://channels.closetg.cc/c/qinglongapp) | [@qinglongapp](https://t.me/qinglongapp) | 2,417 | ⚪ 存档 | 开源青龙面板移动端应用更新频道，发布新版与修复动态 |
 | [**Magisk Lite**](https://channels.closetg.cc/c/MagiskLite) | [@MagiskLite](https://t.me/MagiskLite) | 2,301 | ⚪ 存档 | 白名单隐藏模式安卓开源 Root 工具发布频道 |
 | [**Telegram技巧经验**](https://channels.closetg.cc/c/tgmorecontent_channel) | [@tgmorecontent_channel](https://t.me/tgmorecontent_channel) | 1,938 | ⚪ 存档 | 分享电报客户端使用技巧、功能介绍与实用经验 |

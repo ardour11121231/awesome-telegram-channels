@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **15** 个）· 更新于 `2026-12-31`
+> GitHub 开源项目精选、Linux 社区、编程语言与开发者日报 · 共收录 **62** 个干净频道（近 7 天活跃 **15** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |

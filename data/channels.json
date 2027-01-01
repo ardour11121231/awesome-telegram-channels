@@ -1,6 +1,6 @@
 {
-  "total_indexed": 100084,
-  "updated_at": "2026-12-31",
+  "total_indexed": 100513,
+  "updated_at": "2027-01-01",
   "categories": [
     {
       "id": "ai",
@@ -158,7 +158,7 @@
       "name": "AI Copilot",
       "category": "ai",
       "subscribers": 10538,
-      "active": false,
+      "active": true,
       "desc": "非营利中文 AI 资讯与开源模型动态频道"
     },
     {
@@ -194,7 +194,7 @@
       "name": "数字牧民 LC",
       "category": "ai",
       "subscribers": 54564,
-      "active": false,
+      "active": true,
       "desc": "AI 工具评测、数字游民与自动化效率内容同步"
     },
     {
@@ -455,7 +455,7 @@
       "name": "科技圈的日常",
       "category": "tech",
       "subscribers": 18805,
-      "active": false,
+      "active": true,
       "desc": "关注科技圈大事件与互联网产品动态"
     },
     {
@@ -536,7 +536,7 @@
       "name": "灵车漂移",
       "category": "tech",
       "subscribers": 10344,
-      "active": true,
+      "active": false,
       "desc": "消费电子捡漏与数码硬件避坑观察"
     },
     {
@@ -572,7 +572,7 @@
       "name": "竹新社",
       "category": "news",
       "subscribers": 153936,
-      "active": false,
+      "active": true,
       "desc": "7×24 编译国内外主流媒体即时新闻快讯"
     },
     {
@@ -734,7 +734,7 @@
       "name": "iBeta 尝鲜派",
       "category": "apple",
       "subscribers": 13353,
-      "active": false,
+      "active": true,
       "desc": "追踪 iOS / macOS / iPadOS 测试版更新与尝鲜资讯"
     },
     {
@@ -743,7 +743,7 @@
       "name": "NewMobileLife",
       "category": "apple",
       "subscribers": 12666,
-      "active": true,
+      "active": false,
       "desc": "限时免费情报、Apple 资讯与实用数码技巧"
     },
     {
@@ -1013,7 +1013,7 @@
       "name": "Duyao｜SpeedTest 网络测速",
       "category": "cloud",
       "subscribers": 67786,
-      "active": false,
+      "active": true,
       "desc": "长期网络线路测速观察与科技生活资讯转发"
     },
     {
@@ -1157,7 +1157,7 @@
       "name": "PT 风向旗",
       "category": "cloud",
       "subscribers": 16716,
-      "active": false,
+      "active": true,
       "desc": "追踪国内外 PT 站动态、开注消息与存储折腾"
     },
     {
@@ -1732,7 +1732,7 @@
       "username": "jinrishici",
       "name": "今日诗词",
       "category": "reading",
-      "subscribers": 1258,
+      "subscribers": 1223,
       "active": true,
       "desc": "每日推送一首中国古典诗词赏析"
     },
@@ -3461,7 +3461,7 @@
       "name": "唧唧 News",
       "category": "software",
       "subscribers": 6699,
-      "active": false,
+      "active": true,
       "desc": "B站视频下载工具唧唧JiJiDown官方更新通知"
     },
     {
@@ -3578,7 +3578,7 @@
       "name": "gledos Lia green 的微型博客",
       "category": "gaming",
       "subscribers": 6212,
-      "active": false,
+      "active": true,
       "desc": "聚焦游戏文化、网络审查观察与科普杂谈的原创微博客"
     },
     {
@@ -3893,7 +3893,7 @@
       "name": "有声故事",
       "category": "reading",
       "subscribers": 4766,
-      "active": false,
+      "active": true,
       "desc": "纯净无广告的有声小说、评书、相声与电台故事分享"
     },
     {
@@ -3920,7 +3920,7 @@
       "name": "Telegram Info 中文",
       "category": "software",
       "subscribers": 4716,
-      "active": false,
+      "active": true,
       "desc": "Telegram官方功能更新与客户端动态的中文镜像"
     },
     {
@@ -4379,7 +4379,7 @@
       "name": "八度空间华语新闻时事",
       "category": "news",
       "subscribers": 3210,
-      "active": false,
+      "active": true,
       "desc": "马来西亚八度空间华语新闻官方时事与民生新闻推送"
     },
     {
@@ -5297,7 +5297,7 @@
       "name": "主内信仰资源分享",
       "category": "reading",
       "subscribers": 1623,
-      "active": true,
+      "active": false,
       "desc": "分享基督教信仰电子书、相关应用与学习网站资源"
     },
     {
@@ -5630,7 +5630,7 @@
       "name": "LoveVTuber - VTuber 信息交流站",
       "category": "acg",
       "subscribers": 1241,
-      "active": false,
+      "active": true,
       "desc": "实时推送虚拟主播与VTuber圈层动态及情报资讯"
     },
     {
@@ -5639,7 +5639,7 @@
       "name": "ALA数据分析/高质量数据集/图书/电子书工具",
       "category": "reading",
       "subscribers": 1227,
-      "active": false,
+      "active": true,
       "desc": "分享数据分析、高质量数据集及中文公开电子书工具"
     },
     {
@@ -6377,7 +6377,7 @@
       "name": "萌芽系列網站 ‧ Mnya Series Website",
       "category": "tech",
       "subscribers": 562,
-      "active": false,
+      "active": true,
       "desc": "台湾萌芽系列网站官方频道，涵盖电脑技术与户外纪行"
     },
     {
@@ -6782,7 +6782,7 @@
       "name": "台中生活圈大小事頻道",
       "category": "lifestyle",
       "subscribers": 344,
-      "active": true,
+      "active": false,
       "desc": "分享台中本地生活、旅游、建设、活动与政策资讯。"
     },
     {
@@ -6872,7 +6872,7 @@
       "name": "交易所上新 - Followin",
       "category": "web3",
       "subscribers": 305,
-      "active": true,
+      "active": false,
       "desc": "全天候追踪各大加密货币交易所上币、下架与活动公告。"
     },
     {
@@ -7718,7 +7718,7 @@
       "name": "Tutor Circle 尋補",
       "category": "lifestyle",
       "subscribers": 10536,
-      "active": true,
+      "active": false,
       "desc": "香港与澳门地区私人补习个案发布及教学配对资讯频道"
     },
     {
@@ -8348,7 +8348,7 @@
       "name": "Drivemby",
       "category": "apple",
       "subscribers": 13398,
-      "active": true,
+      "active": false,
       "desc": "苹果端网盘视频刮削播放器 Forward 更新频道"
     },
     {
@@ -8563,7 +8563,7 @@
       "username": "SweetSub",
       "name": "Sweet Channel",
       "category": "acg",
-      "subscribers": 5335,
+      "subscribers": 5345,
       "active": true,
       "desc": "中文动漫字幕组 SweetSub 官方作品通告与字幕发布"
     },
@@ -8959,7 +8959,7 @@
       "username": "vmshell",
       "name": "VmShell VPS Channel",
       "category": "cloud",
-      "subscribers": 1714,
+      "subscribers": 1969,
       "active": true,
       "desc": "VmShell 云数据中心与主机产品官方公告频道"
     },
@@ -9851,7 +9851,7 @@
       "name": "MtF.wiki 中文频道",
       "category": "lifestyle",
       "subscribers": 3078,
-      "active": false,
+      "active": true,
       "desc": "跨性别中文知识库项目官方频道，发布资讯与文档更新"
     },
     {
@@ -10526,7 +10526,7 @@
       "name": "大陆MD/IFS近况播报（非官方）",
       "category": "gaming",
       "subscribers": 244,
-      "active": false,
+      "active": true,
       "desc": "播报中国大陆Ingress与宝可梦GO线下活动及资讯。"
     },
     {
@@ -10868,7 +10868,7 @@
       "name": "Paradox 城市与交通模拟游戏新闻台",
       "category": "gaming",
       "subscribers": 60,
-      "active": true,
+      "active": false,
       "desc": "同步城市与交通模拟游戏新闻及官方预告片的资讯台。"
     },
     {
@@ -11111,7 +11111,7 @@
       "name": "集誌社 The Collective HK",
       "category": "news",
       "subscribers": 2869,
-      "active": true,
+      "active": false,
       "desc": "香港独立新闻媒体集志社官方频道，聚焦公共议题深度报道"
     },
     {
@@ -11147,7 +11147,7 @@
       "name": "Snipaste 通知",
       "category": "software",
       "subscribers": 2430,
-      "active": false,
+      "active": true,
       "desc": "截图工具Snipaste官方频道，发布版本更新通知。"
     },
     {

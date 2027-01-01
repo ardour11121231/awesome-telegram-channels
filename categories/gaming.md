@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2026-12-31`
+> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -16,7 +16,7 @@
 | [**瞎玩菌｜PC 与主机游戏**](https://channels.closetg.cc/c/blindgamer) | [@blindgamer](https://t.me/blindgamer) | 1.1w | 🟢 活跃 | 聚焦 PC 与主机游戏见闻、评测趣图与玩家资讯 |
 | [**Genshin Null**](https://channels.closetg.cc/c/GenshinNull) | [@GenshinNull](https://t.me/GenshinNull) | 7,531 | ⚪ 存档 | 原神游戏社区资讯与版本动态更新双语信息频道 |
 | [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | 🟢 活跃 | 任天堂 Switch 中文游戏新闻、港服资讯与网络状态 |
-| [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | ⚪ 存档 | 聚焦游戏文化、网络审查观察与科普杂谈的原创微博客 |
+| [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | 🟢 活跃 | 聚焦游戏文化、网络审查观察与科普杂谈的原创微博客 |
 | [**追尾游戏热点**](https://channels.closetg.cc/c/Vwyxrd) | [@Vwyxrd](https://t.me/Vwyxrd) | 4,290 | 🟢 活跃 | 分享Steam与主机游戏热点资讯、史低折扣与游玩推荐 |
 | [**Ingress 中文**](https://channels.closetg.cc/c/IngressChinese) | [@IngressChinese](https://t.me/IngressChinese) | 3,717 | ⚪ 存档 | AR 实景游戏 Ingress 中文资讯与活动通知 |
 | [**音游沙雕频道**](https://channels.closetg.cc/c/yingyoushadiao) | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活跃 | 音乐游戏玩家社区梗图、资讯与日常分享 |
@@ -43,7 +43,7 @@
 | [**mcbbs**](https://channels.closetg.cc/c/mcbbsss) | [@mcbbsss](https://t.me/mcbbsss) | 302 | ⚪ 存档 | 我的世界中文论坛历史帖子归档与问答推送频道 |
 | [**BIOS**](https://channels.closetg.cc/c/INGRESSBIOS) | [@INGRESSBIOS](https://t.me/INGRESSBIOS) | 297 | ⚪ 存档 | 实景游戏玩家角色卡重制模板与设计素材分享频道 |
 | [**CSGO资讯**](https://channels.closetg.cc/c/cncsgo) | [@cncsgo](https://t.me/cncsgo) | 252 | ⚪ 存档 | 发布CS游戏更新日志、电竞赛事战况、资讯与玩法教学。 |
-| [**大陆MD/IFS近况播报（非官方）**](https://channels.closetg.cc/c/chinamissionday) | [@chinamissionday](https://t.me/chinamissionday) | 244 | ⚪ 存档 | 播报中国大陆Ingress与宝可梦GO线下活动及资讯。 |
+| [**大陆MD/IFS近况播报（非官方）**](https://channels.closetg.cc/c/chinamissionday) | [@chinamissionday](https://t.me/chinamissionday) | 244 | 🟢 活跃 | 播报中国大陆Ingress与宝可梦GO线下活动及资讯。 |
 | [**斯普拉遁 3**](https://channels.closetg.cc/c/splatoon3_announcement) | [@splatoon3_announcement](https://t.me/splatoon3_announcement) | 221 | 🟢 活跃 | 推送任天堂游戏斯普拉遁3官方新闻、活动与更新资讯。 |
 | [**#IngressFS: Fuzhou**](https://channels.closetg.cc/c/IFSfuzhou) | [@IFSfuzhou](https://t.me/IFSfuzhou) | 212 | ⚪ 存档 | 福州地区实景游戏玩家月度社区活动与资讯频道 |
 | [**日本競技麻將結社（香港） Reach Mah-jong Club HKRMC Arena**](https://channels.closetg.cc/c/ReachMahjongClubHongKong) | [@ReachMahjongClubHongKong](https://t.me/ReachMahjongClubHongKong) | 208 | 🟢 活跃 | 香港日本竞技麻将同好会频道，发布社团活动与固定聚会通知。 |
@@ -55,7 +55,7 @@
 | [**💊 ERROR 0010**](https://channels.closetg.cc/c/Error0010_Pill) | [@Error0010_Pill](https://t.me/Error0010_Pill) | 119 | ⚪ 存档 | 记录街机与电脑移动端音游漏洞及趣事分享 |
 | [**广州水表遥测 #Ingress**](https://channels.closetg.cc/c/NewPortal_GZ) | [@NewPortal_GZ](https://t.me/NewPortal_GZ) | 91 | ⚪ 存档 | 推送广州地区Ingress游戏据点上线、审核与变动通知。 |
 | [**音游官推更新**](https://channels.closetg.cc/c/yysd_tweet) | [@yysd_tweet](https://t.me/yysd_tweet) | 66 | ⚪ 存档 | 自动播报音游厂商、制作人与曲师官方推特更新动态。 |
-| [**Paradox 城市与交通模拟游戏新闻台**](https://channels.closetg.cc/c/CSL_CN_Unofficial) | [@CSL_CN_Unofficial](https://t.me/CSL_CN_Unofficial) | 60 | 🟢 活跃 | 同步城市与交通模拟游戏新闻及官方预告片的资讯台。 |
+| [**Paradox 城市与交通模拟游戏新闻台**](https://channels.closetg.cc/c/CSL_CN_Unofficial) | [@CSL_CN_Unofficial](https://t.me/CSL_CN_Unofficial) | 60 | ⚪ 存档 | 同步城市与交通模拟游戏新闻及官方预告片的资讯台。 |
 | [**綠色旅虛擬軍事俱樂部**](https://channels.closetg.cc/c/lslvmc0) | [@lslvmc0](https://t.me/lslvmc0) | 56 | ⚪ 存档 | 专注武装突袭与模拟飞行等拟真游戏的中文俱乐部。 |
 
 ---

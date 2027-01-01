@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 高清壁纸与插画美学、摄影观察、创意灵感与 Telegram 主题 · 共收录 **35** 个干净频道（近 7 天活跃 **8** 个）· 更新于 `2026-12-31`
+> 高清壁纸与插画美学、摄影观察、创意灵感与 Telegram 主题 · 共收录 **35** 个干净频道（近 7 天活跃 **8** 个）· 更新于 `2027-01-01`
 
-免登录搜索全部 100,084+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
