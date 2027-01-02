@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2027-01-01`
+> Steam / Epic 喜加一折扣、Switch / PlayStation 主机动态 · 共收录 **49** 个干净频道（近 7 天活跃 **16** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -15,9 +15,9 @@
 | [**神魔之塔**](https://channels.closetg.cc/c/tos_tg) | [@tos_tg](https://t.me/tos_tg) | 1.3w | ⚪ 存档 | 手游《神魔之塔》官方频道，发布版本资讯与玩家活动 |
 | [**瞎玩菌｜PC 与主机游戏**](https://channels.closetg.cc/c/blindgamer) | [@blindgamer](https://t.me/blindgamer) | 1.1w | 🟢 活跃 | 聚焦 PC 与主机游戏见闻、评测趣图与玩家资讯 |
 | [**Genshin Null**](https://channels.closetg.cc/c/GenshinNull) | [@GenshinNull](https://t.me/GenshinNull) | 7,531 | ⚪ 存档 | 原神游戏社区资讯与版本动态更新双语信息频道 |
-| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | 🟢 活跃 | 任天堂 Switch 中文游戏新闻、港服资讯与网络状态 |
+| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | ⚪ 存档 | 任天堂 Switch 中文游戏新闻、港服资讯与网络状态 |
 | [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | 🟢 活跃 | 聚焦游戏文化、网络审查观察与科普杂谈的原创微博客 |
-| [**追尾游戏热点**](https://channels.closetg.cc/c/Vwyxrd) | [@Vwyxrd](https://t.me/Vwyxrd) | 4,290 | 🟢 活跃 | 分享Steam与主机游戏热点资讯、史低折扣与游玩推荐 |
+| [**追尾游戏热点**](https://channels.closetg.cc/c/SteamNyHot) | [@SteamNyHot](https://t.me/SteamNyHot) | 4,290 | 🟢 活跃 | 分享Steam与主机游戏热点资讯、史低折扣与游玩推荐 |
 | [**Ingress 中文**](https://channels.closetg.cc/c/IngressChinese) | [@IngressChinese](https://t.me/IngressChinese) | 3,717 | ⚪ 存档 | AR 实景游戏 Ingress 中文资讯与活动通知 |
 | [**音游沙雕频道**](https://channels.closetg.cc/c/yingyoushadiao) | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活跃 | 音乐游戏玩家社区梗图、资讯与日常分享 |
 | [**PlayStation 新闻转发**](https://channels.closetg.cc/c/PlayStationNewssss) | [@PlayStationNewssss](https://t.me/PlayStationNewssss) | 3,120 | 🟢 活跃 | 同步 PlayStation 主机游戏资讯、会免与发售动态 |

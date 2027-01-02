@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 7×24 财经快讯、美股/港股/A股、宏观经济与商业媒体 · 共收录 **74** 个干净频道（近 7 天活跃 **31** 个）· 更新于 `2027-01-01`
+> 7×24 财经快讯、美股/港股/A股、宏观经济与商业媒体 · 共收录 **74** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -77,7 +77,7 @@
 | [**选股宝 快讯**](https://channels.closetg.cc/c/xuangubao) | [@xuangubao](https://t.me/xuangubao) | 580 | ⚪ 存档 | 全天候推送A股与全球股市重大投资事件及财经快讯 |
 | [**小歐家族**](https://channels.closetg.cc/c/OOFamily) | [@OOFamily](https://t.me/OOFamily) | 460 | ⚪ 存档 | 面向股票投资者与交易者的台股盘势分析与交流分享频道。 |
 | [**缠中说禅**](https://channels.closetg.cc/c/chanzhongshuochan) | [@chanzhongshuochan](https://t.me/chanzhongshuochan) | 336 | ⚪ 存档 | 分享缠中说禅原文资料与缠论投资分析交流频道 |
-| [**美股热点狙击**](https://channels.closetg.cc/c/stockhunter8) | [@stockhunter8](https://t.me/stockhunter8) | 297 | 🟢 活跃 | 追踪美股市场热门事件、强势板块与资金异动观察。 |
+| [**美股热点狙击**](https://channels.closetg.cc/c/stockhunter8) | [@stockhunter8](https://t.me/stockhunter8) | 297 | ⚪ 存档 | 追踪美股市场热门事件、强势板块与资金异动观察。 |
 | [**StockClaw A股财经资讯精选**](https://channels.closetg.cc/c/stockclawa) | [@stockclawa](https://t.me/stockclawa) | 292 | 🟢 活跃 | 提供A股涨跌停、竞价、题材热度与盘面情绪复盘资讯。 |
 | [**见闻vip (原华尔街见闻)**](https://channels.closetg.cc/c/jianWenVip) | [@jianWenVip](https://t.me/jianWenVip) | 246 | ⚪ 存档 | 全天候推送全球宏观金融快讯、股市、外汇与大宗行情。 |
 | [**21世纪经济网**](https://channels.closetg.cc/c/jingji21) | [@jingji21](https://t.me/jingji21) | 217 | ⚪ 存档 | 同步21世纪经济报道原创新闻、深度策划与财经快讯。 |

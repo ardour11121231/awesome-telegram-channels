@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **31** 个）· 更新于 `2027-01-01`
+> VPS 测评与补货监控、开源路由固件、NAS 与网络测速 · 共收录 **83** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -41,6 +41,7 @@
 | [**NodeSeek新帖推送**](https://channels.closetg.cc/c/hostloc2tg) | [@hostloc2tg](https://t.me/hostloc2tg) | 4,469 | 🟢 活跃 | 实时推送主机社区与站长论坛最新服务器讨论帖 |
 | [**Sharon Networks Notice**](https://channels.closetg.cc/c/SharonNotice) | [@SharonNotice](https://t.me/SharonNotice) | 4,428 | ⚪ 存档 | 云主机与 CDN 服务商 Sharon 官方公告频道 |
 | [**VPS 主机补货监控**](https://channels.closetg.cc/c/vps_track_share) | [@vps_track_share](https://t.me/vps_track_share) | 4,408 | ⚪ 存档 | 自动检测全球主流 VPS 库存变化并即时推送 |
+| [**PQS雲端服務公告**](https://channels.closetg.cc/c/pqsnews) | [@pqsnews](https://t.me/pqsnews) | 4,072 | 🟢 活跃 | 云端主机服务商官方公告频道，发布开售与维护状态 |
 | [**搬瓦工补货通知**](https://channels.closetg.cc/c/banwagongnews) | [@banwagongnews](https://t.me/banwagongnews) | 4,067 | ⚪ 存档 | 实时监控并推送搬瓦工VPS热门套餐补货与断货信息 |
 | [**Nanase的随记**](https://channels.closetg.cc/c/nanaselog) | [@nanaselog](https://t.me/nanaselog) | 3,831 | 🟢 活跃 | 分享VPS主机线路实测数据、网络路由分析与技术随记 |
 | [**DCI & Hax & Vc 库存监控**](https://channels.closetg.cc/c/hax_seats) | [@hax_seats](https://t.me/hax_seats) | 3,594 | ⚪ 存档 | 实时监控多家免费云服务器平台最新库存状态通知频道 |
@@ -55,7 +56,6 @@
 | [**Host Testing and evaluation**](https://channels.closetg.cc/c/HostEvaluate) | [@HostEvaluate](https://t.me/HostEvaluate) | 2,323 | ⚪ 存档 | 海外云服务器与 VPS 性能测试及主机测评分享频道 |
 | [**PoorVPS 消息推送**](https://channels.closetg.cc/c/PoorVPSMsg) | [@PoorVPSMsg](https://t.me/PoorVPSMsg) | 2,311 | 🟢 活跃 | 实时监控并推送海外高性价比主机促销与库存变动通知 |
 | [**CloudIPLC 公告**](https://channels.closetg.cc/c/iplcnews) | [@iplcnews](https://t.me/iplcnews) | 2,291 | ⚪ 存档 | 国内云主机及专线服务商官方通知与业务动态频道 |
-| [**PQS雲端服務公告**](https://channels.closetg.cc/c/pqsnews) | [@pqsnews](https://t.me/pqsnews) | 2,244 | 🟢 活跃 | 云端主机服务商官方公告频道，发布开售与维护状态 |
 | [**CstoneCloud**](https://channels.closetg.cc/c/cstonecloud) | [@cstonecloud](https://t.me/cstonecloud) | 2,226 | ⚪ 存档 | CstoneCloud 云主机商家官方公告与通知频道 |
 | [**CloudSilk通知频道**](https://channels.closetg.cc/c/bestidc) | [@bestidc](https://t.me/bestidc) | 2,163 | ⚪ 存档 | 海外云服务器提供商官方通知频道，发布产品与维护信息 |
 | [**VmShell VPS Channel**](https://channels.closetg.cc/c/vmshell) | [@vmshell](https://t.me/vmshell) | 1,969 | 🟢 活跃 | VmShell 云数据中心与主机产品官方公告频道 |
@@ -78,7 +78,7 @@
 | [**VPS简测**](https://channels.closetg.cc/c/vps_test) | [@vps_test](https://t.me/vps_test) | 723 | ⚪ 存档 | VPS服务器实测与避坑评价分享频道 |
 | [**主机情报 / 优惠 / 补货 / 测评**](https://channels.closetg.cc/c/hostcab) | [@hostcab](https://t.me/hostcab) | 600 | ⚪ 存档 | 推送海外云主机与服务器优惠信息、库存补货及测评内容 |
 | [**蓝色大肥鱼-补货通知**](https://channels.closetg.cc/c/vps_maomao) | [@vps_maomao](https://t.me/vps_maomao) | 543 | ⚪ 存档 | 实时监控多家海外VPS主机商库存并第一时间推送补货 |
-| [**VPS.Dance VPS+IPLC**](https://channels.closetg.cc/c/vpsdance) | [@vpsdance](https://t.me/vpsdance) | 523 | 🟢 活跃 | 云服务器主机与专线网络线路性能测评资讯频道 |
+| [**VPS.Dance VPS+IPLC**](https://channels.closetg.cc/c/vpsdance) | [@vpsdance](https://t.me/vpsdance) | 523 | ⚪ 存档 | 云服务器主机与专线网络线路性能测评资讯频道 |
 | [**家宽 / 优化线路 VPS 补货监控**](https://channels.closetg.cc/c/vps_monitors) | [@vps_monitors](https://t.me/vps_monitors) | 505 | ⚪ 存档 | 全天候自动监控家宽及优化线路VPS上新与补货动态 |
 | [**VPS仓-Gigsgigscloud补货通知**](https://channels.closetg.cc/c/vpscang_ggc_restock) | [@vpscang_ggc_restock](https://t.me/vpscang_ggc_restock) | 453 | ⚪ 存档 | Gigsgigscloud海外主机库存监控与补货通知 |
 | [**VPS特价推荐频道（不恰饭）**](https://channels.closetg.cc/c/vpszz) | [@vpszz](https://t.me/vpszz) | 453 | ⚪ 存档 | 无推广偏向的海外VPS特价推荐与热门商家库存监控 |

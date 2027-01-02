@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **55** 个干净频道（近 7 天活跃 **32** 个）· 更新于 `2027-01-01`
+> 区块链一线媒体、链上数据分析、交易所官方公告与行业招聘 · 共收录 **55** 个干净频道（近 7 天活跃 **31** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -42,7 +42,7 @@
 | [**SighTon看新聞**](https://channels.closetg.cc/c/SighToNews) | [@SighToNews](https://t.me/SighToNews) | 4,422 | ⚪ 存档 | 专注分享TON区块链生态动态与行业资讯频道 |
 | [**Followin 闪电快讯**](https://channels.closetg.cc/c/followin_zh) | [@followin_zh](https://t.me/followin_zh) | 4,378 | 🟢 活跃 | Followin官方聚合全球区块链与加密行业实时快讯 |
 | [**CryptoChan 熊猫 / BTC链上行情分析**](https://channels.closetg.cc/c/Crypto_Chan01) | [@Crypto_Chan01](https://t.me/Crypto_Chan01) | 4,258 | 🟢 活跃 | 比特币链上数据与周期行情分析，免费公开分享 |
-| [**Ai 姨｜链上数据分析**](https://channels.closetg.cc/c/ai_9684xtpa) | [@ai_9684xtpa](https://t.me/ai_9684xtpa) | 3,606 | 🟢 活跃 | 追踪大额链上异动、巨鲸地址与 DeFi 热点事件 |
+| [**Ai 姨｜链上数据分析**](https://channels.closetg.cc/c/ai_9684xtpa) | [@ai_9684xtpa](https://t.me/ai_9684xtpa) | 3,606 | ⚪ 存档 | 追踪大额链上异动、巨鲸地址与 DeFi 热点事件 |
 | [**鏈上觀察站**](https://channels.closetg.cc/c/crypto_tw_AAz) | [@crypto_tw_AAz](https://t.me/crypto_tw_AAz) | 3,526 | 🟢 活跃 | 聚焦加密市场链上资金流向、市场结构与周期趋势分析 |
 | [**Bitget 官方公告**](https://channels.closetg.cc/c/bitgetcn_announcement) | [@bitgetcn_announcement](https://t.me/bitgetcn_announcement) | 3,489 | 🟢 活跃 | Bitget 交易所华语官方公告与活动同步 |
 | [**黎叔 加密货币市场 走势分析**](https://channels.closetg.cc/c/crypto_technical_anlysis) | [@crypto_technical_anlysis](https://t.me/crypto_technical_anlysis) | 2,985 | 🟢 活跃 | 分享主流加密货币大周期走势与局部拐点技术分析 |

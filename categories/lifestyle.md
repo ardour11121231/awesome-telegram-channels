@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **40** 个）· 更新于 `2027-01-01`
+> 远程工作岗位、RSS 聚合生态、旅行科普、治愈萌宠与群管工具 · 共收录 **117** 个干净频道（近 7 天活跃 **39** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -41,7 +41,7 @@
 | [**TutorDuck 搵私補**](https://channels.closetg.cc/c/tutorduck) | [@tutorduck](https://t.me/tutorduck) | 6,413 | 🟢 活跃 | 香港私人补习平台TutorDuck家教与导师配对资讯 |
 | [**Yuan的记事本**](https://channels.closetg.cc/c/Yuan_En) | [@Yuan_En](https://t.me/Yuan_En) | 6,336 | 🟢 活跃 | 整理搬运实用软件、新鲜资讯与趣味网络见闻的记事本 |
 | [**政府NCSC職位資訊頻道 / CSRADAR**](https://channels.closetg.cc/c/ncsc_job) | [@ncsc_job](https://t.me/ncsc_job) | 5,915 | 🟢 活跃 | 实时推送香港政府非公务员合约职位招聘与截止提醒 |
-| [**撸猫社**](https://channels.closetg.cc/c/lumaoshe) | [@lumaoshe](https://t.me/lumaoshe) | 5,529 | 🟢 活跃 | 爱猫人士专属云吸猫美图分享频道 |
+| [**撸猫社**](https://channels.closetg.cc/c/lumaoshe) | [@lumaoshe](https://t.me/lumaoshe) | 5,529 | ⚪ 存档 | 爱猫人士专属云吸猫美图分享频道 |
 | [**Non JUPAS Interview (Description 有填資料連結)**](https://channels.closetg.cc/c/nonjupas_interview) | [@nonjupas_interview](https://t.me/nonjupas_interview) | 5,057 | ⚪ 存档 | 香港非联招大学升学面试资讯交流与同科配对分享频道 |
 | [**小红书精选**](https://channels.closetg.cc/c/xiaohongshu_001) | [@xiaohongshu_001](https://t.me/xiaohongshu_001) | 4,851 | ⚪ 存档 | 人工筛选脱离算法推荐的小红书真实实用生活内容 |
 | [**背包客棧｜中文旅游社群**](https://channels.closetg.cc/c/backpackerscomtw) | [@backpackerscomtw](https://t.me/backpackerscomtw) | 4,668 | 🟢 活跃 | 知名中文自助旅行社区，分享全球旅行攻略与见闻 |

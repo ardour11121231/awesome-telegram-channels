@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **38** 个）· 更新于 `2027-01-01`
+> 电子书与外刊杂志、中文播客、学术科普、书单与语言学习 · 共收录 **188** 个干净频道（近 7 天活跃 **38** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -30,7 +30,7 @@
 | [**EnglishVault｜英语学习宝库**](https://channels.closetg.cc/c/wuwuwuEnglish) | [@wuwuwuEnglish](https://t.me/wuwuwuEnglish) | 1.9w | ⚪ 存档 | 推荐精致实用的英语阅读、听力与学习资源 |
 | [**简中赛博坟场**](https://channels.closetg.cc/c/cybergraveyardcn) | [@cybergraveyardcn](https://t.me/cybergraveyardcn) | 1.8w | ⚪ 存档 | 记录与归档简体中文互联网中消失的深度报道与图文资料。 |
 | [**电子书资源分享**](https://channels.closetg.cc/c/KaiPanshare) | [@KaiPanshare](https://t.me/KaiPanshare) | 1.8w | 🟢 活跃 | 每日更新全格式中文电子书与热门书单 |
-| [**天涯神贴**](https://channels.closetg.cc/c/rsstianya) | [@rsstianya](https://t.me/rsstianya) | 1.8w | ⚪ 存档 | 持续整理与重温天涯社区历史上的经典深度长文与神贴。 |
+| [**天涯神贴**](https://channels.closetg.cc/c/rsstianya) | [@rsstianya](https://t.me/rsstianya) | 1.8w | 🟢 活跃 | 持续整理与重温天涯社区历史上的经典深度长文与神贴。 |
 | [**桔梗书屋**](https://channels.closetg.cc/c/JGBOOK) | [@JGBOOK](https://t.me/JGBOOK) | 1.7w | ⚪ 存档 | 不定期上新，专注整理与分享高清PDF格式电子书资源。 |
 | [**方舟子**](https://channels.closetg.cc/c/fangshimin) | [@fangshimin](https://t.me/fangshimin) | 1.7w | 🟢 活跃 | 同步发布方舟子的科普文章、时事评论与个人观点言论 |
 | [**你不知道的冷知识**](https://channels.closetg.cc/c/knowledge1024) | [@knowledge1024](https://t.me/knowledge1024) | 1.7w | 🟢 活跃 | 每天几条有趣、涨见识的百科冷知识科普 |
@@ -85,11 +85,11 @@
 | [**英语 英語 English 學習**](https://channels.closetg.cc/c/Englishyinyu) | [@Englishyinyu](https://t.me/Englishyinyu) | 3,425 | ⚪ 存档 | 分享高质量英文原版杂志、电子书与英语学习读物 |
 | [**东风-马列毛文献资料库**](https://channels.closetg.cc/c/DFMLMlib) | [@DFMLMlib](https://t.me/DFMLMlib) | 3,334 | ⚪ 存档 | 收录与整理马克思主义、列宁主义及毛泽东相关文献资料 |
 | [**Word Power Made Easy**](https://channels.closetg.cc/c/pieroots) | [@pieroots](https://t.me/pieroots) | 3,307 | ⚪ 存档 | 通过拉丁与古希腊词根词源高效学习英语词汇频道 |
+| [**随机漫谈**](https://channels.closetg.cc/c/what_to_read_today) | [@what_to_read_today](https://t.me/what_to_read_today) | 3,113 | ⚪ 存档 | 记录阅读随笔与思考痕迹，定期发布每月精选书单 |
 | [**银河书苑**](https://channels.closetg.cc/c/QQBook) | [@QQBook](https://t.me/QQBook) | 3,047 | ⚪ 存档 | 中文电子书资源分享频道，提供多种格式的优质图书资源 |
 | [**中文社科讲座资讯**](https://channels.closetg.cc/c/chwebinars) | [@chwebinars](https://t.me/chwebinars) | 3,025 | ⚪ 存档 | 汇总中文人文社科线上公开讲座日历与学术听讲笔记 |
 | [**海龍說**](https://channels.closetg.cc/c/haotalk) | [@haotalk](https://t.me/haotalk) | 2,925 | 🟢 活跃 | 郝海龙的个人博客频道，分享阅读思考与观点随笔 |
 | [**在瓦尔登湖畔读书**](https://channels.closetg.cc/c/gujinpintan1) | [@gujinpintan1](https://t.me/gujinpintan1) | 2,875 | ⚪ 存档 | 专注阅读分享与读书笔记，探讨文学与思想好书 |
-| [**随机漫谈**](https://channels.closetg.cc/c/what_to_read_today) | [@what_to_read_today](https://t.me/what_to_read_today) | 2,725 | ⚪ 存档 | 记录阅读随笔与思考痕迹，定期发布每月精选书单 |
 | [**Piyano's Blog**](https://channels.closetg.cc/c/Piyano_blog) | [@Piyano_blog](https://t.me/Piyano_blog) | 2,610 | ⚪ 存档 | 读书笔记、好书推荐、效率工具与热点观察分享频道 |
 | [**性别偏见与性别议题**](https://channels.closetg.cc/c/daily_feminist) | [@daily_feminist](https://t.me/daily_feminist) | 2,475 | ⚪ 存档 | 收集并探讨日常生活中的性别偏见案例与相关社会议题 |
 | [**平权观察**](https://channels.closetg.cc/c/equality_and_rights) | [@equality_and_rights](https://t.me/equality_and_rights) | 2,466 | ⚪ 存档 | 科普性别、劳工与公民平权相关社科知识与最新社会动态 |
@@ -133,7 +133,7 @@
 | [**高中资料の储存库**](https://channels.closetg.cc/c/High_School_Tutorial) | [@High_School_Tutorial](https://t.me/High_School_Tutorial) | 1,106 | ⚪ 存档 | 整理并分享高中各科学习参考资料与备考资源的频道 |
 | [**书籍分享**](https://channels.closetg.cc/c/booksforeverybody) | [@booksforeverybody](https://t.me/booksforeverybody) | 1,079 | ⚪ 存档 | 专注各类电子书籍分享并支持标签分类检索的频道 |
 | [**哲学与宗教**](https://channels.closetg.cc/c/atheism_discuss) | [@atheism_discuss](https://t.me/atheism_discuss) | 1,009 | ⚪ 存档 | 探讨哲学、宗教、无神论、信仰与道德等思辨议题 |
-| [**《無次元》博客**](https://channels.closetg.cc/c/wuciyuan) | [@wuciyuan](https://t.me/wuciyuan) | 1,000 | 🟢 活跃 | 由主理人撰写并分享科技、文化与媒介观察随笔 |
+| [**《無次元》博客**](https://channels.closetg.cc/c/wuciyuan) | [@wuciyuan](https://t.me/wuciyuan) | 1,000 | ⚪ 存档 | 由主理人撰写并分享科技、文化与媒介观察随笔 |
 | [**微信精选**](https://channels.closetg.cc/c/wechat_read) | [@wechat_read](https://t.me/wechat_read) | 946 | ⚪ 存档 | 精选并转发微信公众平台文章的中文阅读频道。 |
 | [**Facebook 精选**](https://channels.closetg.cc/c/facebook_rss) | [@facebook_rss](https://t.me/facebook_rss) | 937 | ⚪ 存档 | 精选优质英文主页动态，助力英语学习与了解世界 |
 | [**佛法见修 Buddhism learning**](https://channels.closetg.cc/c/buddhism_learn) | [@buddhism_learn](https://t.me/buddhism_learn) | 936 | ⚪ 存档 | 以汉传佛教为主的学佛频道，分享佛经论著与修学资料。 |

@@ -1,6 +1,6 @@
 {
-  "total_indexed": 100513,
-  "updated_at": "2027-01-01",
+  "total_indexed": 101228,
+  "updated_at": "2027-01-02",
   "categories": [
     {
       "id": "ai",
@@ -788,7 +788,7 @@
       "name": "AppPie｜Apple 应用精选",
       "category": "apple",
       "subscribers": 3532,
-      "active": true,
+      "active": false,
       "desc": "探索 Apple 生态变化并筛选高品质实用应用"
     },
     {
@@ -1472,7 +1472,7 @@
       "name": "Ai 姨｜链上数据分析",
       "category": "web3",
       "subscribers": 3606,
-      "active": true,
+      "active": false,
       "desc": "追踪大额链上异动、巨鲸地址与 DeFi 热点事件"
     },
     {
@@ -2021,7 +2021,7 @@
       "name": "NS 新闻转报｜Nintendo Switch",
       "category": "gaming",
       "subscribers": 7512,
-      "active": true,
+      "active": false,
       "desc": "任天堂 Switch 中文游戏新闻、港服资讯与网络状态"
     },
     {
@@ -2273,7 +2273,7 @@
       "name": "撸猫社",
       "category": "lifestyle",
       "subscribers": 5529,
-      "active": true,
+      "active": false,
       "desc": "爱猫人士专属云吸猫美图分享频道"
     },
     {
@@ -2732,7 +2732,7 @@
       "name": "天涯神贴",
       "category": "reading",
       "subscribers": 18120,
-      "active": false,
+      "active": true,
       "desc": "持续整理与重温天涯社区历史上的经典深度长文与神贴。"
     },
     {
@@ -4078,7 +4078,7 @@
     },
     {
       "channel_id": 1491346846,
-      "username": "Vwyxrd",
+      "username": "SteamNyHot",
       "name": "追尾游戏热点",
       "category": "gaming",
       "subscribers": 4290,
@@ -4567,7 +4567,7 @@
       "username": "what_to_read_today",
       "name": "随机漫谈",
       "category": "reading",
-      "subscribers": 2725,
+      "subscribers": 3113,
       "active": false,
       "desc": "记录阅读随笔与思考痕迹，定期发布每月精选书单"
     },
@@ -5873,7 +5873,7 @@
       "name": "《無次元》博客",
       "category": "reading",
       "subscribers": 1000,
-      "active": true,
+      "active": false,
       "desc": "由主理人撰写并分享科技、文化与媒介观察随笔"
     },
     {
@@ -6881,7 +6881,7 @@
       "name": "美股热点狙击",
       "category": "finance",
       "subscribers": 297,
-      "active": true,
+      "active": false,
       "desc": "追踪美股市场热门事件、强势板块与资金异动观察。"
     },
     {
@@ -8798,7 +8798,7 @@
       "name": "Call Voter",
       "category": "news",
       "subscribers": 2488,
-      "active": false,
+      "active": true,
       "desc": "中文时政新闻观察、深度短评与精选文章推送频道"
     },
     {
@@ -9248,7 +9248,7 @@
       "name": "GeekPlux Lab",
       "category": "tech",
       "subscribers": 599,
-      "active": true,
+      "active": false,
       "desc": "科技博主分享技术阅读摘录、行业观察与思考随笔"
     },
     {
@@ -9311,7 +9311,7 @@
       "name": "VPS.Dance VPS+IPLC",
       "category": "cloud",
       "subscribers": 523,
-      "active": true,
+      "active": false,
       "desc": "云服务器主机与专线网络线路性能测评资讯频道"
     },
     {
@@ -9761,7 +9761,7 @@
       "name": "小米玩机资源频道",
       "category": "tech",
       "subscribers": 5216,
-      "active": true,
+      "active": false,
       "desc": "分享小米手机刷机固件、系统更新与玩机工具资源"
     },
     {
@@ -9922,7 +9922,7 @@
       "username": "pqsnews",
       "name": "PQS雲端服務公告",
       "category": "cloud",
-      "subscribers": 2244,
+      "subscribers": 4072,
       "active": true,
       "desc": "云端主机服务商官方公告频道，发布开售与维护状态"
     },
@@ -10364,7 +10364,7 @@
       "name": "仓/元书输入法皮肤",
       "category": "apple",
       "subscribers": 477,
-      "active": true,
+      "active": false,
       "desc": "分享仓输入法与元书输入法自用及移植皮肤资源。"
     },
     {

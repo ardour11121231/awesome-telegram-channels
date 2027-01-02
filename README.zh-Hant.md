@@ -6,11 +6,11 @@
 
 [![精選收錄](https://img.shields.io/badge/%E7%B2%BE%E9%81%B8%E9%A0%BB%E9%81%93-1265%20%E5%80%8B-16a34a?style=for-the-badge)](#主題目錄)
 [![主題分類](https://img.shields.io/badge/%E4%B8%BB%E9%A1%8C%E5%88%86%E9%A1%9E-16%20%E5%A4%A7%E9%A1%9E-6366f1?style=for-the-badge)](#主題目錄)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2027--01--01-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%96%BC-2027--01--02-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
-免登入網頁檢索 100,513+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
+免登入網頁檢索 101,228+ 中文 Telegram 頻道與近 7 天全文：[channels.closetg.cc](https://channels.closetg.cc/) · [Agent Skill](skills/closetg-channels/SKILL.md) · [`/llms.txt`](https://channels.closetg.cc/llms.txt)
 
 </div>
 
@@ -37,7 +37,7 @@
 <a id="主題目錄"></a>
 ## 🗂 主題目錄
 
-共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **392** 個）
+共 **16** 個主題分類 · **1265** 個精選頻道（近 7 天活躍 **384** 個）
 
 | 分類 | 數量 | 涵蓋方向 |
 | :--- | :---: | :--- |
@@ -509,9 +509,9 @@
 | [**神魔之塔**](https://channels.closetg.cc/c/tos_tg) | [@tos_tg](https://t.me/tos_tg) | 1.3w | ⚪ 存檔 | 手游《神魔之塔》官方頻道，發布版本資訊與玩家活動 |
 | [**瞎玩菌｜PC 与主机游戏**](https://channels.closetg.cc/c/blindgamer) | [@blindgamer](https://t.me/blindgamer) | 1.1w | 🟢 活躍 | 聚焦 PC 與主機游戏見聞、評測趣圖與玩家資訊 |
 | [**Genshin Null**](https://channels.closetg.cc/c/GenshinNull) | [@GenshinNull](https://t.me/GenshinNull) | 7,531 | ⚪ 存檔 | 原神游戏社群資訊與版本動態更新雙語資訊頻道 |
-| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | 🟢 活躍 | 任天堂 Switch 中文游戏新聞、港服資訊與網路状態 |
+| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | ⚪ 存檔 | 任天堂 Switch 中文游戏新聞、港服資訊與網路状態 |
 | [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | 🟢 活躍 | 聚焦游戏文化、網路審查觀察與科普雜谈的原創微部落格 |
-| [**追尾游戏热点**](https://channels.closetg.cc/c/Vwyxrd) | [@Vwyxrd](https://t.me/Vwyxrd) | 4,290 | 🟢 活躍 | 分享Steam與主機游戏熱點資訊、史低折扣與游玩推薦 |
+| [**追尾游戏热点**](https://channels.closetg.cc/c/SteamNyHot) | [@SteamNyHot](https://t.me/SteamNyHot) | 4,290 | 🟢 活躍 | 分享Steam與主機游戏熱點資訊、史低折扣與游玩推薦 |
 | [**Ingress 中文**](https://channels.closetg.cc/c/IngressChinese) | [@IngressChinese](https://t.me/IngressChinese) | 3,717 | ⚪ 存檔 | AR 實景游戏 Ingress 中文資訊與活動通知 |
 | [**音游沙雕频道**](https://channels.closetg.cc/c/yingyoushadiao) | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活躍 | 音樂游戏玩家社群梗圖、資訊與日常分享 |
 | [**PlayStation 新闻转发**](https://channels.closetg.cc/c/PlayStationNewssss) | [@PlayStationNewssss](https://t.me/PlayStationNewssss) | 3,120 | 🟢 活躍 | 同步 PlayStation 主機游戏資訊、會免與發售動態 |

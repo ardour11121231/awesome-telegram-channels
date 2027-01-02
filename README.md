@@ -6,7 +6,7 @@
 
 [![精选收录](https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E9%A2%91%E9%81%93-1265%20%E4%B8%AA-16a34a?style=for-the-badge)](#主题目录)
 [![主题分类](https://img.shields.io/badge/%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB-16%20%E5%A4%A7%E7%B1%BB-6366f1?style=for-the-badge)](#主题目录)
-[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2027--01--01-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
+[![每日更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2027--01--02-0ea5e9?style=for-the-badge)](.github/workflows/update.yml)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Remote-111827?style=for-the-badge)](#mcp-quickstart)
 [![Glama Score](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels/badges/score.svg)](https://glama.ai/mcp/connectors/cc.closetg.channels/close-tg-channels)
 
@@ -35,7 +35,7 @@
 
 | MCP Tool | 说明 | 对应纯文本 / JSON 接口 |
 | :--- | :--- | :--- |
-| `search_channels` | 全文检索 100,513+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
+| `search_channels` | 全文检索 101,228+ 中文频道与近 7 天消息 | [`/?q=AI`](https://channels.closetg.cc/?q=AI) |
 | `get_channel` | 读取指定频道元数据与最新 30 条正文 | [`/c/{username}.md`](https://channels.closetg.cc/c/appmew.md) · `.json` |
 | `list_topic_channels` | 按 32 个主题浏览高活频道（不传参数列全部分类） | [`/topic/ai.md`](https://channels.closetg.cc/topic/ai.md) · [`/top.md`](https://channels.closetg.cc/top.md) |
 
@@ -44,7 +44,7 @@
 <a id="主题目录"></a>
 ## 🗂 主题目录
 
-共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **392** 个）
+共 **16** 个主题分类 · **1265** 个精选频道（近 7 天活跃 **384** 个）
 
 | 分类 | 数量 | 涵盖方向 |
 | :--- | :---: | :--- |
@@ -516,9 +516,9 @@
 | [**神魔之塔**](https://channels.closetg.cc/c/tos_tg) | [@tos_tg](https://t.me/tos_tg) | 1.3w | ⚪ 存档 | 手游《神魔之塔》官方频道，发布版本资讯与玩家活动 |
 | [**瞎玩菌｜PC 与主机游戏**](https://channels.closetg.cc/c/blindgamer) | [@blindgamer](https://t.me/blindgamer) | 1.1w | 🟢 活跃 | 聚焦 PC 与主机游戏见闻、评测趣图与玩家资讯 |
 | [**Genshin Null**](https://channels.closetg.cc/c/GenshinNull) | [@GenshinNull](https://t.me/GenshinNull) | 7,531 | ⚪ 存档 | 原神游戏社区资讯与版本动态更新双语信息频道 |
-| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | 🟢 活跃 | 任天堂 Switch 中文游戏新闻、港服资讯与网络状态 |
+| [**NS 新闻转报｜Nintendo Switch**](https://channels.closetg.cc/c/SwitchNewCN) | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,512 | ⚪ 存档 | 任天堂 Switch 中文游戏新闻、港服资讯与网络状态 |
 | [**gledos Lia green 的微型博客**](https://channels.closetg.cc/c/gledos_microblogging) | [@gledos_microblogging](https://t.me/gledos_microblogging) | 6,212 | 🟢 活跃 | 聚焦游戏文化、网络审查观察与科普杂谈的原创微博客 |
-| [**追尾游戏热点**](https://channels.closetg.cc/c/Vwyxrd) | [@Vwyxrd](https://t.me/Vwyxrd) | 4,290 | 🟢 活跃 | 分享Steam与主机游戏热点资讯、史低折扣与游玩推荐 |
+| [**追尾游戏热点**](https://channels.closetg.cc/c/SteamNyHot) | [@SteamNyHot](https://t.me/SteamNyHot) | 4,290 | 🟢 活跃 | 分享Steam与主机游戏热点资讯、史低折扣与游玩推荐 |
 | [**Ingress 中文**](https://channels.closetg.cc/c/IngressChinese) | [@IngressChinese](https://t.me/IngressChinese) | 3,717 | ⚪ 存档 | AR 实景游戏 Ingress 中文资讯与活动通知 |
 | [**音游沙雕频道**](https://channels.closetg.cc/c/yingyoushadiao) | [@yingyoushadiao](https://t.me/yingyoushadiao) | 3,485 | 🟢 活跃 | 音乐游戏玩家社区梗图、资讯与日常分享 |
 | [**PlayStation 新闻转发**](https://channels.closetg.cc/c/PlayStationNewssss) | [@PlayStationNewssss](https://t.me/PlayStationNewssss) | 3,120 | 🟢 活跃 | 同步 PlayStation 主机游戏资讯、会免与发售动态 |

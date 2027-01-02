@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **45** 个）· 更新于 `2027-01-01`
+> 即时新闻编译、公共广播媒体、热点追踪与维基百科动态 · 共收录 **140** 个干净频道（近 7 天活跃 **46** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -87,7 +87,7 @@
 | [**TDM澳廣視新聞**](https://channels.closetg.cc/c/TDMMacaunews) | [@TDMMacaunews](https://t.me/TDMMacaunews) | 2,570 | 🟢 活跃 | 澳门广播电视官方新闻频道，推送即时新闻与精选节目资讯。 |
 | [**公視新聞網**](https://channels.closetg.cc/c/PTS_TW_NEWS) | [@PTS_TW_NEWS](https://t.me/PTS_TW_NEWS) | 2,537 | 🟢 活跃 | 台湾公共电视新闻部官方频道，提供即时新闻与深度报道 |
 | [**Twitter News 推特新闻**](https://channels.closetg.cc/c/freetwnews) | [@freetwnews](https://t.me/freetwnews) | 2,510 | ⚪ 存档 | 聚合推特与多方海内外媒体资讯，追踪科技与政治经济动态 |
-| [**Call Voter**](https://channels.closetg.cc/c/CallVoter) | [@CallVoter](https://t.me/CallVoter) | 2,488 | ⚪ 存档 | 中文时政新闻观察、深度短评与精选文章推送频道 |
+| [**Call Voter**](https://channels.closetg.cc/c/CallVoter) | [@CallVoter](https://t.me/CallVoter) | 2,488 | 🟢 活跃 | 中文时政新闻观察、深度短评与精选文章推送频道 |
 | [**频道：陈秋实（律师）**](https://channels.closetg.cc/c/chenqiushichannel) | [@chenqiushichannel](https://t.me/chenqiushichannel) | 2,436 | ⚪ 存档 | 分享公民记者与律师陈秋实相关视频、评论与文章 |
 | [**有记忆的人**](https://channels.closetg.cc/c/NeverForgetNews) | [@NeverForgetNews](https://t.me/NeverForgetNews) | 2,396 | ⚪ 存档 | 收录与存档可能被遗忘的公共新闻事件，留存互联网记忆 |
 | [**新唐人電視台**](https://channels.closetg.cc/c/NTDChinese) | [@NTDChinese](https://t.me/NTDChinese) | 2,322 | 🟢 活跃 | 新唐人电视台官方新闻频道，推送中国及国际热点新闻 |

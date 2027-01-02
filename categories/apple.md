@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **17** 个）· 更新于 `2027-01-01`
+> iOS / macOS 精品应用、TestFlight 测试、限免情报与移动生态 · 共收录 **48** 个干净频道（近 7 天活跃 **15** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -32,7 +32,7 @@
 | [**纯粹的 App Store 应用推荐**](https://channels.closetg.cc/c/app_store) | [@app_store](https://t.me/app_store) | 5,185 | 🟢 活跃 | 专注推荐苹果全平台精选免费与限免正版应用 |
 | [**WWWengの分享**](https://channels.closetg.cc/c/WWWengShare) | [@WWWengShare](https://t.me/WWWengShare) | 4,732 | ⚪ 存档 | 分享实用苹果iOS快捷指令脚本与自动化效率技巧 |
 | [**iOS限免&降价**](https://channels.closetg.cc/c/Apps_Share) | [@Apps_Share](https://t.me/Apps_Share) | 4,090 | 🟢 活跃 | 实时推送苹果App Store优质应用限免与冰点降价情报 |
-| [**AppPie｜Apple 应用精选**](https://channels.closetg.cc/c/AppPie) | [@AppPie](https://t.me/AppPie) | 3,532 | 🟢 活跃 | 探索 Apple 生态变化并筛选高品质实用应用 |
+| [**AppPie｜Apple 应用精选**](https://channels.closetg.cc/c/AppPie) | [@AppPie](https://t.me/AppPie) | 3,532 | ⚪ 存档 | 探索 Apple 生态变化并筛选高品质实用应用 |
 | [**Loon Tutorial**](https://channels.closetg.cc/c/LoonTutorial) | [@LoonTutorial](https://t.me/LoonTutorial) | 3,494 | 🟢 活跃 | iOS 网络工具 Loon 配置教程与实用技巧分享频道 |
 | [**GBox 官方频道**](https://channels.closetg.cc/c/GBoxTGC) | [@GBoxTGC](https://t.me/GBoxTGC) | 2,764 | 🟢 活跃 | 免越狱苹果应用签名工具官方频道，提供更新与使用指南 |
 | [**Apple TV之家**](https://channels.closetg.cc/c/appletvhome) | [@appletvhome](https://t.me/appletvhome) | 2,317 | ⚪ 存档 | 专注分享苹果电视盒子资讯、精选应用与实用折腾教程 |
@@ -46,7 +46,7 @@
 | [**烤苹果｜Apple Bug 收集**](https://channels.closetg.cc/c/AppleCooked) | [@AppleCooked](https://t.me/AppleCooked) | 911 | 🟢 活跃 | 记录 Apple 软硬件趣味 Bug 与系统吐槽 |
 | [**Jailbreak News**](https://channels.closetg.cc/c/Jailbreak_CN) | [@Jailbreak_CN](https://t.me/Jailbreak_CN) | 672 | ⚪ 存档 | 苹果设备越狱进展与系统安全动态资讯广播频道 |
 | [**tanghulu**](https://channels.closetg.cc/c/tanghulutvos) | [@tanghulutvos](https://t.me/tanghulutvos) | 612 | ⚪ 存档 | 苹果电视端视频浏览播放应用开发动态与问题追踪 |
-| [**仓/元书输入法皮肤**](https://channels.closetg.cc/c/hamster_skins) | [@hamster_skins](https://t.me/hamster_skins) | 477 | 🟢 活跃 | 分享仓输入法与元书输入法自用及移植皮肤资源。 |
+| [**仓/元书输入法皮肤**](https://channels.closetg.cc/c/hamster_skins) | [@hamster_skins](https://t.me/hamster_skins) | 477 | ⚪ 存档 | 分享仓输入法与元书输入法自用及移植皮肤资源。 |
 | [**上岛记通知频道**](https://channels.closetg.cc/c/PinToIsland_notify) | [@PinToIsland_notify](https://t.me/PinToIsland_notify) | 374 | ⚪ 存档 | 苹果灵动岛效率应用上岛记官方频道，发布更新日志与技巧。 |
 | [**台灣蘋果同好群 - 最新蘋果新聞**](https://channels.closetg.cc/c/TWAppleFansNews) | [@TWAppleFansNews](https://t.me/TWAppleFansNews) | 346 | 🟢 活跃 | 台湾苹果同好群自动推送每日最新苹果产品与生态新闻。 |
 | [**iOS 越狱讯息**](https://channels.closetg.cc/c/Jailbreak_Channel) | [@Jailbreak_Channel](https://t.me/Jailbreak_Channel) | 260 | ⚪ 存档 | 实时推送iOS越狱工具发布、系统安全与苹果生态动态。 |

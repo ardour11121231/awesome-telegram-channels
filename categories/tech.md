@@ -2,9 +2,9 @@
 
 [← 返回总目录](../README.md) · [繁體中文总目录](../README.zh-Hant.md) · [English](../README.en.md)
 
-> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **30** 个）· 更新于 `2027-01-01`
+> 科技媒体、消费电子观察、互联网周刊与高质量独立博客 · 共收录 **99** 个干净频道（近 7 天活跃 **28** 个）· 更新于 `2027-01-02`
 
-免登录搜索全部 100,513+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
+免登录搜索全部 101,228+ 中文频道：[channels.closetg.cc](https://channels.closetg.cc/)
 
 | 频道 | Username | 订阅 | 状态 | 简介 |
 | :--- | :--- | ---: | :---: | :--- |
@@ -42,7 +42,7 @@
 | [**Android Weekly Update**](https://channels.closetg.cc/c/update4weekly) | [@update4weekly](https://t.me/update4weekly) | 5,607 | ⚪ 存档 | 安卓行业动态深度分析与生态资讯个人周报专栏频道 |
 | [**开心宝藏**](https://channels.closetg.cc/c/happyfavorite) | [@happyfavorite](https://t.me/happyfavorite) | 5,425 | ⚪ 存档 | 分享实用技术教程、效率工具与趣味互联网资讯 |
 | [**TechNews 科技新報**](https://channels.closetg.cc/c/technews_tw) | [@technews_tw](https://t.me/technews_tw) | 5,365 | ⚪ 存档 | 台湾科技产业新闻，涵盖半导体、AI 与自然科学 |
-| [**小米玩机资源频道**](https://channels.closetg.cc/c/MiResources) | [@MiResources](https://t.me/MiResources) | 5,216 | 🟢 活跃 | 分享小米手机刷机固件、系统更新与玩机工具资源 |
+| [**小米玩机资源频道**](https://channels.closetg.cc/c/MiResources) | [@MiResources](https://t.me/MiResources) | 5,216 | ⚪ 存档 | 分享小米手机刷机固件、系统更新与玩机工具资源 |
 | [**硬件观察 VER3.0 With HOMOLAB**](https://channels.closetg.cc/c/SUPERNAND) | [@SUPERNAND](https://t.me/SUPERNAND) | 5,118 | 🟢 活跃 | 专注固态硬盘与存储硬件评测、性能数据及科普观察 |
 | [**啰哩啰嗦分享频道**](https://channels.closetg.cc/c/notonlyshare) | [@notonlyshare](https://t.me/notonlyshare) | 4,470 | 🟢 活跃 | 理性关注互联网科技与人文思考，分享电影和实用内容 |
 | [**桃气科技-频道**](https://channels.closetg.cc/c/taoqikeji) | [@taoqikeji](https://t.me/taoqikeji) | 4,304 | ⚪ 存档 | 分享有趣实用的数码科技资讯、软件工具与玩机技巧 |
@@ -85,7 +85,7 @@
 | [**杂物**](https://channels.closetg.cc/c/zaawuu) | [@zaawuu](https://t.me/zaawuu) | 681 | ⚪ 存档 | 分享机器人、实用网站与软件工具资源的中文频道。 |
 | [**V2ex Hot**](https://channels.closetg.cc/c/v2exhot) | [@v2exhot](https://t.me/v2exhot) | 663 | ⚪ 存档 | V2EX 社区每日热门科技与数码话题精选推送 |
 | [**NAS 新帖推送**](https://channels.closetg.cc/c/nas_posts) | [@nas_posts](https://t.me/nas_posts) | 648 | ⚪ 存档 | 自动推送NAS及群晖Synology DSM社区最新帖子 |
-| [**GeekPlux Lab**](https://channels.closetg.cc/c/geekplux_lab) | [@geekplux_lab](https://t.me/geekplux_lab) | 599 | 🟢 活跃 | 科技博主分享技术阅读摘录、行业观察与思考随笔 |
+| [**GeekPlux Lab**](https://channels.closetg.cc/c/geekplux_lab) | [@geekplux_lab](https://t.me/geekplux_lab) | 599 | ⚪ 存档 | 科技博主分享技术阅读摘录、行业观察与思考随笔 |
 | [**萌芽系列網站 ‧ Mnya Series Website**](https://channels.closetg.cc/c/mnyasite) | [@mnyasite](https://t.me/mnyasite) | 562 | 🟢 活跃 | 台湾萌芽系列网站官方频道，涵盖电脑技术与户外纪行 |
 | [**OLED·News 调频**](https://channels.closetg.cc/c/OLEDNewsletter) | [@OLEDNewsletter](https://t.me/OLEDNewsletter) | 561 | ⚪ 存档 | 聚焦显示技术、OLED面板行业动态与硬件资讯频道 |
 | [**Wolley News**](https://channels.closetg.cc/c/wolleynews) | [@wolleynews](https://t.me/wolleynews) | 515 | ⚪ 存档 | 注重实践价值的中文科技与知识分享社区动态 |
